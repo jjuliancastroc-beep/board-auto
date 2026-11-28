@@ -838,7 +838,8 @@
       "added_at": "08:18",
       "status": "OPEN",
       "odds": "-127",
-      "mult": 0.91
+      "mult": 0.91,
+      "line_now": 16.5
      }
     ],
     "stake": 15,
@@ -850,6 +851,64 @@
     "added_at": "08:18",
     "placed": false,
     "why": "Two leans, no PLAY anchor (your parlay rule): Isaia Howard Lower 8.5 Points (5.5) + Jaylen Crocker-Johnson Lower 17.5 Points (5.5). Different games. Pays 2.87x on Underdog."
+   },
+   {
+    "name": "Prop parlay 2",
+    "legs": [
+     {
+      "id": "2026-11-28|5311842|points",
+      "pick": "Tate Sage Lower 9.5 Points",
+      "player": "Tate Sage",
+      "sport": "CBB",
+      "game": "Prairie View A&M Panthers @ Iowa Hawkeyes",
+      "event_id": "401920728",
+      "stat": "points",
+      "side": "lower",
+      "line": 9.5,
+      "p": 0.526,
+      "mkt": 0.481,
+      "edge": 4.5,
+      "conf": 5.5,
+      "playable_to": null,
+      "start": "2026-11-28T19:00:00Z",
+      "time": "Sat 1:00 PM CT",
+      "added_at": "10:23",
+      "status": "OPEN",
+      "odds": "-103",
+      "mult": 1.0
+     },
+     {
+      "id": "2026-11-28|5093253|points",
+      "pick": "Kyan Evans Lower 12.5 Points",
+      "player": "Kyan Evans",
+      "sport": "CBB",
+      "game": "California Golden Bears @ Minnesota Golden Gophers",
+      "event_id": "401916308",
+      "stat": "points",
+      "side": "lower",
+      "line": 12.5,
+      "p": 0.563,
+      "mkt": 0.518,
+      "edge": 4.5,
+      "conf": 5.5,
+      "playable_to": null,
+      "start": "2026-11-29T01:00:00Z",
+      "time": "Sat 7:00 PM CT",
+      "added_at": "10:23",
+      "status": "OPEN",
+      "odds": "-120",
+      "mult": 1.0
+     }
+    ],
+    "stake": 15,
+    "lean_only": true,
+    "chance": 0.296,
+    "pays": 3.0,
+    "need": 0.333,
+    "status": "OPEN",
+    "added_at": "10:23",
+    "placed": false,
+    "why": "Two leans, no PLAY anchor (your parlay rule): Tate Sage Lower 9.5 Points (5.5) + Kyan Evans Lower 12.5 Points (5.5). Different games. Pays 3x on Underdog."
    }
   ]
  }
