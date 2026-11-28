@@ -2,11 +2,11 @@
  "buckets": {
   "CFB dog under 10": {
    "w": 11,
-   "l": 18,
-   "units": -7.95,
-   "be": 0.5221,
-   "shrunk": 0.4557,
-   "status": "learning"
+   "l": 19,
+   "units": -8.95,
+   "be": 0.5223,
+   "shrunk": 0.45,
+   "status": "proven loser"
   },
   "CFB conf 6-6.9": {
    "w": 15,
@@ -154,10 +154,10 @@
   },
   "CFB conf 7-7.9": {
    "w": 5,
-   "l": 3,
-   "units": 1.55,
-   "be": 0.5193,
-   "shrunk": 0.5172,
+   "l": 4,
+   "units": 0.55,
+   "be": 0.5203,
+   "shrunk": 0.5085,
    "status": "learning"
   },
   "CFB dog 20+": {
@@ -457,6 +457,13 @@
    "from": "learning",
    "to": "proven loser",
    "text": "CFB conf 5.5-5.9: 19-20 (49%, -2.5 units). Counted as 49.4% after the pull toward 50/50; break-even 52.4%. Now proven loser - cash picks of this kind drop to $10."
+  },
+  {
+   "date": "2026-11-28",
+   "what": "CFB dog under 10",
+   "from": "learning",
+   "to": "proven loser",
+   "text": "CFB dog under 10: 11-19 (37%, -8.9 units). Counted as 45.0% after the pull toward 50/50; break-even 52.2%. Now proven loser - cash picks of this kind drop to $10."
   }
  ],
  "learned": {
@@ -547,66 +554,66 @@
    "strong": false
   },
   "CFB passing_tds higher": {
-   "n": 97,
-   "hit": 0.3608,
-   "said": 0.4852,
-   "gap": -0.0612,
+   "n": 98,
+   "hit": 0.3571,
+   "said": 0.4863,
+   "gap": -0.0639,
    "status": "learning",
    "strong": false
   },
   "CFB passing_tds lower": {
-   "n": 97,
-   "hit": 0.6392,
-   "said": 0.5148,
-   "gap": 0.0612,
+   "n": 98,
+   "hit": 0.6429,
+   "said": 0.5137,
+   "gap": 0.0639,
    "status": "learning",
    "strong": false
   },
   "CFB passing_yds higher": {
-   "n": 99,
-   "hit": 0.4747,
+   "n": 100,
+   "hit": 0.47,
    "said": 0.5,
-   "gap": -0.0126,
+   "gap": -0.015,
    "status": "learning",
    "strong": false
   },
   "CFB passing_yds lower": {
-   "n": 99,
-   "hit": 0.5253,
+   "n": 100,
+   "hit": 0.53,
    "said": 0.5,
-   "gap": 0.0126,
+   "gap": 0.015,
    "status": "learning",
    "strong": false
   },
   "CFB rushing_yds higher": {
-   "n": 204,
-   "hit": 0.4265,
+   "n": 206,
+   "hit": 0.4272,
    "said": 0.5,
-   "gap": -0.0493,
+   "gap": -0.049,
    "status": "learning",
    "strong": false
   },
   "CFB rushing_yds lower": {
-   "n": 204,
-   "hit": 0.5735,
+   "n": 206,
+   "hit": 0.5728,
    "said": 0.5,
-   "gap": 0.0493,
+   "gap": 0.049,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_yds higher": {
-   "n": 341,
-   "hit": 0.4956,
+   "n": 342,
+   "hit": 0.4942,
    "said": 0.5003,
-   "gap": -0.0036,
+   "gap": -0.0048,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_yds lower": {
-   "n": 341,
-   "hit": 0.5044,
+   "n": 342,
+   "hit": 0.5058,
    "said": 0.4997,
-   "gap": 0.0036,
+   "gap": 0.0048,
    "status": "learning",
    "strong": false
   },
@@ -1315,18 +1322,18 @@
    "strong": false
   },
   "CFB conf 5.5-5.9 leaned side": {
-   "n": 39,
-   "hit": 0.3333,
-   "said": 0.5164,
-   "gap": -0.0514,
+   "n": 41,
+   "hit": 0.3171,
+   "said": 0.5156,
+   "gap": -0.0577,
    "status": "learning",
    "strong": false
   },
   "CFB conf under 5.5 leaned side": {
-   "n": 812,
-   "hit": 0.4803,
-   "said": 0.4931,
-   "gap": -0.0114,
+   "n": 815,
+   "hit": 0.4798,
+   "said": 0.4932,
+   "gap": -0.012,
    "status": "learning",
    "strong": false
   },
@@ -1443,5 +1450,5 @@
    "strong": false
   }
  },
- "updated": "11/28 04:29 PM"
+ "updated": "11/28 04:54 PM"
 }

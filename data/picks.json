@@ -48873,14 +48873,16 @@
   "date": "2026-11-28",
   "line_at_pick": "COLO -2.5",
   "logged_at": "00:23",
-  "result": null,
-  "final": null,
-  "close": null,
-  "clv": null,
+  "result": "Lost",
+  "final": "UCF Knights 28, Colorado Buffaloes 47",
+  "close": "COLO -2.5",
+  "clv": 0.0,
   "review": "HOLD",
   "review_log": [
    "11/28 12:23 AM: checked line and injuries - no change"
-  ]
+  ],
+  "units": -1.0,
+  "pl": -25.0
  },
  {
   "learned": null,
@@ -54561,5 +54563,83 @@
   ],
   "units": -1.0,
   "pl": 0.0
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401856757",
+  "sport": "CFB",
+  "game": "Auburn Tigers @ Alabama Crimson Tide",
+  "home": "Alabama Crimson Tide",
+  "away": "Auburn Tigers",
+  "start": "2026-11-29T00:30Z",
+  "pick": "Alabama Crimson Tide -13.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.5,
+  "components": {
+   "efficiency": 0.53,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.19
+  },
+  "gap_a": 3.2,
+  "gap_b": -0.4,
+  "gap_min": 3.2,
+  "price": -115,
+  "fair_line": -14.9,
+  "playable_to": null,
+  "side": "home",
+  "home_line": -13.5,
+  "home_ml": -600,
+  "away_ml": 440,
+  "flags": [],
+  "against": [
+   "Market moved away from this side since open"
+  ],
+  "invalidation": [
+   "Either starting QB is ruled out or downgraded"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 16.7,
+  "model_b": 13.1,
+  "model_a_name": "FPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 120,
+   "l": 121,
+   "n": 241,
+   "win": 0.498
+  },
+  "tier": "P4vP4",
+  "day": "Sat",
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.19,
+   "key": "CFB spread fav",
+   "w": 13,
+   "l": 19,
+   "text": "Our record on CFB spread fav: 13-19 (last 60 days, recent counts more) -> -0.19 to confidence"
+  },
+  "date": "2026-11-28",
+  "line_at_pick": "ALA -13.5",
+  "logged_at": "16:54",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "11/28 04:54 PM: checked line and injuries - no change"
+  ]
  }
 ]
