@@ -2,10 +2,10 @@
  "buckets": {
   "CFB dog under 10": {
    "w": 11,
-   "l": 16,
-   "units": -5.95,
-   "be": 0.5223,
-   "shrunk": 0.4675,
+   "l": 17,
+   "units": -6.95,
+   "be": 0.5222,
+   "shrunk": 0.4615,
    "status": "learning"
   },
   "CFB conf 6-6.9": {
@@ -25,27 +25,27 @@
    "status": "proven loser"
   },
   "CBB dog under 10": {
-   "w": 91,
-   "l": 62,
-   "units": 19.41,
-   "be": 0.528,
-   "shrunk": 0.5714,
+   "w": 92,
+   "l": 63,
+   "units": 19.23,
+   "be": 0.5282,
+   "shrunk": 0.5707,
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
-   "w": 138,
-   "l": 110,
-   "units": 13.18,
+   "w": 139,
+   "l": 111,
+   "units": 13.1,
    "be": 0.5281,
-   "shrunk": 0.547,
+   "shrunk": 0.5467,
    "status": "proven winner"
   },
   "CBB dog 20+": {
-   "w": 34,
+   "w": 35,
    "l": 23,
-   "units": 7.69,
-   "be": 0.5257,
-   "shrunk": 0.5514,
+   "units": 8.62,
+   "be": 0.5256,
+   "shrunk": 0.5556,
    "status": "proven winner"
   },
   "CBB dog 10-20": {
@@ -57,11 +57,11 @@
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
-   "w": 50,
+   "w": 51,
    "l": 29,
-   "units": 16.2,
-   "be": 0.5259,
-   "shrunk": 0.5814,
+   "units": 17.15,
+   "be": 0.5257,
+   "shrunk": 0.5846,
    "status": "proven winner"
   },
   "NHL ML fav": {
@@ -121,19 +121,19 @@
    "status": "learning"
   },
   "CBB conf 7-7.9": {
-   "w": 12,
+   "w": 13,
    "l": 11,
-   "units": -0.26,
-   "be": 0.527,
-   "shrunk": 0.5068,
+   "units": 0.55,
+   "be": 0.528,
+   "shrunk": 0.5135,
    "status": "learning"
   },
   "CBB fav": {
-   "w": 18,
+   "w": 19,
    "l": 18,
-   "units": -1.7,
-   "be": 0.5269,
-   "shrunk": 0.5,
+   "units": -0.75,
+   "be": 0.5265,
+   "shrunk": 0.5057,
    "status": "learning"
   },
   "CFB dog 10-20": {
@@ -170,10 +170,10 @@
   },
   "CFB conf 5.5-5.9": {
    "w": 17,
-   "l": 16,
-   "units": -0.28,
-   "be": 0.5236,
-   "shrunk": 0.506,
+   "l": 17,
+   "units": -1.28,
+   "be": 0.5234,
+   "shrunk": 0.5,
    "status": "learning"
   },
   "CFB conf under 5.5": {
@@ -453,9 +453,9 @@
   }
  ],
  "learned": {
-  "w": 6,
+  "w": 8,
   "l": 6,
-  "units": -0.66
+  "units": 1.08
  },
  "paused_until": null,
  "props": {
@@ -540,82 +540,82 @@
    "strong": false
   },
   "CFB passing_tds higher": {
-   "n": 86,
-   "hit": 0.3605,
-   "said": 0.486,
-   "gap": -0.058,
+   "n": 95,
+   "hit": 0.3579,
+   "said": 0.4847,
+   "gap": -0.0618,
    "status": "learning",
    "strong": false
   },
   "CFB passing_tds lower": {
-   "n": 86,
-   "hit": 0.6395,
-   "said": 0.514,
-   "gap": 0.058,
+   "n": 95,
+   "hit": 0.6421,
+   "said": 0.5153,
+   "gap": 0.0618,
    "status": "learning",
    "strong": false
   },
   "CFB passing_yds higher": {
-   "n": 87,
-   "hit": 0.4828,
+   "n": 96,
+   "hit": 0.4792,
    "said": 0.5,
-   "gap": -0.008,
+   "gap": -0.0102,
    "status": "learning",
    "strong": false
   },
   "CFB passing_yds lower": {
-   "n": 87,
-   "hit": 0.5172,
+   "n": 96,
+   "hit": 0.5208,
    "said": 0.5,
-   "gap": 0.008,
+   "gap": 0.0102,
    "status": "learning",
    "strong": false
   },
   "CFB rushing_yds higher": {
-   "n": 187,
-   "hit": 0.4225,
+   "n": 196,
+   "hit": 0.4184,
    "said": 0.4999,
-   "gap": -0.0504,
+   "gap": -0.054,
    "status": "learning",
    "strong": false
   },
   "CFB rushing_yds lower": {
-   "n": 187,
-   "hit": 0.5775,
+   "n": 196,
+   "hit": 0.5816,
    "said": 0.5001,
-   "gap": 0.0504,
+   "gap": 0.054,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_yds higher": {
-   "n": 303,
-   "hit": 0.5017,
-   "said": 0.5004,
-   "gap": 0.0009,
+   "n": 332,
+   "hit": 0.503,
+   "said": 0.5003,
+   "gap": 0.0021,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_yds lower": {
-   "n": 303,
-   "hit": 0.4983,
-   "said": 0.4996,
-   "gap": -0.0009,
+   "n": 332,
+   "hit": 0.497,
+   "said": 0.4997,
+   "gap": -0.0021,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_rec higher": {
-   "n": 207,
-   "hit": 0.43,
-   "said": 0.4831,
-   "gap": -0.0359,
+   "n": 227,
+   "hit": 0.4361,
+   "said": 0.4842,
+   "gap": -0.0334,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_rec lower": {
-   "n": 207,
-   "hit": 0.57,
-   "said": 0.5169,
-   "gap": 0.0359,
+   "n": 227,
+   "hit": 0.5639,
+   "said": 0.5158,
+   "gap": 0.0334,
    "status": "learning",
    "strong": false
   },
@@ -1300,26 +1300,26 @@
    "strong": false
   },
   "CFB conf 6-6.9 leaned side": {
-   "n": 27,
-   "hit": 0.3333,
-   "said": 0.5169,
-   "gap": -0.039,
+   "n": 28,
+   "hit": 0.3214,
+   "said": 0.5184,
+   "gap": -0.0431,
    "status": "learning",
    "strong": false
   },
   "CFB conf 5.5-5.9 leaned side": {
-   "n": 32,
-   "hit": 0.4062,
-   "said": 0.5168,
-   "gap": -0.0268,
+   "n": 35,
+   "hit": 0.3714,
+   "said": 0.5189,
+   "gap": -0.0382,
    "status": "learning",
    "strong": false
   },
   "CFB conf under 5.5 leaned side": {
-   "n": 715,
-   "hit": 0.4797,
+   "n": 787,
+   "hit": 0.4803,
    "said": 0.4927,
-   "gap": -0.0114,
+   "gap": -0.011,
    "status": "learning",
    "strong": false
   },
@@ -1436,5 +1436,5 @@
    "strong": false
   }
  },
- "updated": "11/28 03:14 PM"
+ "updated": "11/28 03:39 PM"
 }
