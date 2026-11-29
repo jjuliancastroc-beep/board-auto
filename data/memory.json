@@ -26,19 +26,19 @@
   },
   "CBB dog under 10": {
    "w": 97,
-   "l": 67,
-   "units": 19.64,
-   "be": 0.5285,
-   "shrunk": 0.5701,
+   "l": 69,
+   "units": 17.64,
+   "be": 0.5284,
+   "shrunk": 0.5648,
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
    "w": 148,
-   "l": 119,
-   "units": 13.32,
+   "l": 121,
+   "units": 11.32,
    "be": 0.5278,
-   "shrunk": 0.5457,
-   "status": "proven winner"
+   "shrunk": 0.5423,
+   "status": "learning"
   },
   "CBB dog 20+": {
    "w": 36,
@@ -50,18 +50,18 @@
   },
   "CBB dog 10-20": {
    "w": 65,
-   "l": 49,
-   "units": 9.07,
+   "l": 51,
+   "units": 7.07,
    "be": 0.5274,
-   "shrunk": 0.5488,
-   "status": "proven winner"
+   "shrunk": 0.5422,
+   "status": "learning"
   },
   "CBB conf 5.5-5.9": {
    "w": 56,
-   "l": 31,
-   "units": 19.7,
+   "l": 34,
+   "units": 16.7,
    "be": 0.5258,
-   "shrunk": 0.5912,
+   "shrunk": 0.5786,
    "status": "proven winner"
   },
   "NHL ML fav": {
@@ -130,10 +130,10 @@
   },
   "CBB fav": {
    "w": 21,
-   "l": 23,
-   "units": -3.98,
+   "l": 24,
+   "units": -4.98,
    "be": 0.5272,
-   "shrunk": 0.4894,
+   "shrunk": 0.4842,
    "status": "proven loser"
   },
   "CFB dog 10-20": {
@@ -520,6 +520,20 @@
    "from": "learning",
    "to": "proven loser",
    "text": "CFB conf 5.5-5.9: 22-24 (48%, -3.7 units). Counted as 49.0% after the pull toward 50/50; break-even 52.4%. Now proven loser - cash picks of this kind drop to $10."
+  },
+  {
+   "date": "2026-11-29",
+   "what": "CBB conf 6-6.9",
+   "from": "proven winner",
+   "to": "learning",
+   "text": "CBB conf 6-6.9: 148-121 (55%, +11.3 units). Counted as 54.2% after the pull toward 50/50; break-even 52.8%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-11-29",
+   "what": "CBB dog 10-20",
+   "from": "proven winner",
+   "to": "learning",
+   "text": "CBB dog 10-20: 65-51 (56%, +7.1 units). Counted as 54.2% after the pull toward 50/50; break-even 52.7%. Now learning - back to watching."
   }
  ],
  "learned": {
@@ -1506,5 +1520,5 @@
    "strong": false
   }
  },
- "updated": "11/29 03:58 PM"
+ "updated": "11/29 04:23 PM"
 }
