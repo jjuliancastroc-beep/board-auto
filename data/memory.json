@@ -1,35 +1,35 @@
 {
  "buckets": {
   "CFB dog under 10": {
-   "w": 12,
-   "l": 19,
-   "units": -8.06,
-   "be": 0.5225,
-   "shrunk": 0.4568,
+   "w": 14,
+   "l": 20,
+   "units": -7.13,
+   "be": 0.5215,
+   "shrunk": 0.4643,
    "status": "proven loser"
   },
   "CFB conf 6-6.9": {
-   "w": 15,
-   "l": 28,
-   "units": -14.47,
-   "be": 0.5242,
-   "shrunk": 0.4301,
+   "w": 16,
+   "l": 30,
+   "units": -15.54,
+   "be": 0.524,
+   "shrunk": 0.4271,
    "status": "proven loser"
   },
   "CFB fav": {
-   "w": 13,
-   "l": 19,
-   "units": -7.06,
-   "be": 0.5242,
-   "shrunk": 0.4634,
+   "w": 14,
+   "l": 21,
+   "units": -8.14,
+   "be": 0.5233,
+   "shrunk": 0.4588,
    "status": "proven loser"
   },
   "CBB dog under 10": {
    "w": 93,
-   "l": 64,
-   "units": 19.15,
+   "l": 65,
+   "units": 18.15,
    "be": 0.5282,
-   "shrunk": 0.57,
+   "shrunk": 0.5673,
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
@@ -58,10 +58,10 @@
   },
   "CBB conf 5.5-5.9": {
    "w": 53,
-   "l": 29,
-   "units": 19.02,
-   "be": 0.5255,
-   "shrunk": 0.5909,
+   "l": 31,
+   "units": 17.02,
+   "be": 0.5257,
+   "shrunk": 0.5821,
    "status": "proven winner"
   },
   "NHL ML fav": {
@@ -130,19 +130,19 @@
   },
   "CBB fav": {
    "w": 20,
-   "l": 19,
-   "units": -0.83,
-   "be": 0.5266,
-   "shrunk": 0.5056,
+   "l": 20,
+   "units": -1.83,
+   "be": 0.5268,
+   "shrunk": 0.5,
    "status": "learning"
   },
   "CFB dog 10-20": {
    "w": 13,
-   "l": 15,
-   "units": -3.18,
-   "be": 0.5248,
-   "shrunk": 0.4872,
-   "status": "learning"
+   "l": 17,
+   "units": -5.18,
+   "be": 0.5247,
+   "shrunk": 0.475,
+   "status": "proven loser"
   },
   "NBA dog under 10": {
    "w": 13,
@@ -162,26 +162,26 @@
   },
   "CFB dog 20+": {
    "w": 4,
-   "l": 4,
-   "units": -0.44,
-   "be": 0.5266,
-   "shrunk": 0.5,
+   "l": 5,
+   "units": -1.44,
+   "be": 0.5263,
+   "shrunk": 0.4915,
    "status": "learning"
   },
   "CFB conf 5.5-5.9": {
-   "w": 20,
-   "l": 20,
-   "units": -1.66,
-   "be": 0.5245,
+   "w": 22,
+   "l": 22,
+   "units": -1.73,
+   "be": 0.5237,
    "shrunk": 0.5,
    "status": "learning"
   },
   "CFB conf under 5.5": {
    "w": 2,
-   "l": 4,
-   "units": -2.16,
-   "be": 0.5218,
-   "shrunk": 0.4821,
+   "l": 6,
+   "units": -4.16,
+   "be": 0.5194,
+   "shrunk": 0.4655,
    "status": "learning"
   },
   "NBA dog 10-20": {
@@ -478,6 +478,13 @@
    "from": "proven loser",
    "to": "learning",
    "text": "CFB conf 5.5-5.9: 20-20 (50%, -1.7 units). Counted as 50.0% after the pull toward 50/50; break-even 52.4%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-11-28",
+   "what": "CFB dog 10-20",
+   "from": "learning",
+   "to": "proven loser",
+   "text": "CFB dog 10-20: 13-17 (43%, -5.2 units). Counted as 47.5% after the pull toward 50/50; break-even 52.5%. Now proven loser - cash picks of this kind drop to $10."
   }
  ],
  "learned": {
@@ -488,18 +495,18 @@
  "paused_until": null,
  "props": {
   "CBB assists higher": {
-   "n": 285,
-   "hit": 0.4667,
-   "said": 0.4707,
-   "gap": -0.003,
+   "n": 287,
+   "hit": 0.4634,
+   "said": 0.4706,
+   "gap": -0.0053,
    "status": "learning",
    "strong": false
   },
   "CBB assists lower": {
-   "n": 285,
-   "hit": 0.5333,
-   "said": 0.5293,
-   "gap": 0.003,
+   "n": 287,
+   "hit": 0.5366,
+   "said": 0.5294,
+   "gap": 0.0053,
    "status": "learning",
    "strong": false
   },
@@ -536,18 +543,18 @@
    "strong": false
   },
   "CBB points higher": {
-   "n": 476,
-   "hit": 0.4328,
-   "said": 0.4895,
-   "gap": -0.0469,
+   "n": 478,
+   "hit": 0.431,
+   "said": 0.4893,
+   "gap": -0.0482,
    "status": "learning",
    "strong": false
   },
   "CBB points lower": {
-   "n": 476,
-   "hit": 0.5672,
-   "said": 0.5105,
-   "gap": 0.0469,
+   "n": 478,
+   "hit": 0.569,
+   "said": 0.5107,
+   "gap": 0.0482,
    "status": "proven winner",
    "strong": false
   },
@@ -1400,10 +1407,10 @@
    "strong": false
   },
   "CBB conf under 5.5 leaned side": {
-   "n": 991,
-   "hit": 0.4208,
-   "said": 0.4798,
-   "gap": -0.0536,
+   "n": 995,
+   "hit": 0.4191,
+   "said": 0.4797,
+   "gap": -0.0551,
    "status": "learning",
    "strong": false
   },
@@ -1464,5 +1471,5 @@
    "strong": false
   }
  },
- "updated": "11/28 05:44 PM"
+ "updated": "11/28 06:09 PM"
 }
