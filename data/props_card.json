@@ -919,6 +919,65 @@
  },
  "2026-11-29": {
   "singles": [],
-  "parlays": []
+  "parlays": [
+   {
+    "name": "Prop parlay 1",
+    "legs": [
+     {
+      "id": "2026-11-29|5313869|points",
+      "pick": "Tristian Ford Lower 13.5 Points",
+      "player": "Tristian Ford",
+      "sport": "CBB",
+      "game": "Memphis Tigers @ Dayton Flyers",
+      "event_id": "401911189",
+      "stat": "points",
+      "side": "lower",
+      "line": 13.5,
+      "p": 0.561,
+      "mkt": 0.512,
+      "edge": 4.9,
+      "conf": 5.5,
+      "playable_to": null,
+      "start": "2026-11-29T18:00:00Z",
+      "time": "Sun 12:00 PM CT",
+      "added_at": "08:17",
+      "status": "OPEN",
+      "odds": "-117",
+      "mult": 1.0
+     },
+     {
+      "id": "2026-11-29|4873093|points",
+      "pick": "Dedan Thomas Jr. Lower 17.5 Points",
+      "player": "Dedan Thomas Jr.",
+      "sport": "CBB",
+      "game": "Queens University Royals @ Houston Cougars",
+      "event_id": "401922232",
+      "stat": "points",
+      "side": "lower",
+      "line": 17.5,
+      "p": 0.633,
+      "mkt": 0.584,
+      "edge": 4.9,
+      "conf": 5.5,
+      "playable_to": null,
+      "start": "2026-11-29T21:00:00Z",
+      "time": "Sun 3:00 PM CT",
+      "added_at": "08:17",
+      "status": "OPEN",
+      "odds": "-159",
+      "mult": 0.82
+     }
+    ],
+    "stake": 15,
+    "lean_only": true,
+    "chance": 0.355,
+    "pays": 2.46,
+    "need": 0.407,
+    "status": "OPEN",
+    "added_at": "08:17",
+    "placed": false,
+    "why": "Two leans, no PLAY anchor (your parlay rule): Tristian Ford Lower 13.5 Points (5.5) + Dedan Thomas Jr. Lower 17.5 Points (5.5). Different games. Pays 2.46x on Underdog."
+   }
+  ]
  }
 }
