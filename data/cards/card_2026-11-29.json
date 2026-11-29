@@ -20,8 +20,8 @@
     ],
     "total": 37.5,
     "total_open": 39.5,
-    "home_ml": -252,
-    "away_ml": 208,
+    "home_ml": -250,
+    "away_ml": 206,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 4.7,
@@ -117,7 +117,7 @@
     "factors": [
      "Rest: Raiders 7 day(s), Browns 14 day(s)",
      "Line moved 3.5 pts toward Cleveland Browns since open (-2.5 to -6 home)",
-     "Kickoff forecast: wind 9 mph (gusts 9), 45F, rain chance 98%",
+     "Kickoff forecast: wind 14 mph (gusts 28), 47F, rain chance 87%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
@@ -127,15 +127,15 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 9.0,
-     "gust": 9.0,
-     "rain": 98,
-     "temp": 45,
-     "src": "NWS"
+     "wind": 14.4,
+     "gust": 28.0,
+     "rain": 87,
+     "temp": 46.8,
+     "src": "Open-Meteo"
     },
     "weather": {
      "text": "Rain",
-     "temp": 47
+     "temp": 50
     },
     "total_model": 47.8,
     "gap_a": -1.3,
@@ -148,11 +148,11 @@
     "playable_to": null,
     "sim_cover": 0.579,
     "history": {
-     "adj": 0.1,
+     "adj": 0.09,
      "key": "spread dog",
-     "w": 283,
-     "l": 229,
-     "text": "Our record on spread dog: 283-229 (last 60 days, recent counts more) -> +0.10 to confidence"
+     "w": 284,
+     "l": 230,
+     "text": "Our record on spread dog: 284-230 (last 60 days, recent counts more) -> +0.09 to confidence"
     },
     "test_record": {
      "w": 66,
@@ -173,385 +173,10 @@
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.1
+     "our history": 0.09
     },
     "total_gap": 10.3,
     "total_lean": "Over 37.5 (season scoring says 47.8) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401873091",
-    "sport": "NFL",
-    "game": "Seattle Seahawks @ San Francisco 49ers",
-    "home": "San Francisco 49ers",
-    "away": "Seattle Seahawks",
-    "time": "Sun 3:25 PM CT",
-    "start": "2026-11-29T21:25Z",
-    "book": "DraftKings",
-    "line": "SEA -1.5",
-    "home_line": 1.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -104,
-     -115
-    ],
-    "total": 40.5,
-    "total_open": 46.5,
-    "home_ml": -102,
-    "away_ml": -115,
-    "model_a_name": "FPI",
-    "model_b_name": "Ratings",
-    "model_a": -0.4,
-    "model_b": 6.0,
-    "games_played": [
-     9,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "6-4",
-     "9-1"
-    ],
-    "venue": "Levi's Stadium",
-    "tv": "Fox",
-    "indoor": false,
-    "inj_home": [
-     {
-      "player": "Jordan Watkins",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "player": "Ephesians Prysock",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "player": "Khalid Kareem",
-      "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "player": "Enrique Cruz Jr.",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "player": "Brock Purdy",
-      "pos": "QB",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Jalen Milroe",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "status": "Out"
-     },
-     {
-      "player": "Quenton Nelson",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Jarran Reed",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "player": "Abraham Lucas",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "player": "Chase Lundt",
-      "pos": "OT",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jadarian Price",
-      "Jaxon Smith-Njigba",
-      "Sam Darnold"
-     ],
-     [
-      "Christian McCaffrey",
-      "George Kittle",
-      "Mac Jones"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     14,
-     7
-    ],
-    "form5": [
-     3.8,
-     9.8
-    ],
-    "decision": "PASS",
-    "reason": "Veto: QB Jalen Milroe (Seattle Seahawks) Out - QB rule: no bet on this game until settled; QB Brock Purdy (San Francisco 49ers) Out - QB rule: no bet on this game until settled",
-    "flags": [
-     "QB Jalen Milroe (Seattle Seahawks) Out - QB rule: no bet on this game until settled",
-     "QB Brock Purdy (San Francisco 49ers) Out - QB rule: no bet on this game until settled",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Seahawks 14 day(s), 49ers 7 day(s)",
-     "Line moved 3 pts toward Seattle Seahawks since open (-1.5 to +1.5 home)",
-     "Kickoff forecast: wind 14 mph (gusts 14), 66F, rain chance 27%",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +9.8 a game, theirs +3.8)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Either starting QB is ruled out or downgraded"
-    ],
-    "wind": {
-     "wind": 14.0,
-     "gust": 14.0,
-     "rain": 27,
-     "temp": 66,
-     "src": "NWS"
-    },
-    "weather": {
-     "text": "Showers",
-     "temp": 66
-    },
-    "total_model": 46.9,
-    "veto_sides": [
-     "game",
-     "game"
-    ],
-    "gap_a": 1.1,
-    "gap_b": 7.5,
-    "gap_min": 7.5,
-    "pick": "San Francisco 49ers +1.5",
-    "price": -115,
-    "side": "home",
-    "fair_line": -2.8,
-    "playable_to": null,
-    "sim_cover": 0.629,
-    "history": {
-     "adj": 0.1,
-     "key": "spread dog",
-     "w": 283,
-     "l": 229,
-     "text": "Our record on spread dog: 283-229 (last 60 days, recent counts more) -> +0.10 to confidence"
-    },
-    "test_record": {
-     "w": 66,
-     "l": 74,
-     "n": 140,
-     "win": 0.471
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 3.6,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 0.0,
-     "models": 0.5,
-     "starters": 0.0,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.1
-    },
-    "total_gap": 6.4,
-    "total_lean": "Over 40.5 (season scoring says 46.9) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401873092",
-    "sport": "NFL",
-    "game": "Washington Commanders @ Arizona Cardinals",
-    "home": "Arizona Cardinals",
-    "away": "Washington Commanders",
-    "time": "Sun 3:25 PM CT",
-    "start": "2026-11-29T21:25Z",
-    "book": "DraftKings",
-    "line": "WSH -6",
-    "home_line": 6.0,
-    "home_line_open": 4.5,
-    "spread_odds": [
-     -113,
-     -106
-    ],
-    "total": 42.5,
-    "total_open": 47.5,
-    "home_ml": 252,
-    "away_ml": -310,
-    "model_a_name": "FPI",
-    "model_b_name": "Ratings",
-    "model_a": -2.9,
-    "model_b": -3.4,
-    "games_played": [
-     10,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "4-5-1",
-     "3-8"
-    ],
-    "venue": "State Farm Stadium",
-    "tv": "Fox",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Joey Aguilar",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "player": "Starling Thomas V",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "player": "Kingsley Eguakun",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Jon Gaines II",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Carson Beck",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "player": "Andrew Billings",
-      "pos": "DT",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Athan Kaliakmanis",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "player": "Amik Robertson",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "player": "Tanoa Togiai",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Robert Henry Jr.",
-      "pos": "RB",
-      "status": "Out"
-     },
-     {
-      "player": "Ricky Barber",
-      "pos": "DT",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Antonio Williams",
-      "Jayden Daniels"
-     ],
-     [
-      "Josh Johnson",
-      "Trey McBride",
-      "Tyler Allgeier"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     6,
-     7
-    ],
-    "form5": [
-     1.8,
-     -16.0
-    ],
-    "decision": "PASS",
-    "reason": "Veto: QB Athan Kaliakmanis (Washington Commanders) Out - QB rule: no bet on this game until settled; QB Joey Aguilar (Arizona Cardinals) Out - QB rule: no bet on this game until settled; QB Carson Beck (Arizona Cardinals) Out - QB rule: no bet on this game until settled",
-    "flags": [
-     "QB Athan Kaliakmanis (Washington Commanders) Out - QB rule: no bet on this game until settled",
-     "QB Joey Aguilar (Arizona Cardinals) Out - QB rule: no bet on this game until settled",
-     "QB Carson Beck (Arizona Cardinals) Out - QB rule: no bet on this game until settled"
-    ],
-    "factors": [
-     "Rest: Commanders 6 day(s), Cardinals 7 day(s)",
-     "Line moved 1.5 pts toward Washington Commanders since open (+4.5 to +6 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -16.0 a game, theirs +1.8)"
-    ],
-    "invalidation": [
-     "Either starting QB is ruled out or downgraded"
-    ],
-    "total_model": 46.4,
-    "veto_sides": [
-     "game",
-     "game",
-     "game"
-    ],
-    "gap_a": 3.1,
-    "gap_b": 2.6,
-    "gap_min": 3.1,
-    "pick": "Arizona Cardinals +6",
-    "price": -106,
-    "side": "home",
-    "fair_line": 3.2,
-    "playable_to": null,
-    "sim_cover": 0.586,
-    "history": {
-     "adj": 0.1,
-     "key": "spread dog",
-     "w": 283,
-     "l": 229,
-     "text": "Our record on spread dog: 283-229 (last 60 days, recent counts more) -> +0.10 to confidence"
-    },
-    "test_record": {
-     "w": 66,
-     "l": 74,
-     "n": 140,
-     "win": 0.471
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 2.8,
-    "components": {
-     "efficiency": 0.51,
-     "veto": 0.0,
-     "models": 0.5,
-     "starters": 0.0,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.1
-    },
-    "total_gap": 3.9
    }
   ],
   "n_past": 167,
@@ -566,159 +191,6 @@
   "sport": "NBA",
   "games": [
    {
-    "id": "401910051",
-    "sport": "NBA",
-    "game": "Los Angeles Lakers @ Memphis Grizzlies",
-    "home": "Memphis Grizzlies",
-    "away": "Los Angeles Lakers",
-    "time": "Sun 3:00 PM CT",
-    "start": "2026-11-29T21:00Z",
-    "book": "DraftKings",
-    "line": "LAL -4.5",
-    "home_line": 4.5,
-    "home_line_open": 3.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 228.5,
-    "total_open": 229.5,
-    "home_ml": 169,
-    "away_ml": -203,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 4.7,
-    "model_b": 9.0,
-    "games_played": [
-     19,
-     20
-    ],
-    "neutral": false,
-    "records": [
-     "15-4",
-     "15-5"
-    ],
-    "venue": "FedExForum",
-    "tv": "Spectrum Sports Net, Spectrum Sports Net +, DAZN MEM",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Zach Edey",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Scotty Pippen Jr.",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Cameron Boozer",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jerami Grant",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "GG Jackson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Richie Saunders",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [],
-    "stars": [
-     [
-      "Austin Reaves",
-      "Luka Doncic",
-      "Walker Kessler"
-     ],
-     [
-      "Cam Spencer",
-      "Cedric Coward",
-      "Ty Jerome"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     1.2,
-     9.6
-    ],
-    "decision": "CASH",
-    "reason": "Locked as a main at 03:21. Both models clear the bar, confidence 7.0. Past-games test for this kind of pick: 45.6% over 125.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Lakers 2 day(s), Grizzlies 2 day(s)",
-     "Line moved 1 pts toward Los Angeles Lakers since open (+3.5 to +4.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +9.6 a game, theirs +1.2)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Line moves past -0.2",
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 230.3,
-    "gap_a": 9.2,
-    "gap_b": 13.5,
-    "gap_min": 9.2,
-    "pick": "Memphis Grizzlies +3.5",
-    "price": -105,
-    "side": "home",
-    "fair_line": -6.9,
-    "playable_to": -0.2,
-    "sim_cover": 0.818,
-    "history": {
-     "adj": 0.09,
-     "key": "NBA spread dog",
-     "w": 17,
-     "l": 12,
-     "text": "Our record on NBA spread dog: 17-12 (last 60 days, recent counts more) -> +0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 7.0,
-    "components": {
-     "efficiency": 0.91,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.09
-    },
-    "total_gap": 1.8,
-    "stake": 25,
-    "now_says": "CASH Memphis Grizzlies +4.5 7.1",
-    "locked": true
-   },
-   {
     "id": "401910055",
     "sport": "NBA",
     "game": "Orlando Magic @ Detroit Pistons",
@@ -727,17 +199,17 @@
     "time": "Sun 5:00 PM CT",
     "start": "2026-11-29T23:00Z",
     "book": "DraftKings",
-    "line": "DET -4.5",
-    "home_line": -4.5,
+    "line": "DET -3.5",
+    "home_line": -3.5,
     "home_line_open": -5.5,
     "spread_odds": [
-     -115,
-     -106
+     -102,
+     -119
     ],
     "total": 206.5,
     "total_open": 208.5,
-    "home_ml": -185,
-    "away_ml": 155,
+    "home_ml": -179,
+    "away_ml": 150,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 9.2,
@@ -845,7 +317,7 @@
     ],
     "factors": [
      "Rest: Magic 1 day(s), Pistons 2 day(s)",
-     "Line moved 1 pts toward Orlando Magic since open (-5.5 to -4.5 home)",
+     "Line moved 2 pts toward Orlando Magic since open (-5.5 to -3.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)",
      "Last 5 games agree (our side +6.6 a game, theirs -3.2)"
@@ -855,15 +327,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 219.3,
-    "gap_a": 4.7,
-    "gap_b": -0.2,
-    "gap_min": 4.7,
-    "pick": "Detroit Pistons -4.5",
-    "price": -106,
+    "gap_a": 5.7,
+    "gap_b": 0.8,
+    "gap_min": 5.7,
+    "pick": "Detroit Pistons -3.5",
+    "price": -119,
     "side": "home",
     "fair_line": -6.7,
     "playable_to": null,
-    "sim_cover": 0.571,
+    "sim_cover": 0.602,
     "history": {
      "adj": -0.05,
      "key": "NBA spread fav",
@@ -880,9 +352,9 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 4.9,
+    "conf": 5.0,
     "components": {
-     "efficiency": 0.52,
+     "efficiency": 0.63,
      "veto": 1.5,
      "models": 0.5,
      "starters": 0.75,
@@ -894,306 +366,6 @@
     },
     "total_gap": 12.8,
     "total_lean": "Over 206.5 (season scoring says 219.3) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401910058",
-    "sport": "NBA",
-    "game": "New Orleans Pelicans @ Portland Trail Blazers",
-    "home": "Portland Trail Blazers",
-    "away": "New Orleans Pelicans",
-    "time": "Sun 5:00 PM CT",
-    "start": "2026-11-29T23:00Z",
-    "book": "DraftKings",
-    "line": "POR -10.5",
-    "home_line": -10.5,
-    "home_line_open": -9.5,
-    "spread_odds": [
-     -110,
-     -110
-    ],
-    "total": 228.5,
-    "total_open": 230.5,
-    "home_ml": -438,
-    "away_ml": 341,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 14.2,
-    "model_b": 23.4,
-    "games_played": [
-     20,
-     19
-    ],
-    "neutral": false,
-    "records": [
-     "6-14",
-     "13-6"
-    ],
-    "venue": "Moda Center",
-    "tv": "BlazerVision, GCSEN, Pelicans.com",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Chris Youngblood",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Ja Morant",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Yang Hansen",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Damian Lillard",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Vit Krejci",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Shaedon Sharpe",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Bennedict Mathurin",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Julian Reese",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Dejounte Murray",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Derik Queen",
-      "Jeremiah Fears",
-      "Zion Williamson"
-     ],
-     [
-      "Damian Lillard",
-      "Deni Avdija",
-      "Donovan Clingan"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -9.0,
-     10.6
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "Star Damian Lillard (Portland Trail Blazers) Out",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Pelicans 2 day(s), Blazers 2 day(s)",
-     "Line moved 1 pts toward Portland Trail Blazers since open (-9.5 to -10.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +10.6 a game, theirs -9.0)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 231.0,
-    "gap_a": 3.7,
-    "gap_b": 12.9,
-    "gap_min": 12.9,
-    "pick": "Portland Trail Blazers -10.5",
-    "price": -110,
-    "side": "home",
-    "fair_line": -18.8,
-    "playable_to": null,
-    "sim_cover": 0.746,
-    "history": {
-     "adj": -0.05,
-     "key": "NBA spread fav",
-     "w": 18,
-     "l": 19,
-     "text": "Our record on NBA spread fav: 18-19 (last 60 days, recent counts more) -> -0.05 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 4.8,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.05
-    },
-    "total_gap": 2.5
-   },
-   {
-    "id": "401910052",
-    "sport": "NBA",
-    "game": "Boston Celtics @ San Antonio Spurs",
-    "home": "San Antonio Spurs",
-    "away": "Boston Celtics",
-    "time": "Sun 3:00 PM CT",
-    "start": "2026-11-29T21:00Z",
-    "book": "DraftKings",
-    "line": "SA -3.5",
-    "home_line": -3.5,
-    "home_line_open": -5.5,
-    "spread_odds": [
-     -106,
-     -114
-    ],
-    "total": 215.5,
-    "total_open": 211.5,
-    "home_ml": -173,
-    "away_ml": 146,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 5.1,
-    "model_b": 5.6,
-    "games_played": [
-     19,
-     20
-    ],
-    "neutral": false,
-    "records": [
-     "12-7",
-     "16-4"
-    ],
-    "venue": "Frost Bank Center",
-    "tv": "NBA TV, DAZN SAS",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Tobias Harris",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jayden Quaintance",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Mitchell Robinson",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jayson Tatum",
-      "Neemias Queta",
-      "Paul George"
-     ],
-     [
-      "Dylan Harper",
-      "Stephon Castle",
-      "Victor Wembanyama"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     1.6,
-     9.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Celtics 2 day(s), Spurs 2 day(s)",
-     "Line moved 2 pts toward Boston Celtics since open (-5.5 to -3.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +9.8 a game, theirs +1.6)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 217.4,
-    "gap_a": 1.6,
-    "gap_b": 2.1,
-    "gap_min": 2.1,
-    "pick": "San Antonio Spurs -3.5",
-    "price": -114,
-    "side": "home",
-    "fair_line": -5.3,
-    "playable_to": null,
-    "sim_cover": 0.558,
-    "history": {
-     "adj": -0.05,
-     "key": "NBA spread fav",
-     "w": 18,
-     "l": 19,
-     "text": "Our record on NBA spread fav: 18-19 (last 60 days, recent counts more) -> -0.05 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.23,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.05
-    },
-    "total_gap": 1.9
    },
    {
     "id": "401910059",
@@ -1262,7 +434,7 @@
      {
       "player": "Yanic Konan Niederhauser",
       "pos": "C",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Bradley Beal",
@@ -1353,6 +525,157 @@
     "total_lean": "Over 215.5 (season scoring says 224.8) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401910056",
+    "sport": "NBA",
+    "game": "Atlanta Hawks @ New York Knicks",
+    "home": "New York Knicks",
+    "away": "Atlanta Hawks",
+    "time": "Sun 5:00 PM CT",
+    "start": "2026-11-29T23:00Z",
+    "book": "DraftKings",
+    "line": "NY -5.5",
+    "home_line": -5.5,
+    "home_line_open": -7.5,
+    "spread_odds": [
+     -106,
+     -115
+    ],
+    "total": 218.5,
+    "total_open": 218.5,
+    "home_ml": -217,
+    "away_ml": 180,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 5.6,
+    "model_b": 4.1,
+    "games_played": [
+     18,
+     19
+    ],
+    "neutral": false,
+    "records": [
+     "12-6",
+     "12-7"
+    ],
+    "venue": "Madison Square Garden",
+    "tv": "",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Josh Hart",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Andre Drummond",
+      "pos": "C",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Jock Landale",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Asa Newell",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "CJ McCollum",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Mouhamed Gueye",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Henri Veesaar",
+      "pos": "C",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Jalen Johnson",
+      "Nickeil Alexander-Walker"
+     ],
+     [
+      "Jalen Brunson",
+      "Karl-Anthony Towns"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     7.4,
+     5.4
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Hawks 2 day(s), Knicks 2 day(s)",
+     "Line moved 2 pts toward Atlanta Hawks since open (-7.5 to -5.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 220.0,
+    "gap_a": 0.1,
+    "gap_b": -1.4,
+    "gap_min": 1.4,
+    "pick": "Atlanta Hawks +5.5",
+    "price": -106,
+    "side": "away",
+    "fair_line": 4.9,
+    "playable_to": null,
+    "sim_cover": 0.521,
+    "history": {
+     "adj": 0.09,
+     "key": "NBA spread dog",
+     "w": 17,
+     "l": 12,
+     "text": "Our record on NBA spread dog: 17-12 (last 60 days, recent counts more) -> +0.09 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.9,
+    "components": {
+     "efficiency": 0.16,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.09
+    },
+    "total_gap": 1.5
+   },
+   {
     "id": "401910053",
     "sport": "NBA",
     "game": "Phoenix Suns @ Utah Jazz",
@@ -1370,8 +693,8 @@
     ],
     "total": 221.5,
     "total_open": 224.5,
-    "home_ml": 155,
-    "away_ml": -185,
+    "home_ml": 160,
+    "away_ml": -191,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -1.4,
@@ -1488,6 +811,177 @@
      "our history": 0.09
     },
     "total_gap": 4.4
+   },
+   {
+    "id": "401910058",
+    "sport": "NBA",
+    "game": "New Orleans Pelicans @ Portland Trail Blazers",
+    "home": "Portland Trail Blazers",
+    "away": "New Orleans Pelicans",
+    "time": "Sun 5:00 PM CT",
+    "start": "2026-11-29T23:00Z",
+    "book": "DraftKings",
+    "line": "POR -11.5",
+    "home_line": -11.5,
+    "home_line_open": -9.5,
+    "spread_odds": [
+     -107,
+     -113
+    ],
+    "total": 229.5,
+    "total_open": 230.5,
+    "home_ml": -518,
+    "away_ml": 394,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 14.2,
+    "model_b": 23.4,
+    "games_played": [
+     20,
+     19
+    ],
+    "neutral": false,
+    "records": [
+     "6-14",
+     "13-6"
+    ],
+    "venue": "Moda Center",
+    "tv": "BlazerVision, GCSEN, Pelicans.com",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Chris Youngblood",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Yang Hansen",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Damian Lillard",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Vit Krejci",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Shaedon Sharpe",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Zion Williamson",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Bennedict Mathurin",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Julian Reese",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Dejounte Murray",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Derik Queen",
+      "Jeremiah Fears",
+      "Zion Williamson"
+     ],
+     [
+      "Damian Lillard",
+      "Deni Avdija",
+      "Donovan Clingan"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     -9.0,
+     10.6
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Star Zion Williamson (New Orleans Pelicans) Day-To-Day; Star Damian Lillard (Portland Trail Blazers) Out",
+    "flags": [
+     "Star Zion Williamson (New Orleans Pelicans) Day-To-Day",
+     "Star Damian Lillard (Portland Trail Blazers) Out",
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Pelicans 2 day(s), Blazers 2 day(s)",
+     "Line moved 2 pts toward Portland Trail Blazers since open (-9.5 to -11.5 home)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +10.6 a game, theirs -9.0)"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 231.0,
+    "veto_sides": [
+     "game"
+    ],
+    "gap_a": 2.7,
+    "gap_b": 11.9,
+    "gap_min": 11.9,
+    "pick": "Portland Trail Blazers -11.5",
+    "price": -113,
+    "side": "home",
+    "fair_line": -18.8,
+    "playable_to": null,
+    "sim_cover": 0.72,
+    "history": {
+     "adj": -0.05,
+     "key": "NBA spread fav",
+     "w": 18,
+     "l": 19,
+     "text": "Our record on NBA spread fav: 18-19 (last 60 days, recent counts more) -> -0.05 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": true,
+    "conf": 3.1,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 0.0,
+     "models": 0.5,
+     "starters": 0.0,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.05
+    },
+    "total_gap": 1.5
    },
    {
     "id": "401910060",
@@ -1673,13 +1167,13 @@
     "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -115,
-     -105
+     -108,
+     -112
     ],
-    "total": 223.5,
+    "total": 224.5,
     "total_open": 221.5,
-    "home_ml": 125,
-    "away_ml": -148,
+    "home_ml": 121,
+    "away_ml": -143,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 1.0,
@@ -1699,16 +1193,6 @@
     "inj_home": [
      {
       "player": "Immanuel Quickley",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Collin Murray-Boyles",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Ja'Kobe Walter",
       "pos": "G",
       "status": "Day-To-Day"
      },
@@ -1773,7 +1257,7 @@
     "gap_b": 2.1,
     "gap_min": 3.5,
     "pick": "Toronto Raptors +2.5",
-    "price": -105,
+    "price": -112,
     "side": "home",
     "fair_line": -0.3,
     "playable_to": null,
@@ -1806,120 +1290,7 @@
      "situational": 0.5,
      "our history": 0.09
     },
-    "total_gap": 3.7
-   },
-   {
-    "id": "401910056",
-    "sport": "NBA",
-    "game": "Atlanta Hawks @ New York Knicks",
-    "home": "New York Knicks",
-    "away": "Atlanta Hawks",
-    "time": "Sun 5:00 PM CT",
-    "start": "2026-11-29T23:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 5.6,
-    "model_b": 4.1,
-    "games_played": [
-     18,
-     19
-    ],
-    "neutral": false,
-    "records": [
-     "12-6",
-     "12-7"
-    ],
-    "venue": "Madison Square Garden",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Miles McBride",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Andre Drummond",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Josh Hart",
-      "pos": "G",
-      "status": "Day-To-Day"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Jock Landale",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Asa Newell",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "CJ McCollum",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Mouhamed Gueye",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Henri Veesaar",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jalen Johnson",
-      "Nickeil Alexander-Walker"
-     ],
-     [
-      "Jalen Brunson",
-      "Karl-Anthony Towns"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     7.4,
-     5.4
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Rest: Hawks 2 day(s), Knicks 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [],
-    "total_model": 220.0
+    "total_gap": 2.7
    }
   ],
   "n_past": 286,
@@ -2174,124 +1545,6 @@
     "locked": true
    },
    {
-    "id": "401925831",
-    "sport": "CBB",
-    "game": "North Dakota State Bison @ Boise State Broncos",
-    "home": "Boise State Broncos",
-    "away": "North Dakota State Bison",
-    "time": "Sun 3:00 PM CT",
-    "start": "2026-11-29T21:00Z",
-    "book": "DraftKings",
-    "line": "BOIS -14.5",
-    "home_line": -14.5,
-    "home_line_open": -9.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 153.5,
-    "total_open": 152.5,
-    "home_ml": -850,
-    "away_ml": 575,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 12.2,
-    "model_b": 6.2,
-    "games_played": [
-     10,
-     8
-    ],
-    "neutral": true,
-    "records": [
-     "3-7",
-     "6-2"
-    ],
-    "venue": "Mountain America Center",
-    "tv": "CW",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Kaden Tate",
-      "Max Iversen",
-      "Rob Diaz III"
-     ],
-     [
-      "Aginaldo Neto",
-      "Dovydas Butka",
-      "Spencer Ahrens"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     1
-    ],
-    "form5": [
-     1.0,
-     1.2
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Bison 1 day(s), Broncos 1 day(s)",
-     "Line moved 5 pts toward Boise State Broncos since open (-9.5 to -14.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 160.4,
-    "gap_a": -2.3,
-    "gap_b": -8.3,
-    "gap_min": 8.3,
-    "pick": "North Dakota State Bison +14.5",
-    "price": -115,
-    "side": "away",
-    "fair_line": 9.2,
-    "playable_to": null,
-    "sim_cover": 0.684,
-    "history": {
-     "adj": 0.25,
-     "key": "CBB spread dog",
-     "w": 197,
-     "l": 140,
-     "text": "Our record on CBB spread dog: 197-140 (last 60 days, recent counts more) -> +0.25 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 6.2,
-    "components": {
-     "efficiency": 0.92,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.25
-    },
-    "total_gap": 6.9,
-    "total_lean": "Over 153.5 (season scoring says 160.4) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401925898",
     "sport": "CBB",
     "game": "Norfolk State Spartans @ Washington Huskies",
@@ -2307,7 +1560,7 @@
      -112,
      -108
     ],
-    "total": 144.5,
+    "total": 143.5,
     "total_open": 146.5,
     "home_ml": -9000,
     "away_ml": 2500,
@@ -2406,7 +1659,7 @@
      "situational": 0.5,
      "our history": 0.25
     },
-    "total_gap": 4.3
+    "total_gap": 5.3
    },
    {
     "id": "401922213",
@@ -2424,7 +1677,7 @@
      -106,
      -114
     ],
-    "total": 145.5,
+    "total": 146.5,
     "total_open": 147.5,
     "home_ml": 130,
     "away_ml": -155,
@@ -2521,8 +1774,8 @@
      "situational": 0.5,
      "our history": 0.25
     },
-    "total_gap": 9.0,
-    "total_lean": "Over 145.5 (season scoring says 154.5) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.0,
+    "total_lean": "Over 146.5 (season scoring says 154.5) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401925830",
@@ -2869,194 +2122,6 @@
     "total_lean": "Over 140.5 (season scoring says 147.9) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401929368",
-    "sport": "CBB",
-    "game": "Tarleton State Texans @ Texas Southern Tigers",
-    "home": "Texas Southern Tigers",
-    "away": "Tarleton State Texans",
-    "time": "Sun 3:00 PM CT",
-    "start": "2026-11-29T21:00Z",
-    "book": "DraftKings",
-    "line": "TAR -3.5",
-    "home_line": 3.5,
-    "home_line_open": 6.5,
-    "spread_odds": [
-     -111,
-     -109
-    ],
-    "total": 151.5,
-    "total_open": 155.5,
-    "home_ml": 150,
-    "away_ml": -180,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -2.1,
-    "model_b": -3.5,
-    "games_played": [
-     7,
-     7
-    ],
-    "neutral": false,
-    "records": [
-     "4-3",
-     "1-6"
-    ],
-    "venue": "H&PE Arena",
-    "tv": "SWAC TV",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Franck Emmou",
-      "Leroy Kelly IV"
-     ],
-     [
-      "Ben Vungo",
-      "Jason Kimbrough",
-      "Karris Bilal"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     8
-    ],
-    "form5": [
-     -1.0,
-     -8.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Texans 5 day(s), Tigers 8 day(s)",
-     "Line moved 3 pts toward Texas Southern Tigers since open (+6.5 to +3.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -8.2 a game, theirs -1.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 160.9,
-    "gap_a": 1.4,
-    "gap_b": -0.0,
-    "gap_min": 1.4,
-    "pick": "Texas Southern Tigers +3.5",
-    "price": -109,
-    "side": "home",
-    "fair_line": 2.8,
-    "playable_to": null,
-    "sim_cover": 0.525,
-    "history": {
-     "adj": 0.25,
-     "key": "CBB spread dog",
-     "w": 197,
-     "l": 140,
-     "text": "Our record on CBB spread dog: 197-140 (last 60 days, recent counts more) -> +0.25 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.7,
-    "components": {
-     "efficiency": 0.16,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.25
-    },
-    "total_gap": 9.4,
-    "total_lean": "Over 151.5 (season scoring says 160.9) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401925665",
-    "sport": "CBB",
-    "game": "Arkansas Monticello Boll Weevils @ Alabama State Hornets",
-    "home": "Alabama State Hornets",
-    "away": "Arkansas Monticello Boll Weevils",
-    "time": "Sun 3:00 PM CT",
-    "start": "2026-11-29T21:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": 5.0,
-    "games_played": [
-     1,
-     7
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "2-5"
-    ],
-    "venue": "Dunn-Oliver Acadome",
-    "tv": "SWAC TV, Hornets Sports Network",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Josh Smith",
-      "Marvin Schindler"
-     ],
-     [
-      "Damarion Bonds",
-      "Paul McMillan IV"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     24,
-     6
-    ],
-    "form5": [
-     null,
-     -8.2
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Rest: Weevils 24 day(s), Hornets 6 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [],
-    "total_model": 120.4
-   },
-   {
     "id": "401926754",
     "sport": "CBB",
     "game": "Point Skyhawks @ Samford Bulldogs",
@@ -3122,6 +2187,77 @@
     ],
     "against": [],
     "invalidation": []
+   },
+   {
+    "id": "401925665",
+    "sport": "CBB",
+    "game": "Arkansas Monticello Boll Weevils @ Alabama State Hornets",
+    "home": "Alabama State Hornets",
+    "away": "Arkansas Monticello Boll Weevils",
+    "time": "Sun 4:00 PM CT",
+    "start": "2026-11-29T22:00Z",
+    "book": null,
+    "line": null,
+    "home_line": null,
+    "home_line_open": null,
+    "spread_odds": [
+     null,
+     null
+    ],
+    "total": null,
+    "total_open": null,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": null,
+    "model_b": 5.0,
+    "games_played": [
+     1,
+     7
+    ],
+    "neutral": false,
+    "records": [
+     null,
+     "2-5"
+    ],
+    "venue": "Dunn-Oliver Acadome",
+    "tv": "SWAC TV, Hornets Sports Network",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Josh Smith",
+      "Marvin Schindler"
+     ],
+     [
+      "Damarion Bonds",
+      "Paul McMillan IV"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     24,
+     6
+    ],
+    "form5": [
+     null,
+     -8.2
+    ],
+    "decision": "PASS",
+    "reason": "Missing line or a model number - no call.",
+    "flags": [],
+    "factors": [
+     "Rest: Weevils 24 day(s), Hornets 6 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [],
+    "invalidation": [],
+    "total_model": 120.4
    }
   ],
   "n_past": 1578,
