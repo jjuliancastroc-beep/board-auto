@@ -156,10 +156,10 @@
      -118,
      -102
     ],
-    "total": 59.5,
+    "total": 60.5,
     "total_open": 56.5,
-    "home_ml": -120,
-    "away_ml": 100,
+    "home_ml": -110,
+    "away_ml": -110,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 0.5,
@@ -209,7 +209,7 @@
     ],
     "factors": [
      "Rest: Beavers 7 day(s), Bulldogs 7 day(s)",
-     "Kickoff forecast: wind 4 mph (gusts 7), 50F, rain chance 0%"
+     "Kickoff forecast: wind 5 mph (gusts 8), 50F, rain chance 0%"
     ],
     "against": [
      "Last 5 games point the other way (our side -3.4 a game, theirs +2.2)"
@@ -220,10 +220,10 @@
     "tier": "G5/mixed",
     "day": "Sat",
     "wind": {
-     "wind": 3.6,
-     "gust": 7.2,
+     "wind": 4.6,
+     "gust": 8.5,
      "rain": 0,
-     "temp": 49.7,
+     "temp": 49.6,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -268,269 +268,7 @@
      "situational": 0.5,
      "our history": -0.34
     },
-    "total_gap": 0.3
-   },
-   {
-    "id": "401856874",
-    "sport": "CFB",
-    "game": "Baylor Bears @ Houston Cougars",
-    "home": "Houston Cougars",
-    "away": "Baylor Bears",
-    "time": "Sat 8:30 PM CT",
-    "start": "2026-11-29T02:30Z",
-    "book": "DraftKings",
-    "line": "HOU -3.5",
-    "home_line": -3.5,
-    "home_line_open": -4.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 57.5,
-    "total_open": 54.5,
-    "home_ml": -166,
-    "away_ml": 140,
-    "model_a_name": "FPI",
-    "model_b_name": "Ratings",
-    "model_a": 3.6,
-    "model_b": 3.0,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "6-5",
-     "8-3"
-    ],
-    "venue": "TDECU Stadium",
-    "tv": "ESPN2",
-    "indoor": false,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "DJ Lagway",
-      "Gavin Freeman",
-      "Ryelan Morris"
-     ],
-     [
-      "Amare Thomas",
-      "Conner Weigman",
-      "Makhi Hughes"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     7,
-     7
-    ],
-    "form5": [
-     1.4,
-     -1.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Bears 7 day(s), Cougars 7 day(s)",
-     "Line moved 1 pts toward Baylor Bears since open (-4.5 to -3.5 home)",
-     "Kickoff forecast: wind 10 mph (gusts 22), 67F, rain chance 1%"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Either starting QB is ruled out or downgraded"
-    ],
-    "tier": "P4vP4",
-    "day": "Sat",
-    "wind": {
-     "wind": 9.9,
-     "gust": 21.7,
-     "rain": 1,
-     "temp": 66.6,
-     "src": "Open-Meteo"
-    },
-    "weather": {
-     "text": "Intermittent clouds",
-     "temp": 67
-    },
-    "total_model": 52.5,
-    "gap_a": 0.1,
-    "gap_b": -0.5,
-    "gap_min": 0.5,
-    "pick": "Baylor Bears +3.5",
-    "price": -115,
-    "side": "away",
-    "fair_line": 3.3,
-    "playable_to": null,
-    "sim_cover": 0.505,
-    "history": {
-     "adj": -0.34,
-     "key": "CFB spread dog",
-     "w": 31,
-     "l": 42,
-     "text": "Our record on CFB spread dog: 31-42 (last 60 days, recent counts more) -> -0.34 to confidence"
-    },
-    "test_record": {
-     "w": 120,
-     "l": 121,
-     "n": 241,
-     "win": 0.498
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.4,
-    "components": {
-     "efficiency": 0.08,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.34
-    },
-    "total_gap": -5.0,
-    "total_lean": "Under 57.5 (season scoring says 52.5) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401860928",
-    "sport": "CFB",
-    "game": "Texas State Bobcats @ Utah State Aggies",
-    "home": "Utah State Aggies",
-    "away": "Texas State Bobcats",
-    "time": "Sat 8:30 PM CT",
-    "start": "2026-11-29T02:30Z",
-    "book": "DraftKings",
-    "line": "TXST -7",
-    "home_line": 7.0,
-    "home_line_open": 7.5,
-    "spread_odds": [
-     -110,
-     -110
-    ],
-    "total": 53.5,
-    "total_open": 53.5,
-    "home_ml": 225,
-    "away_ml": -278,
-    "model_a_name": "FPI",
-    "model_b_name": "Ratings",
-    "model_a": -7.5,
-    "model_b": -6.3,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "7-4",
-     "4-7"
-    ],
-    "venue": "Maverik Stadium",
-    "tv": "USA Net",
-    "indoor": false,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Brad Jackson",
-      "Chris Dawn Jr.",
-      "Torrance Burgess Jr."
-     ],
-     [
-      "Eli Wood",
-      "Grady Brosterhous",
-      "Javen Jacobs"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     7,
-     7
-    ],
-    "form5": [
-     10.6,
-     -0.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "L-1112-1: midweek or small-conference game - no $25 single (8.0+ only)"
-    ],
-    "factors": [
-     "Rest: Bobcats 7 day(s), Aggies 7 day(s)",
-     "Line moved 0.5 pts toward Utah State Aggies since open (+7.5 to +7 home)",
-     "Kickoff forecast: wind 6 mph (gusts 10), 35F, rain chance 0%"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -0.6 a game, theirs +10.6)"
-    ],
-    "invalidation": [
-     "Either starting QB is ruled out or downgraded"
-    ],
-    "tier": "G5/mixed",
-    "day": "Sat",
-    "wind": {
-     "wind": 6.3,
-     "gust": 10.3,
-     "rain": 0,
-     "temp": 35.0,
-     "src": "Open-Meteo"
-    },
-    "weather": {
-     "text": "Clear",
-     "temp": 36
-    },
-    "total_model": 54.0,
-    "gap_a": -0.5,
-    "gap_b": 0.7,
-    "gap_min": 0.7,
-    "pick": "Utah State Aggies +7",
-    "price": -110,
-    "side": "home",
-    "fair_line": 6.9,
-    "playable_to": null,
-    "sim_cover": 0.503,
-    "history": {
-     "adj": -0.34,
-     "key": "CFB spread dog",
-     "w": 31,
-     "l": 42,
-     "text": "Our record on CFB spread dog: 31-42 (last 60 days, recent counts more) -> -0.34 to confidence"
-    },
-    "test_record": {
-     "w": 133,
-     "l": 135,
-     "n": 268,
-     "win": 0.496
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.1,
-    "components": {
-     "efficiency": 0.12,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.34
-    },
-    "total_gap": 0.5
+    "total_gap": -0.7
    }
   ],
   "n_past": 838,
@@ -792,17 +530,17 @@
     "time": "Sat 9:00 PM CT",
     "start": "2026-11-29T03:00Z",
     "book": "DraftKings",
-    "line": "EDM -162",
-    "home_line": 162.0,
+    "line": "EDM -155",
+    "home_line": 155.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     145,
-     -175
+     154,
+     -185
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": 136,
-    "away_ml": -162,
+    "home_ml": 130,
+    "away_ml": -155,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.7,
@@ -862,7 +600,7 @@
     ],
     "factors": [
      "Rest: Oilers 1 day(s), Kraken 1 day(s)",
-     "Line moved 160.5 pts toward Edmonton Oilers since open (+1.5 to +162 home)",
+     "Line moved 153.5 pts toward Edmonton Oilers since open (+1.5 to +155 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Devon Levi (Oilers), Joey Daccord (Kraken)"
     ],
@@ -872,20 +610,20 @@
      "Price moves past -148 (our fair price)"
     ],
     "total_model": 6.6,
-    "gap_a": -2.3,
-    "gap_b": 1.6,
+    "gap_a": -3.3,
+    "gap_b": 0.5,
     "win_prob": [
      0.597,
      0.403
     ],
     "market_prob": [
-     0.593,
-     0.407
+     0.583,
+     0.417
     ],
-    "pick": "Edmonton Oilers ML (-162)",
-    "price": -162,
+    "pick": "Edmonton Oilers ML (-155)",
+    "price": -155,
     "side": "away",
-    "gap_min": 2.3,
+    "gap_min": 3.3,
     "fair_line": -148,
     "models_agree": false,
     "one_model": false,
@@ -905,9 +643,9 @@
      "l": 53,
      "text": "Our record on NHL ml: 53-53 (last 60 days, recent counts more) -> -0.06 to confidence"
     },
-    "conf": 4.9,
+    "conf": 5.0,
     "components": {
-     "efficiency": 0.23,
+     "efficiency": 0.33,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
