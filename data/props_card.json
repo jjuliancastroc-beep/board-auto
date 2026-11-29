@@ -943,7 +943,8 @@
       "added_at": "08:17",
       "status": "OPEN",
       "odds": "-117",
-      "mult": 1.0
+      "mult": 1.0,
+      "line_now": 12.5
      },
      {
       "id": "2026-11-29|4873093|points",
@@ -1001,7 +1002,8 @@
       "added_at": "08:42",
       "status": "OPEN",
       "odds": "-122",
-      "mult": 1.0
+      "mult": 1.0,
+      "line_now": 14.5
      },
      {
       "id": "2026-11-29|5175171|points",
@@ -1021,9 +1023,11 @@
       "start": "2026-11-29T20:30:00Z",
       "time": "Sun 2:30 PM CT",
       "added_at": "08:42",
-      "status": "OPEN",
+      "status": "PULL",
       "odds": "-120",
-      "mult": 1.0
+      "mult": 1.0,
+      "pull_why": "Our numbers flipped to the other side (Quentin Jones Higher 11.5 Points)",
+      "pulled_at": "09:57"
      }
     ],
     "stake": 15,
@@ -1031,10 +1035,11 @@
     "chance": 0.325,
     "pays": 3.0,
     "need": 0.333,
-    "status": "OPEN",
+    "status": "PULL",
     "added_at": "08:42",
     "placed": false,
-    "why": "Two leans, no PLAY anchor (your parlay rule): Mercy Miller Lower 15.5 Points (5.5) + Quentin Jones Lower 11.5 Points (5.5). Different games. Pays 3x on Underdog."
+    "why": "Two leans, no PLAY anchor (your parlay rule): Mercy Miller Lower 15.5 Points (5.5) + Quentin Jones Lower 11.5 Points (5.5). Different games. Pays 3x on Underdog.",
+    "pull_why": "Our numbers flipped to the other side (Quentin Jones Higher 11.5 Points)"
    }
   ]
  }
