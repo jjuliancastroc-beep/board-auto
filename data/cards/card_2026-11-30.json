@@ -20,8 +20,8 @@
     ],
     "total": 43.5,
     "total_open": 44.5,
-    "home_ml": -189,
-    "away_ml": 158,
+    "home_ml": -185,
+    "away_ml": 155,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 5.3,
@@ -40,6 +40,11 @@
     "indoor": false,
     "inj_home": [
      {
+      "player": "Christian Rozeboom",
+      "pos": "LB",
+      "status": "Questionable"
+     },
+     {
       "player": "Tez Johnson",
       "pos": "WR",
       "status": "Questionable"
@@ -53,14 +58,14 @@
       "player": "SirVocea Dennis",
       "pos": "LB",
       "status": "Questionable"
-     },
-     {
-      "player": "Elijah Simmons",
-      "pos": "DT",
-      "status": "Questionable"
      }
     ],
     "inj_away": [
+     {
+      "player": "Thomas Incoom",
+      "pos": "LB",
+      "status": "Questionable"
+     },
      {
       "player": "Patrick Jones II",
       "pos": "LB",
@@ -192,10 +197,10 @@
     "home_line": 9.5,
     "home_line_open": 7.5,
     "spread_odds": [
-     -109,
-     -111
+     -104,
+     -117
     ],
-    "total": 224.5,
+    "total": 225.5,
     "total_open": 226.5,
     "home_ml": 270,
     "away_ml": -336,
@@ -305,7 +310,7 @@
     "gap_b": 5.4,
     "gap_min": 5.4,
     "pick": "Brooklyn Nets +9.5",
-    "price": -111,
+    "price": -117,
     "side": "home",
     "fair_line": 5.0,
     "playable_to": null,
@@ -338,7 +343,7 @@
      "situational": 0.5,
      "our history": 0.04
     },
-    "total_gap": 2.1
+    "total_gap": 1.1
    },
    {
     "id": "401910061",
@@ -481,6 +486,172 @@
      "our history": 0.04
     },
     "total_gap": 5.8
+   },
+   {
+    "id": "401910067",
+    "sport": "NBA",
+    "game": "New Orleans Pelicans @ Sacramento Kings",
+    "home": "Sacramento Kings",
+    "away": "New Orleans Pelicans",
+    "time": "Mon 9:00 PM CT",
+    "start": "2026-12-01T03:00Z",
+    "book": "Draft Kings",
+    "line": "NO -2.5",
+    "home_line": 2.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     -108,
+     -112
+    ],
+    "total": 229.5,
+    "total_open": 226.5,
+    "home_ml": 110,
+    "away_ml": -130,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -0.8,
+    "model_b": -0.3,
+    "games_played": [
+     21,
+     19
+    ],
+    "neutral": false,
+    "records": [
+     "6-15",
+     "2-17"
+    ],
+    "venue": "Golden 1 Center",
+    "tv": "GCSEN, Pelicans.com",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Maxime Raynaud",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Zach LaVine",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Ben Simmons",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Bennedict Mathurin",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Herbert Jones",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Yves Missi",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Trey Murphy III",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Julian Reese",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Dejounte Murray",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Derik Queen",
+      "Jeremiah Fears",
+      "Zion Williamson"
+     ],
+     [
+      "Darius Acuff Jr.",
+      "Domantas Sabonis",
+      "Zach LaVine"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     1
+    ],
+    "form5": [
+     -7.0,
+     -10.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [
+     "New Orleans Pelicans on a back-to-back",
+     "Sacramento Kings on a back-to-back",
+     "Star Zach LaVine (Sacramento Kings) Out"
+    ],
+    "factors": [
+     "Rest: Pelicans 1 day(s), Kings 1 day(s)",
+     "Line moved 1 pts toward New Orleans Pelicans since open (+1.5 to +2.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 230.6,
+    "gap_a": 1.7,
+    "gap_b": 2.2,
+    "gap_min": 2.2,
+    "pick": "Sacramento Kings +2.5",
+    "price": -112,
+    "side": "home",
+    "fair_line": 0.6,
+    "playable_to": null,
+    "sim_cover": 0.562,
+    "history": {
+     "adj": 0.04,
+     "key": "NBA spread dog",
+     "w": 17,
+     "l": 13,
+     "text": "Our record on NBA spread dog: 17-13 (last 60 days, recent counts more) -> +0.04 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.2,
+    "components": {
+     "efficiency": 0.24,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": 0.04
+    },
+    "total_gap": 1.1
    },
    {
     "id": "401910064",
@@ -771,168 +942,6 @@
     "total_gap": 0.7
    },
    {
-    "id": "401910067",
-    "sport": "NBA",
-    "game": "New Orleans Pelicans @ Sacramento Kings",
-    "home": "Sacramento Kings",
-    "away": "New Orleans Pelicans",
-    "time": "Mon 9:00 PM CT",
-    "start": "2026-12-01T03:00Z",
-    "book": "Draft Kings",
-    "line": "NO -1.5",
-    "home_line": 1.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -114,
-     -106
-    ],
-    "total": 229.5,
-    "total_open": 226.5,
-    "home_ml": 106,
-    "away_ml": -125,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -0.8,
-    "model_b": -0.3,
-    "games_played": [
-     21,
-     19
-    ],
-    "neutral": false,
-    "records": [
-     "6-15",
-     "2-17"
-    ],
-    "venue": "Golden 1 Center",
-    "tv": "GCSEN, Pelicans.com",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Zach LaVine",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Ben Simmons",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Bennedict Mathurin",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Herbert Jones",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Yves Missi",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Trey Murphy III",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Julian Reese",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Dejounte Murray",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Derik Queen",
-      "Jeremiah Fears",
-      "Zion Williamson"
-     ],
-     [
-      "Darius Acuff Jr.",
-      "Domantas Sabonis",
-      "Zach LaVine"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     1
-    ],
-    "form5": [
-     -7.0,
-     -10.8
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Star Zach LaVine (Sacramento Kings) Day-To-Day",
-    "flags": [
-     "New Orleans Pelicans on a back-to-back",
-     "Sacramento Kings on a back-to-back",
-     "Star Zach LaVine (Sacramento Kings) Day-To-Day"
-    ],
-    "factors": [
-     "Rest: Pelicans 1 day(s), Kings 1 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 230.6,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": 0.7,
-    "gap_b": 1.2,
-    "gap_min": 1.2,
-    "pick": "Sacramento Kings +1.5",
-    "price": -106,
-    "side": "home",
-    "fair_line": 0.6,
-    "playable_to": null,
-    "sim_cover": 0.53,
-    "history": {
-     "adj": 0.04,
-     "key": "NBA spread dog",
-     "w": 17,
-     "l": 13,
-     "text": "Our record on NBA spread dog: 17-13 (last 60 days, recent counts more) -> +0.04 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": true,
-    "conf": 2.6,
-    "components": {
-     "efficiency": 0.13,
-     "veto": 0.0,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": 0.04
-    },
-    "total_gap": 1.1
-   },
-   {
     "id": "401910066",
     "sport": "NBA",
     "game": "San Antonio Spurs @ Milwaukee Bucks",
@@ -1113,8 +1122,8 @@
     "home_line": -2.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -116,
-     -104
+     -111,
+     -109
     ],
     "total": 219.5,
     "total_open": 216.5,
@@ -1250,7 +1259,7 @@
     "gap_b": 4.2,
     "gap_min": 4.2,
     "pick": "Detroit Pistons -2.5",
-    "price": -104,
+    "price": -109,
     "side": "home",
     "fair_line": -6.0,
     "playable_to": null,
@@ -1428,8 +1437,8 @@
     "home_line": -20.5,
     "home_line_open": -19.5,
     "spread_odds": [
-     -114,
-     -106
+     -109,
+     -111
     ],
     "total": 151.5,
     "total_open": 149.5,
@@ -1495,7 +1504,7 @@
     "gap_b": -7.0,
     "gap_min": 7.0,
     "pick": "Southeast Missouri State Redhawks +20.5",
-    "price": -114,
+    "price": -109,
     "side": "away",
     "fair_line": 16.3,
     "playable_to": null,
@@ -2856,11 +2865,11 @@
      "roi": -0.029
     },
     "history": {
-     "adj": 0.01,
+     "adj": -0.01,
      "key": "NHL ml",
      "w": 59,
-     "l": 55,
-     "text": "Our record on NHL ml: 59-55 (last 60 days, recent counts more) -> +0.01 to confidence"
+     "l": 56,
+     "text": "Our record on NHL ml: 59-56 (last 60 days, recent counts more) -> -0.01 to confidence"
     },
     "conf": 7.2,
     "components": {
@@ -2872,7 +2881,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.01
+     "our history": -0.01
     },
     "stake": 0
    },
@@ -2993,11 +3002,11 @@
      "roi": -0.029
     },
     "history": {
-     "adj": 0.01,
+     "adj": -0.01,
      "key": "NHL ml",
      "w": 59,
-     "l": 55,
-     "text": "Our record on NHL ml: 59-55 (last 60 days, recent counts more) -> +0.01 to confidence"
+     "l": 56,
+     "text": "Our record on NHL ml: 59-56 (last 60 days, recent counts more) -> -0.01 to confidence"
     },
     "conf": 6.0,
     "components": {
@@ -3009,7 +3018,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.01
+     "our history": -0.01
     }
    },
    {
@@ -3121,11 +3130,11 @@
      "roi": -0.029
     },
     "history": {
-     "adj": 0.01,
+     "adj": -0.01,
      "key": "NHL ml",
      "w": 59,
-     "l": 55,
-     "text": "Our record on NHL ml: 59-55 (last 60 days, recent counts more) -> +0.01 to confidence"
+     "l": 56,
+     "text": "Our record on NHL ml: 59-56 (last 60 days, recent counts more) -> -0.01 to confidence"
     },
     "conf": 6.0,
     "components": {
@@ -3137,7 +3146,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.01
+     "our history": -0.01
     }
    },
    {
@@ -3271,11 +3280,11 @@
      "roi": -0.029
     },
     "history": {
-     "adj": 0.01,
+     "adj": -0.01,
      "key": "NHL ml",
      "w": 59,
-     "l": 55,
-     "text": "Our record on NHL ml: 59-55 (last 60 days, recent counts more) -> +0.01 to confidence"
+     "l": 56,
+     "text": "Our record on NHL ml: 59-56 (last 60 days, recent counts more) -> -0.01 to confidence"
     },
     "conf": 6.0,
     "components": {
@@ -3287,7 +3296,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.01
+     "our history": -0.01
     }
    },
    {
@@ -3405,11 +3414,11 @@
      "roi": -0.029
     },
     "history": {
-     "adj": 0.01,
+     "adj": -0.01,
      "key": "NHL ml",
      "w": 59,
-     "l": 55,
-     "text": "Our record on NHL ml: 59-55 (last 60 days, recent counts more) -> +0.01 to confidence"
+     "l": 56,
+     "text": "Our record on NHL ml: 59-56 (last 60 days, recent counts more) -> -0.01 to confidence"
     },
     "conf": 5.8,
     "components": {
@@ -3421,7 +3430,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.2,
-     "our history": 0.01
+     "our history": -0.01
     }
    }
   ],
