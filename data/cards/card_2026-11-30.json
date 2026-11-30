@@ -20,7 +20,7 @@
     ],
     "total": 43.5,
     "total_open": 44.5,
-    "home_ml": -188,
+    "home_ml": -189,
     "away_ml": 158,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
@@ -106,7 +106,7 @@
     "flags": [],
     "factors": [
      "Rest: Panthers 8 day(s), Buccaneers 8 day(s)",
-     "Kickoff forecast: wind 4 mph (gusts 11), 69F, rain chance 14%",
+     "Kickoff forecast: wind 4 mph (gusts 11), 69F, rain chance 17%",
      "Last 5 games agree (our side +4.8 a game, theirs -7.2)"
     ],
     "against": [
@@ -118,7 +118,7 @@
     "wind": {
      "wind": 4.3,
      "gust": 11.4,
-     "rain": 14,
+     "rain": 17,
      "temp": 69.3,
      "src": "Open-Meteo"
     },
@@ -495,8 +495,8 @@
     "home_line": 2.5,
     "home_line_open": 4.5,
     "spread_odds": [
-     -110,
-     -110
+     -108,
+     -112
     ],
     "total": 218.5,
     "total_open": 212.5,
@@ -603,7 +603,7 @@
     "gap_b": 3.6,
     "gap_min": 3.6,
     "pick": "Dallas Mavericks +2.5",
-    "price": -110,
+    "price": -112,
     "side": "home",
     "fair_line": -0.5,
     "playable_to": null,
@@ -637,130 +637,6 @@
      "our history": 0.04
     },
     "total_gap": 0.7
-   },
-   {
-    "id": "401910064",
-    "sport": "NBA",
-    "game": "Los Angeles Lakers @ Houston Rockets",
-    "home": "Houston Rockets",
-    "away": "Los Angeles Lakers",
-    "time": "Mon 6:30 PM CT",
-    "start": "2026-12-01T00:30Z",
-    "book": "DraftKings",
-    "line": "HOU -7.5",
-    "home_line": -7.5,
-    "home_line_open": -7.5,
-    "spread_odds": [
-     -115,
-     -106
-    ],
-    "total": 221.5,
-    "total_open": 223.5,
-    "home_ml": -244,
-    "away_ml": 201,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 5.5,
-    "model_b": 7.1,
-    "games_played": [
-     20,
-     20
-    ],
-    "neutral": false,
-    "records": [
-     "16-4",
-     "15-5"
-    ],
-    "venue": "Toyota Center (Houston)",
-    "tv": "NBCSN",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Steven Adams",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [],
-    "stars": [
-     [
-      "Austin Reaves",
-      "Luka Doncic",
-      "Walker Kessler"
-     ],
-     [
-      "Alperen Sengun",
-      "Kevin Durant"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     2
-    ],
-    "form5": [
-     2.0,
-     12.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Los Angeles Lakers on a back-to-back"
-    ],
-    "factors": [
-     "Rest: Lakers 1 day(s), Rockets 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Our side has less rest",
-     "Last 5 games point the other way (our side +2.0 a game, theirs +12.0)"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 228.1,
-    "gap_a": -2.0,
-    "gap_b": -0.4,
-    "gap_min": 2.0,
-    "pick": "Los Angeles Lakers +7.5",
-    "price": -115,
-    "side": "away",
-    "fair_line": 6.3,
-    "playable_to": null,
-    "sim_cover": 0.538,
-    "history": {
-     "adj": 0.04,
-     "key": "NBA spread dog",
-     "w": 17,
-     "l": 13,
-     "text": "Our record on NBA spread dog: 17-13 (last 60 days, recent counts more) -> +0.04 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.3,
-    "components": {
-     "efficiency": 0.22,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": 0.04
-    },
-    "total_gap": 6.6,
-    "total_lean": "Over 221.5 (season scoring says 228.1) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910066",
@@ -898,6 +774,131 @@
     "total_gap": -2.1
    },
    {
+    "id": "401910064",
+    "sport": "NBA",
+    "game": "Los Angeles Lakers @ Houston Rockets",
+    "home": "Houston Rockets",
+    "away": "Los Angeles Lakers",
+    "time": "Mon 6:30 PM CT",
+    "start": "2026-12-01T00:30Z",
+    "book": "DraftKings",
+    "line": "HOU -6.5",
+    "home_line": -6.5,
+    "home_line_open": -7.5,
+    "spread_odds": [
+     -115,
+     -106
+    ],
+    "total": 222.5,
+    "total_open": 223.5,
+    "home_ml": -217,
+    "away_ml": 180,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 5.5,
+    "model_b": 7.1,
+    "games_played": [
+     20,
+     20
+    ],
+    "neutral": false,
+    "records": [
+     "16-4",
+     "15-5"
+    ],
+    "venue": "Toyota Center (Houston)",
+    "tv": "NBCSN",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Isaiah Crawford",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [],
+    "stars": [
+     [
+      "Austin Reaves",
+      "Luka Doncic",
+      "Walker Kessler"
+     ],
+     [
+      "Alperen Sengun",
+      "Kevin Durant"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     2
+    ],
+    "form5": [
+     2.0,
+     12.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [
+     "Los Angeles Lakers on a back-to-back"
+    ],
+    "factors": [
+     "Rest: Lakers 1 day(s), Rockets 2 day(s)",
+     "Line moved 1 pts toward Los Angeles Lakers since open (-7.5 to -6.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Our side has less rest",
+     "Last 5 games point the other way (our side +2.0 a game, theirs +12.0)"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 228.1,
+    "gap_a": -1.0,
+    "gap_b": 0.6,
+    "gap_min": 1.0,
+    "pick": "Los Angeles Lakers +6.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 6.3,
+    "playable_to": null,
+    "sim_cover": 0.506,
+    "history": {
+     "adj": 0.04,
+     "key": "NBA spread dog",
+     "w": 17,
+     "l": 13,
+     "text": "Our record on NBA spread dog: 17-13 (last 60 days, recent counts more) -> +0.04 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 3.9,
+    "components": {
+     "efficiency": 0.11,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.0,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": 0.04
+    },
+    "total_gap": 5.6
+   },
+   {
     "id": "401910067",
     "sport": "NBA",
     "game": "New Orleans Pelicans @ Sacramento Kings",
@@ -938,11 +939,6 @@
       "player": "Zach LaVine",
       "pos": "G",
       "status": "Day-To-Day"
-     },
-     {
-      "player": "Maxime Raynaud",
-      "pos": "C",
-      "status": "Out"
      },
      {
       "player": "Ben Simmons",
@@ -1076,8 +1072,8 @@
     ],
     "total": 218.5,
     "total_open": 216.5,
-    "home_ml": -138,
-    "away_ml": 116,
+    "home_ml": -141,
+    "away_ml": 119,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 5.2,
