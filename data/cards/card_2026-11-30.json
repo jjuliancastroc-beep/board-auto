@@ -111,7 +111,7 @@
     "flags": [],
     "factors": [
      "Rest: Panthers 8 day(s), Buccaneers 8 day(s)",
-     "Kickoff forecast: wind 5 mph (gusts 5), 67F, rain chance 9%",
+     "Kickoff forecast: wind 4 mph (gusts 12), 65F, rain chance 6%",
      "Last 5 games agree (our side +4.8 a game, theirs -7.2)"
     ],
     "against": [
@@ -121,11 +121,11 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 5.0,
-     "gust": 5.0,
-     "rain": 9,
-     "temp": 67,
-     "src": "NWS"
+     "wind": 4.3,
+     "gust": 12.1,
+     "rain": 6,
+     "temp": 65.0,
+     "src": "Open-Meteo"
     },
     "weather": {
      "text": "Cloudy",
@@ -1286,7 +1286,7 @@
      9.2
     ],
     "decision": "CASH",
-    "reason": "Learned play: graded 7.3 (in a paper sport), but CBB dog 20+ is 41-24 (+13.1 units) on the Board - 57.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
+    "reason": "Locked as a main at 00:11. Learned play: graded 7.3 (in a paper sport), but CBB dog 20+ is 41-24 (+13.1 units) on the Board - 57.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
     "flags": [
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
@@ -1339,7 +1339,9 @@
     },
     "total_gap": 3.7,
     "stake": 10,
-    "learned": true
+    "now_says": "PAPER Montana Grizzlies +23.5 7.3",
+    "learned": true,
+    "locked": true
    },
    {
     "id": "401926789",
@@ -1350,12 +1352,12 @@
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-01T00:00Z",
     "book": "Draft Kings",
-    "line": "KENN -25.5",
-    "home_line": -25.5,
+    "line": "KENN -26.5",
+    "home_line": -26.5,
     "home_line_open": -24.5,
     "spread_odds": [
-     -111,
-     -109
+     -112,
+     -108
     ],
     "total": 156.5,
     "total_open": 154.5,
@@ -1403,12 +1405,14 @@
      -25.0,
      4.8
     ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
+    "decision": "PAPER",
+    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.5 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
     "factors": [
      "Rest: Rattlers 6 day(s), Owls 5 day(s)",
-     "Line moved 1 pts toward Kennesaw State Owls since open (-24.5 to -25.5 home)",
+     "Line moved 2 pts toward Kennesaw State Owls since open (-24.5 to -26.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -1416,18 +1420,19 @@
      "Last 5 games point the other way (our side -25.0 a game, theirs +4.8)"
     ],
     "invalidation": [
+     "Line moves past +26.2",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 155.6,
-    "gap_a": -3.8,
-    "gap_b": -6.4,
-    "gap_min": 6.4,
-    "pick": "Florida A&M Rattlers +25.5",
-    "price": -111,
+    "gap_a": -4.8,
+    "gap_b": -7.4,
+    "gap_min": 4.8,
+    "pick": "Florida A&M Rattlers +26.5",
+    "price": -112,
     "side": "away",
     "fair_line": 20.4,
-    "playable_to": null,
-    "sim_cover": 0.678,
+    "playable_to": 26.2,
+    "sim_cover": 0.71,
     "history": {
      "adj": 0.28,
      "key": "CBB spread dog",
@@ -1441,14 +1446,14 @@
      "n": 464,
      "win": 0.515
     },
-    "models_agree": false,
-    "one_model": true,
+    "models_agree": true,
+    "one_model": false,
     "veto": false,
-    "conf": 6.1,
+    "conf": 6.5,
     "components": {
-     "efficiency": 0.71,
-     "veto": 1.5,
-     "models": 0.5,
+     "efficiency": 0.53,
+     "veto": 1.0,
+     "models": 1.5,
      "starters": 1.5,
      "coaching": 0.5,
      "against": 0.65,
@@ -1456,7 +1461,8 @@
      "situational": 0.5,
      "our history": 0.28
     },
-    "total_gap": -0.9
+    "total_gap": -0.9,
+    "stake": 0
    },
    {
     "id": "401919034",
@@ -2930,7 +2936,7 @@
      -0.2
     ],
     "decision": "CASH",
-    "reason": "Learned play: graded 7.1 (in a paper sport), but NHL ML dog is 15-16 (+4.3 units) on the Board - 49.4% after the pull toward 50/50 vs 44.0% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'). Past-games test for this kind of pick: 47.3% over 332.",
+    "reason": "Locked as a main at 00:11. Learned play: graded 7.1 (in a paper sport), but NHL ML dog is 15-16 (+4.3 units) on the Board - 49.4% after the pull toward 50/50 vs 44.0% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'). Past-games test for this kind of pick: 47.3% over 332.",
     "flags": [],
     "factors": [
      "Rest: Senators 2 day(s), Predators 2 day(s)",
@@ -2990,7 +2996,9 @@
      "our history": 0.01
     },
     "stake": 10,
-    "learned": true
+    "now_says": "PAPER Nashville Predators ML (+114) 7.1",
+    "learned": true,
+    "locked": true
    },
    {
     "id": "401892827",
