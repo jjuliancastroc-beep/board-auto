@@ -20,8 +20,8 @@
     ],
     "total": 37.5,
     "total_open": 39.5,
-    "home_ml": -267,
-    "away_ml": 219,
+    "home_ml": -265,
+    "away_ml": 218,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 4.7,
@@ -40,6 +40,16 @@
     "indoor": false,
     "inj_home": [
      {
+      "player": "Dillon Gabriel",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "player": "Denzel Boston",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "player": "Noah Igbinoghene",
       "pos": "CB",
       "status": "Out"
@@ -47,11 +57,6 @@
      {
       "player": "Jamree Kromah",
       "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "player": "Dillon Gabriel",
-      "pos": "QB",
       "status": "Out"
      },
      {
@@ -68,22 +73,12 @@
       "player": "Parker Brailsford",
       "pos": "C",
       "status": "Out"
-     },
-     {
-      "player": "Denzel Boston",
-      "pos": "WR",
-      "status": "Out"
      }
     ],
     "inj_away": [
      {
       "player": "Dont'e Thornton Jr.",
       "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "player": "Darrell Luter Jr.",
-      "pos": "CB",
       "status": "Out"
      },
      {
@@ -109,6 +104,11 @@
      {
       "player": "Brock Bowers",
       "pos": "TE",
+      "status": "Out"
+     },
+     {
+      "player": "Darrell Luter Jr.",
+      "pos": "CB",
       "status": "Out"
      }
     ],
@@ -162,7 +162,7 @@
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Showers",
+     "text": "Rain",
      "temp": 50
     },
     "total_model": 47.8,
@@ -182,9 +182,9 @@
     "history": {
      "adj": 0.09,
      "key": "spread dog",
-     "w": 288,
-     "l": 234,
-     "text": "Our record on spread dog: 288-234 (last 60 days, recent counts more) -> +0.09 to confidence"
+     "w": 292,
+     "l": 237,
+     "text": "Our record on spread dog: 292-237 (last 60 days, recent counts more) -> +0.09 to confidence"
     },
     "test_record": {
      "w": 66,
@@ -231,12 +231,12 @@
     "time": "Sun 7:30 PM CT",
     "start": "2026-11-30T01:30Z",
     "book": "DraftKings",
-    "line": "GS -2.5",
-    "home_line": -2.5,
+    "line": "GS -3.5",
+    "home_line": -3.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -101,
-     -120
+     -120,
+     -101
     ],
     "total": 215.5,
     "total_open": 216.5,
@@ -259,11 +259,6 @@
     "tv": "ClipperVision",
     "indoor": true,
     "inj_home": [
-     {
-      "player": "Gui Santos",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
      {
       "player": "Stephen Curry",
       "pos": "G",
@@ -324,27 +319,30 @@
      -10.6,
      -10.4
     ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
      "Rest: Clippers 2 day(s), Warriors 2 day(s)",
+     "Line moved 1 pts toward Golden State Warriors since open (-2.5 to -3.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 224.8,
-    "gap_a": 4.9,
-    "gap_b": 0.3,
-    "gap_min": 4.9,
-    "pick": "Golden State Warriors -2.5",
-    "price": -120,
+    "gap_a": 3.9,
+    "gap_b": -0.7,
+    "gap_min": 3.9,
+    "pick": "Golden State Warriors -3.5",
+    "price": -101,
     "side": "home",
     "fair_line": -5.1,
     "playable_to": null,
-    "sim_cover": 0.583,
+    "sim_cover": 0.551,
     "history": {
      "adj": -0.02,
      "key": "NBA spread fav",
@@ -359,16 +357,16 @@
      "win": 0.456
     },
     "models_agree": false,
-    "one_model": true,
+    "one_model": false,
     "veto": false,
-    "conf": 6.0,
+    "conf": 5.1,
     "components": {
-     "efficiency": 0.55,
+     "efficiency": 0.44,
      "veto": 1.5,
-     "models": 0.5,
+     "models": 0.0,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": -0.02
@@ -692,8 +690,8 @@
     "home_line": -21.5,
     "home_line_open": -22.5,
     "spread_odds": [
-     -106,
-     -114
+     -111,
+     -108
     ],
     "total": 143.5,
     "total_open": 146.5,
@@ -763,17 +761,17 @@
     "gap_b": -7.3,
     "gap_min": 7.3,
     "pick": "Norfolk State Spartans +21.5",
-    "price": -106,
+    "price": -111,
     "side": "away",
     "fair_line": 18.5,
     "playable_to": null,
     "sim_cover": 0.608,
     "history": {
-     "adj": 0.24,
+     "adj": 0.25,
      "key": "CBB spread dog",
-     "w": 201,
-     "l": 144,
-     "text": "Our record on CBB spread dog: 201-144 (last 60 days, recent counts more) -> +0.24 to confidence"
+     "w": 205,
+     "l": 146,
+     "text": "Our record on CBB spread dog: 205-146 (last 60 days, recent counts more) -> +0.25 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -784,7 +782,7 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 5.3,
+    "conf": 5.4,
     "components": {
      "efficiency": 0.81,
      "veto": 1.0,
@@ -794,7 +792,7 @@
      "against": 0.3,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.24
+     "our history": 0.25
     },
     "total_gap": 5.3
    }
