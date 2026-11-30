@@ -106,7 +106,7 @@
     "flags": [],
     "factors": [
      "Rest: Panthers 8 day(s), Buccaneers 8 day(s)",
-     "Kickoff forecast: wind 6 mph (gusts 12), 71F, rain chance 17%",
+     "Kickoff forecast: wind 3 mph (gusts 3), 69F, rain chance 17%",
      "Last 5 games agree (our side +4.8 a game, theirs -7.2)"
     ],
     "against": [
@@ -116,11 +116,11 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 6.0,
-     "gust": 11.9,
+     "wind": 3.0,
+     "gust": 3.0,
      "rain": 17,
-     "temp": 70.9,
-     "src": "Open-Meteo"
+     "temp": 69,
+     "src": "NWS"
     },
     "weather": {
      "text": "Cloudy",
@@ -621,13 +621,13 @@
     "home_line": 1.5,
     "home_line_open": 4.5,
     "spread_odds": [
-     -110,
-     -110
+     -112,
+     -108
     ],
     "total": 218.5,
     "total_open": 212.5,
-    "home_ml": 103,
-    "away_ml": -122,
+    "home_ml": 106,
+    "away_ml": -125,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.0,
@@ -735,7 +735,7 @@
     "gap_b": 2.6,
     "gap_min": 2.6,
     "pick": "Dallas Mavericks +1.5",
-    "price": -110,
+    "price": -108,
     "side": "home",
     "fair_line": -0.5,
     "playable_to": null,
@@ -779,17 +779,17 @@
     "time": "Mon 9:00 PM CT",
     "start": "2026-12-01T03:00Z",
     "book": "Draft Kings",
-    "line": "NO -2.5",
-    "home_line": 2.5,
+    "line": "NO -1.5",
+    "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -106,
-     -114
+     -114,
+     -106
     ],
     "total": 229.5,
     "total_open": 226.5,
-    "home_ml": 110,
-    "away_ml": -130,
+    "home_ml": 106,
+    "away_ml": -125,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.8,
@@ -820,6 +820,11 @@
     ],
     "inj_away": [
      {
+      "player": "Bennedict Mathurin",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
       "player": "Herbert Jones",
       "pos": "F",
       "status": "Out"
@@ -832,11 +837,6 @@
      {
       "player": "Trey Murphy III",
       "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Bennedict Mathurin",
-      "pos": "G",
       "status": "Out"
      },
      {
@@ -883,9 +883,7 @@
     ],
     "factors": [
      "Rest: Pelicans 1 day(s), Kings 1 day(s)",
-     "Line moved 1 pts toward New Orleans Pelicans since open (+1.5 to +2.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
+     "Indoors - weather does not matter"
     ],
     "against": [],
     "invalidation": [
@@ -895,15 +893,15 @@
     "veto_sides": [
      "game"
     ],
-    "gap_a": 1.7,
-    "gap_b": 2.2,
-    "gap_min": 2.2,
-    "pick": "Sacramento Kings +2.5",
-    "price": -114,
+    "gap_a": 0.7,
+    "gap_b": 1.2,
+    "gap_min": 1.2,
+    "pick": "Sacramento Kings +1.5",
+    "price": -106,
     "side": "home",
     "fair_line": 0.6,
     "playable_to": null,
-    "sim_cover": 0.562,
+    "sim_cover": 0.53,
     "history": {
      "adj": 0.04,
      "key": "NBA spread dog",
@@ -920,9 +918,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": true,
-    "conf": 2.7,
+    "conf": 2.6,
     "components": {
-     "efficiency": 0.24,
+     "efficiency": 0.13,
      "veto": 0.0,
      "models": 0.0,
      "starters": 0.75,
@@ -952,8 +950,8 @@
     ],
     "total": 227.5,
     "total_open": 225.5,
-    "home_ml": 282,
-    "away_ml": -352,
+    "home_ml": 290,
+    "away_ml": -364,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -12.7,
@@ -1120,8 +1118,8 @@
     ],
     "total": 219.5,
     "total_open": 216.5,
-    "home_ml": -135,
-    "away_ml": 114,
+    "home_ml": -130,
+    "away_ml": 110,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 5.2,
