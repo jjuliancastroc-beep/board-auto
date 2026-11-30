@@ -21,7 +21,7 @@
     "total": 43.5,
     "total_open": 44.5,
     "home_ml": -185,
-    "away_ml": 156,
+    "away_ml": 155,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 5.3,
@@ -784,17 +784,17 @@
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-01T01:00Z",
     "book": "DraftKings",
-    "line": "BOS -1.5",
-    "home_line": 1.5,
+    "line": "BOS -2.5",
+    "home_line": 2.5,
     "home_line_open": 4.5,
     "spread_odds": [
-     -114,
-     -106
+     -108,
+     -112
     ],
     "total": 218.5,
     "total_open": 212.5,
-    "home_ml": 110,
-    "away_ml": -130,
+    "home_ml": 114,
+    "away_ml": -135,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.0,
@@ -887,7 +887,7 @@
     ],
     "factors": [
      "Rest: Celtics 1 day(s), Mavericks 3 day(s)",
-     "Line moved 3 pts toward Dallas Mavericks since open (+4.5 to +1.5 home)",
+     "Line moved 2 pts toward Dallas Mavericks since open (+4.5 to +2.5 home)",
      "Indoors - weather does not matter",
      "Last 5 games agree (our side +11.4 a game, theirs -1.8)"
     ],
@@ -898,15 +898,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 219.2,
-    "gap_a": 1.5,
-    "gap_b": 2.6,
-    "gap_min": 2.6,
-    "pick": "Dallas Mavericks +1.5",
-    "price": -106,
+    "gap_a": 2.5,
+    "gap_b": 3.6,
+    "gap_min": 3.6,
+    "pick": "Dallas Mavericks +2.5",
+    "price": -112,
     "side": "home",
     "fair_line": -0.5,
     "playable_to": null,
-    "sim_cover": 0.565,
+    "sim_cover": 0.596,
     "history": {
      "adj": 0.04,
      "key": "NBA spread dog",
@@ -923,9 +923,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 3.9,
+    "conf": 4.0,
     "components": {
-     "efficiency": 0.29,
+     "efficiency": 0.4,
      "veto": 1.5,
      "models": 0.0,
      "starters": 0.75,
@@ -946,17 +946,17 @@
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-01T00:00Z",
     "book": "DraftKings",
-    "line": "DET -1.5",
-    "home_line": -1.5,
+    "line": "DET -4.5",
+    "home_line": -4.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -105,
-     -116
+     -112,
+     -108
     ],
-    "total": 219.5,
+    "total": 218.5,
     "total_open": 216.5,
-    "home_ml": -125,
-    "away_ml": 105,
+    "home_ml": -173,
+    "away_ml": 146,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 5.2,
@@ -1012,29 +1012,29 @@
     ],
     "inj_away": [
      {
-      "player": "Spencer Jones",
-      "pos": "F",
+      "player": "DeMar DeRozan",
+      "pos": "G",
       "status": "Out"
      },
      {
       "player": "Aaron Gordon",
       "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "DeMar DeRozan",
-      "pos": "G",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Christian Braun",
       "pos": "G",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Jamal Murray",
       "pos": "G",
-      "status": "Day-To-Day"
+      "status": "Out"
+     },
+     {
+      "player": "Spencer Jones",
+      "pos": "F",
+      "status": "Out"
      }
     ],
     "stars": [
@@ -1061,34 +1061,34 @@
      2.6
     ],
     "decision": "PASS",
-    "reason": "Veto: Star Jamal Murray (Denver Nuggets) Day-To-Day; Star Cade Cunningham (Detroit Pistons) Out",
+    "reason": "Neither model clears the bar.",
     "flags": [
      "Denver Nuggets on a back-to-back",
      "Detroit Pistons on a back-to-back",
-     "Star Jamal Murray (Denver Nuggets) Day-To-Day",
+     "Star Jamal Murray (Denver Nuggets) Out",
      "Star Cade Cunningham (Detroit Pistons) Out"
     ],
     "factors": [
      "Rest: Nuggets 1 day(s), Pistons 1 day(s)",
+     "Line moved 3 pts toward Detroit Pistons since open (-1.5 to -4.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 224.9,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": 3.7,
-    "gap_b": 5.2,
-    "gap_min": 5.2,
-    "pick": "Detroit Pistons -1.5",
-    "price": -116,
+    "gap_a": 0.7,
+    "gap_b": 2.2,
+    "gap_min": 2.2,
+    "pick": "Detroit Pistons -4.5",
+    "price": -108,
     "side": "home",
     "fair_line": -6.0,
     "playable_to": null,
-    "sim_cover": 0.639,
+    "sim_cover": 0.546,
     "history": {
      "adj": -0.09,
      "key": "NBA spread fav",
@@ -1103,21 +1103,22 @@
      "win": 0.456
     },
     "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 2.7,
+    "one_model": false,
+    "veto": false,
+    "conf": 3.0,
     "components": {
-     "efficiency": 0.58,
-     "veto": 0.0,
-     "models": 0.5,
+     "efficiency": 0.24,
+     "veto": 1.5,
+     "models": 0.0,
      "starters": 0.0,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.2,
      "our history": -0.09
     },
-    "total_gap": 5.4
+    "total_gap": 6.4,
+    "total_lean": "Over 218.5 (season scoring says 224.9) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910066",
@@ -1548,7 +1549,7 @@
      -114,
      -106
     ],
-    "total": 154.5,
+    "total": 155.5,
     "total_open": 154.5,
     "home_ml": -8000,
     "away_ml": 2200,
@@ -1645,7 +1646,7 @@
      "situational": 0.5,
      "our history": 0.28
     },
-    "total_gap": 1.1
+    "total_gap": 0.1
    },
    {
     "id": "401928625",
@@ -1781,8 +1782,8 @@
     ],
     "total": 158.5,
     "total_open": 156.5,
-    "home_ml": -575,
-    "away_ml": 425,
+    "home_ml": -625,
+    "away_ml": 455,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 9.4,
@@ -1894,8 +1895,8 @@
     ],
     "total": 146.5,
     "total_open": 146.5,
-    "home_ml": 180,
-    "away_ml": -218,
+    "home_ml": 170,
+    "away_ml": -205,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -7.8,
@@ -2360,13 +2361,13 @@
     "home_line": -2.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -106,
-     -114
+     -112,
+     -108
     ],
     "total": 137.5,
     "total_open": 136.5,
-    "home_ml": -155,
-    "away_ml": 130,
+    "home_ml": -148,
+    "away_ml": 124,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 3.8,
@@ -2427,7 +2428,7 @@
     "gap_b": 0.4,
     "gap_min": 1.3,
     "pick": "Fairleigh Dickinson Knights -2.5",
-    "price": -114,
+    "price": -108,
     "side": "home",
     "fair_line": -3.4,
     "playable_to": null,
