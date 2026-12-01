@@ -501,17 +501,17 @@
     "time": "Tue 7:30 PM CT",
     "start": "2026-12-02T01:30Z",
     "book": "Draft Kings",
-    "line": "HOU -6.5",
-    "home_line": -6.5,
+    "line": "HOU -5.5",
+    "home_line": -5.5,
     "home_line_open": -7.5,
     "spread_odds": [
-     -108,
-     -112
+     -107,
+     -113
     ],
-    "total": 216.5,
+    "total": 217.5,
     "total_open": 220.5,
-    "home_ml": -249,
-    "away_ml": 205,
+    "home_ml": -229,
+    "away_ml": 190,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 9.3,
@@ -580,11 +580,12 @@
     "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [
      "Houston Rockets on a back-to-back",
-     "Star RJ Barrett (Toronto Raptors) Out"
+     "Star RJ Barrett (Toronto Raptors) Out",
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
      "Rest: Raptors 2 day(s), Rockets 1 day(s)",
-     "Line moved 1 pts toward Toronto Raptors since open (-7.5 to -6.5 home)",
+     "Line moved 2 pts toward Toronto Raptors since open (-7.5 to -5.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -595,15 +596,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 225.2,
-    "gap_a": 2.8,
-    "gap_b": 6.3,
-    "gap_min": 6.3,
-    "pick": "Houston Rockets -6.5",
-    "price": -112,
+    "gap_a": 3.8,
+    "gap_b": 7.3,
+    "gap_min": 7.3,
+    "pick": "Houston Rockets -5.5",
+    "price": -113,
     "side": "home",
     "fair_line": -11.0,
     "playable_to": null,
-    "sim_cover": 0.641,
+    "sim_cover": 0.671,
     "history": {
      "adj": -0.09,
      "key": "NBA spread fav",
@@ -620,10 +621,10 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 4.7,
+    "conf": 4.3,
     "components": {
-     "efficiency": 0.7,
-     "veto": 1.5,
+     "efficiency": 0.81,
+     "veto": 1.0,
      "models": 0.5,
      "starters": 0.75,
      "coaching": 0.5,
@@ -632,8 +633,8 @@
      "situational": 0.2,
      "our history": -0.09
     },
-    "total_gap": 8.7,
-    "total_lean": "Over 216.5 (season scoring says 225.2) - WATCH only, totals have no past-games test yet"
+    "total_gap": 7.7,
+    "total_lean": "Over 217.5 (season scoring says 225.2) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910068",
@@ -792,12 +793,12 @@
     "time": "Tue 7:00 PM CT",
     "start": "2026-12-02T01:00Z",
     "book": "Draft Kings",
-    "line": "NY -7.5",
-    "home_line": 7.5,
+    "line": "NY -8.5",
+    "home_line": 8.5,
     "home_line_open": 9.5,
     "spread_odds": [
-     -110,
-     -110
+     -107,
+     -113
     ],
     "total": 221.5,
     "total_open": 219.5,
@@ -891,28 +892,30 @@
     ],
     "factors": [
      "Rest: Knicks 2 day(s), Bulls 3 day(s)",
-     "Line moved 2 pts toward Chicago Bulls since open (+9.5 to +7.5 home)",
+     "Line moved 1 pts toward Chicago Bulls since open (+9.5 to +8.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
-     "Market moved away from this side since open"
+     "Market moved away from this side since open",
+     "One model is only barely past the bar"
     ],
     "invalidation": [
+     "Line moves past +8.4",
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 225.9,
     "veto_sides": [
      "game"
     ],
-    "gap_a": 3.6,
-    "gap_b": 13.4,
-    "gap_min": 13.4,
-    "pick": "Chicago Bulls +7.5",
-    "price": -110,
+    "gap_a": 4.6,
+    "gap_b": 14.4,
+    "gap_min": 4.6,
+    "pick": "Chicago Bulls +8.5",
+    "price": -113,
     "side": "home",
     "fair_line": -1.0,
-    "playable_to": null,
-    "sim_cover": 0.752,
+    "playable_to": 8.4,
+    "sim_cover": 0.776,
     "history": {
      "adj": 0.04,
      "key": "NBA spread dog",
@@ -926,17 +929,17 @@
      "n": 125,
      "win": 0.456
     },
-    "models_agree": false,
-    "one_model": true,
+    "models_agree": true,
+    "one_model": false,
     "veto": true,
-    "conf": 3.2,
+    "conf": 3.4,
     "components": {
-     "efficiency": 1.0,
+     "efficiency": 0.51,
      "veto": 0.0,
-     "models": 0.5,
+     "models": 1.5,
      "starters": 0.0,
      "coaching": 0.5,
-     "against": 0.65,
+     "against": 0.3,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.04
@@ -1293,12 +1296,12 @@
     "time": "Tue 5:30 PM CT",
     "start": "2026-12-01T23:30Z",
     "book": "Draft Kings",
-    "line": "SJU -28.5",
-    "home_line": -28.5,
+    "line": "SJU -27.5",
+    "home_line": -27.5,
     "home_line_open": -29.5,
     "spread_odds": [
-     -115,
-     -106
+     -103,
+     -117
     ],
     "total": 156.5,
     "total_open": 152.5,
@@ -1352,7 +1355,7 @@
     ],
     "factors": [
      "Rest: Lions 3 day(s), Storm 4 day(s)",
-     "Line moved 1 pts toward Columbia Lions since open (-29.5 to -28.5 home)",
+     "Line moved 2 pts toward Columbia Lions since open (-29.5 to -27.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
@@ -1364,15 +1367,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 154.2,
-    "gap_a": -9.5,
-    "gap_b": -19.2,
-    "gap_min": 9.5,
+    "gap_a": -8.5,
+    "gap_b": -18.2,
+    "gap_min": 8.5,
     "pick": "Columbia Lions +28.5",
-    "price": -115,
+    "price": -103,
     "side": "away",
     "fair_line": 14.1,
     "playable_to": 23.5,
-    "sim_cover": 0.905,
+    "sim_cover": 0.888,
     "history": {
      "adj": 0.29,
      "key": "CBB spread dog",
@@ -1403,7 +1406,7 @@
     },
     "total_gap": -2.3,
     "stake": 10,
-    "now_says": "PAPER Columbia Lions +28.5 6.6",
+    "now_says": "PAPER Columbia Lions +27.5 6.5",
     "learned": true,
     "locked": true
    },
@@ -3632,8 +3635,8 @@
     "home_line": -1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -107,
-     -113
+     -104,
+     -117
     ],
     "total": 134.5,
     "total_open": 132.5,
@@ -3697,7 +3700,7 @@
     "gap_b": -4.1,
     "gap_min": 4.1,
     "pick": "Iowa Hawkeyes +1.5",
-    "price": -107,
+    "price": -104,
     "side": "away",
     "fair_line": -1.8,
     "playable_to": null,
