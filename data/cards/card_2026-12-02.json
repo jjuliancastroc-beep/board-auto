@@ -188,17 +188,17 @@
     "time": "Wed 7:00 PM CT",
     "start": "2026-12-03T01:00Z",
     "book": "DraftKings",
-    "line": "NY -7.5",
-    "home_line": 7.5,
+    "line": "NY -6.5",
+    "home_line": 6.5,
     "home_line_open": 8.5,
     "spread_odds": [
-     -104,
-     -116
+     -115,
+     -105
     ],
-    "total": 220.5,
+    "total": 221.5,
     "total_open": 219.5,
-    "home_ml": 231,
-    "away_ml": -284,
+    "home_ml": 221,
+    "away_ml": -270,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -6.4,
@@ -278,7 +278,7 @@
     ],
     "factors": [
      "Rest: Knicks 1 day(s), Bucks 2 day(s)",
-     "Line moved 1 pts toward Milwaukee Bucks since open (+8.5 to +7.5 home)",
+     "Line moved 2 pts toward Milwaukee Bucks since open (+8.5 to +6.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
@@ -288,15 +288,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 222.6,
-    "gap_a": 1.1,
-    "gap_b": 5.5,
-    "gap_min": 5.5,
-    "pick": "Milwaukee Bucks +7.5",
-    "price": -116,
+    "gap_a": 0.1,
+    "gap_b": 4.5,
+    "gap_min": 4.5,
+    "pick": "Milwaukee Bucks +6.5",
+    "price": -105,
     "side": "home",
     "fair_line": 4.2,
     "playable_to": null,
-    "sim_cover": 0.604,
+    "sim_cover": 0.573,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -313,9 +313,9 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 5.5,
+    "conf": 5.4,
     "components": {
-     "efficiency": 0.61,
+     "efficiency": 0.5,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
@@ -325,7 +325,7 @@
      "situational": 0.2,
      "our history": 0.07
     },
-    "total_gap": 2.1
+    "total_gap": 1.1
    },
    {
     "id": "401910083",
@@ -473,17 +473,17 @@
     "time": "Wed 6:00 PM CT",
     "start": "2026-12-03T00:00Z",
     "book": "DraftKings",
-    "line": "DET -4.5",
-    "home_line": -4.5,
+    "line": "DET -3.5",
+    "home_line": -3.5,
     "home_line_open": -7.5,
     "spread_odds": [
-     -115,
-     -105
+     -103,
+     -117
     ],
     "total": 214.5,
     "total_open": 217.5,
-    "home_ml": -173,
-    "away_ml": 146,
+    "home_ml": -168,
+    "away_ml": 141,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 1.3,
@@ -591,7 +591,7 @@
     ],
     "factors": [
      "Rest: Grizzlies 1 day(s), Pistons 2 day(s)",
-     "Line moved 3 pts toward Memphis Grizzlies since open (-7.5 to -4.5 home)",
+     "Line moved 4 pts toward Memphis Grizzlies since open (-7.5 to -3.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
@@ -602,15 +602,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 223.1,
-    "gap_a": -3.2,
-    "gap_b": -5.7,
-    "gap_min": 5.7,
-    "pick": "Memphis Grizzlies +4.5",
-    "price": -115,
+    "gap_a": -2.2,
+    "gap_b": -4.7,
+    "gap_min": 4.7,
+    "pick": "Memphis Grizzlies +3.5",
+    "price": -103,
     "side": "away",
     "fair_line": 0.1,
     "playable_to": null,
-    "sim_cover": 0.639,
+    "sim_cover": 0.609,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -627,9 +627,9 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 4.5,
+    "conf": 4.3,
     "components": {
-     "efficiency": 0.63,
+     "efficiency": 0.52,
      "veto": 1.5,
      "models": 0.5,
      "starters": 0.75,
@@ -813,8 +813,8 @@
     ],
     "total": 225.5,
     "total_open": 230.5,
-    "home_ml": -228,
-    "away_ml": 189,
+    "home_ml": -237,
+    "away_ml": 196,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 7.0,
@@ -860,17 +860,17 @@
     ],
     "inj_away": [
      {
+      "player": "Tyrese Haliburton",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
       "player": "T.J. McConnell",
       "pos": "G",
       "status": "Out"
      },
      {
       "player": "Johnny Furphy",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Tyrese Haliburton",
       "pos": "G",
       "status": "Out"
      },
@@ -1415,12 +1415,12 @@
     "time": "Wed 6:00 PM CT",
     "start": "2026-12-03T00:00Z",
     "book": "DraftKings",
-    "line": "DEN -7.5",
-    "home_line": 7.5,
+    "line": "DEN -8.5",
+    "home_line": 8.5,
     "home_line_open": 5.5,
     "spread_odds": [
-     -115,
-     -105
+     -105,
+     -116
     ],
     "total": 227.5,
     "total_open": 224.5,
@@ -1519,7 +1519,7 @@
     ],
     "factors": [
      "Rest: Nuggets 2 day(s), 76ers 1 day(s)",
-     "Line moved 2 pts toward Denver Nuggets since open (+5.5 to +7.5 home)",
+     "Line moved 3 pts toward Denver Nuggets since open (+5.5 to +8.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -1534,15 +1534,15 @@
     "veto_sides": [
      "game"
     ],
-    "gap_a": 10.6,
-    "gap_b": 14.0,
-    "gap_min": 10.6,
-    "pick": "Philadelphia 76ers +7.5",
-    "price": -105,
+    "gap_a": 11.6,
+    "gap_b": 15.0,
+    "gap_min": 11.6,
+    "pick": "Philadelphia 76ers +8.5",
+    "price": -116,
     "side": "home",
     "fair_line": -4.8,
     "playable_to": 1.4,
-    "sim_cover": 0.838,
+    "sim_cover": 0.856,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -1582,17 +1582,17 @@
     "time": "Wed 7:00 PM CT",
     "start": "2026-12-03T01:00Z",
     "book": "DraftKings",
-    "line": "SA -15.5",
-    "home_line": -15.5,
+    "line": "SA -14.5",
+    "home_line": -14.5,
     "home_line_open": -12.5,
     "spread_odds": [
-     -110,
-     -110
+     -103,
+     -117
     ],
-    "total": 214.5,
+    "total": 213.5,
     "total_open": 217.5,
-    "home_ml": -1040,
-    "away_ml": 670,
+    "home_ml": -840,
+    "away_ml": 580,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 9.4,
@@ -1692,7 +1692,7 @@
     ],
     "factors": [
      "Rest: Raptors 1 day(s), Spurs 2 day(s)",
-     "Line moved 3 pts toward San Antonio Spurs since open (-12.5 to -15.5 home)",
+     "Line moved 2 pts toward San Antonio Spurs since open (-12.5 to -14.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -1706,15 +1706,15 @@
     "veto_sides": [
      "game"
     ],
-    "gap_a": -6.1,
-    "gap_b": -3.8,
-    "gap_min": 6.1,
-    "pick": "Toronto Raptors +15.5",
-    "price": -110,
+    "gap_a": -5.1,
+    "gap_b": -2.8,
+    "gap_min": 5.1,
+    "pick": "Toronto Raptors +14.5",
+    "price": -103,
     "side": "away",
     "fair_line": 10.5,
     "playable_to": null,
-    "sim_cover": 0.655,
+    "sim_cover": 0.625,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -1731,9 +1731,9 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 2.6,
+    "conf": 2.5,
     "components": {
-     "efficiency": 0.68,
+     "efficiency": 0.57,
      "veto": 0.0,
      "models": 0.5,
      "starters": 0.0,
@@ -1743,8 +1743,8 @@
      "situational": 0.2,
      "our history": 0.07
     },
-    "total_gap": 9.3,
-    "total_lean": "Over 214.5 (season scoring says 223.8) - WATCH only, totals have no past-games test yet"
+    "total_gap": 10.3,
+    "total_lean": "Over 213.5 (season scoring says 223.8) - WATCH only, totals have no past-games test yet"
    }
   ],
   "n_past": 311,
@@ -1766,13 +1766,13 @@
     "home_line": -1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -114,
-     -106
+     -108,
+     -112
     ],
     "total": 158.5,
     "total_open": 158.5,
-    "home_ml": -118,
-    "away_ml": -102,
+    "home_ml": -122,
+    "away_ml": 102,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -3.6,
@@ -1835,7 +1835,7 @@
     "gap_b": -7.0,
     "gap_min": 5.1,
     "pick": "Cornell Big Red +1.5",
-    "price": -114,
+    "price": -108,
     "side": "away",
     "fair_line": -4.5,
     "playable_to": 0.9,
@@ -2482,13 +2482,13 @@
     "home_line": -1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -113,
-     -107
+     -107,
+     -113
     ],
     "total": 132.5,
     "total_open": 132.5,
-    "home_ml": -122,
-    "away_ml": 102,
+    "home_ml": -130,
+    "away_ml": 110,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -2.0,
@@ -2549,7 +2549,7 @@
     "gap_b": -6.4,
     "gap_min": 6.4,
     "pick": "Navy Midshipmen +1.5",
-    "price": -113,
+    "price": -107,
     "side": "away",
     "fair_line": -3.4,
     "playable_to": null,
@@ -4670,117 +4670,6 @@
     "total_gap": -4.4
    },
    {
-    "id": "401920710",
-    "sport": "CBB",
-    "game": "UNC Asheville Bulldogs @ Lipscomb Bisons",
-    "home": "Lipscomb Bisons",
-    "away": "UNC Asheville Bulldogs",
-    "time": "Wed 7:00 PM CT",
-    "start": "2026-12-03T01:00Z",
-    "book": "DraftKings",
-    "line": "LIP -8.5",
-    "home_line": -8.5,
-    "home_line_open": -8.5,
-    "spread_odds": [
-     -116,
-     -104
-    ],
-    "total": 159.5,
-    "total_open": 160.5,
-    "home_ml": -345,
-    "away_ml": 275,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 8.0,
-    "model_b": 4.1,
-    "games_played": [
-     9,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "3-6",
-     "4-6"
-    ],
-    "venue": "Allen Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Connor Dubsky",
-      "Daniel Thomas",
-      "Tylon Chatman"
-     ],
-     [
-      "Mateo Esmeraldo"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     -9.6,
-     -12.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Bulldogs 4 day(s), Bisons 3 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 160.1,
-    "gap_a": -0.5,
-    "gap_b": -4.4,
-    "gap_min": 4.4,
-    "pick": "UNC Asheville Bulldogs +8.5",
-    "price": -116,
-    "side": "away",
-    "fair_line": 6.0,
-    "playable_to": null,
-    "sim_cover": 0.588,
-    "history": {
-     "adj": 0.29,
-     "key": "CBB spread dog",
-     "w": 225,
-     "l": 156,
-     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.8,
-    "components": {
-     "efficiency": 0.49,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.29
-    },
-    "total_gap": 0.6
-   },
-   {
     "id": "401921066",
     "sport": "CBB",
     "game": "UNLV Rebels @ San Francisco Dons",
@@ -6145,6 +6034,241 @@
     "total_gap": 4.0
    },
    {
+    "id": "401920710",
+    "sport": "CBB",
+    "game": "UNC Asheville Bulldogs @ Lipscomb Bisons",
+    "home": "Lipscomb Bisons",
+    "away": "UNC Asheville Bulldogs",
+    "time": "Wed 7:00 PM CT",
+    "start": "2026-12-03T01:00Z",
+    "book": "DraftKings",
+    "line": "LIP -7.5",
+    "home_line": -7.5,
+    "home_line_open": -8.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 159.5,
+    "total_open": 160.5,
+    "home_ml": -345,
+    "away_ml": 275,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 8.0,
+    "model_b": 4.1,
+    "games_played": [
+     9,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "3-6",
+     "4-6"
+    ],
+    "venue": "Allen Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Connor Dubsky",
+      "Daniel Thomas",
+      "Tylon Chatman"
+     ],
+     [
+      "Mateo Esmeraldo"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     3
+    ],
+    "form5": [
+     -9.6,
+     -12.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Bulldogs 4 day(s), Bisons 3 day(s)",
+     "Line moved 1 pts toward UNC Asheville Bulldogs since open (-8.5 to -7.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 160.1,
+    "gap_a": 0.5,
+    "gap_b": -3.4,
+    "gap_min": 3.4,
+    "pick": "UNC Asheville Bulldogs +7.5",
+    "price": -104,
+    "side": "away",
+    "fair_line": 6.0,
+    "playable_to": null,
+    "sim_cover": 0.553,
+    "history": {
+     "adj": 0.29,
+     "key": "CBB spread dog",
+     "w": 225,
+     "l": 156,
+     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.38,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.29
+    },
+    "total_gap": 0.6
+   },
+   {
+    "id": "401911256",
+    "sport": "CBB",
+    "game": "Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens",
+    "home": "Saint Louis Billikens",
+    "away": "Arkansas-Pine Bluff Golden Lions",
+    "time": "Wed 7:00 PM CT",
+    "start": "2026-12-03T01:00Z",
+    "book": "DraftKings",
+    "line": "SLU -43.5",
+    "home_line": -43.5,
+    "home_line_open": -44.5,
+    "spread_odds": [
+     -111,
+     -109
+    ],
+    "total": 161.5,
+    "total_open": 163.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 34.0,
+    "model_b": 21.9,
+    "games_played": [
+     8,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "0-8",
+     "4-4"
+    ],
+    "venue": "Chaifetz Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Jalen Tatum",
+      "Macaleab Rich"
+     ],
+     [
+      "Amari McCottry",
+      "Kellen Thames",
+      "Quentin Jones"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     5,
+     3
+    ],
+    "form5": [
+     -26.8,
+     -6.2
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
+    "factors": [
+     "Rest: Lions 5 day(s), Billikens 3 day(s)",
+     "Line moved 1 pts toward Arkansas-Pine Bluff Golden Lions since open (-44.5 to -43.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "One model is only barely past the bar",
+     "Last 5 games point the other way (our side -26.8 a game, theirs -6.2)"
+    ],
+    "invalidation": [
+     "Line moves past +38.5",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 158.6,
+    "gap_a": -9.5,
+    "gap_b": -21.6,
+    "gap_min": 9.5,
+    "pick": "Arkansas-Pine Bluff Golden Lions +43.5",
+    "price": -111,
+    "side": "away",
+    "fair_line": 27.9,
+    "playable_to": 38.5,
+    "sim_cover": 0.922,
+    "history": {
+     "adj": 0.29,
+     "key": "CBB spread dog",
+     "w": 225,
+     "l": 156,
+     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.29
+    },
+    "total_gap": -2.9
+   },
+   {
     "id": "401921879",
     "sport": "CBB",
     "game": "Washington Huskies @ USC Trojans",
@@ -6501,8 +6625,8 @@
     "home_line": -32.5,
     "home_line_open": -33.5,
     "spread_odds": [
-     -114,
-     -106
+     -116,
+     -104
     ],
     "total": 142.5,
     "total_open": 142.5,
@@ -6573,7 +6697,7 @@
     "gap_b": -19.0,
     "gap_min": 7.8,
     "pick": "Central Arkansas Bears +32.5",
-    "price": -114,
+    "price": -116,
     "side": "away",
     "fair_line": 19.1,
     "playable_to": 29.2,
@@ -6837,127 +6961,6 @@
      "our history": 0.29
     },
     "total_gap": -2.8
-   },
-   {
-    "id": "401911256",
-    "sport": "CBB",
-    "game": "Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens",
-    "home": "Saint Louis Billikens",
-    "away": "Arkansas-Pine Bluff Golden Lions",
-    "time": "Wed 7:00 PM CT",
-    "start": "2026-12-03T01:00Z",
-    "book": "DraftKings",
-    "line": "SLU -42.5",
-    "home_line": -42.5,
-    "home_line_open": -44.5,
-    "spread_odds": [
-     -106,
-     -114
-    ],
-    "total": 160.5,
-    "total_open": 163.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 34.0,
-    "model_b": 21.9,
-    "games_played": [
-     8,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "0-8",
-     "4-4"
-    ],
-    "venue": "Chaifetz Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Jalen Tatum",
-      "Macaleab Rich"
-     ],
-     [
-      "Amari McCottry",
-      "Kellen Thames",
-      "Quentin Jones"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     3
-    ],
-    "form5": [
-     -26.8,
-     -6.2
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Lions 5 day(s), Billikens 3 day(s)",
-     "Line moved 2 pts toward Arkansas-Pine Bluff Golden Lions since open (-44.5 to -42.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "One model is only barely past the bar",
-     "Last 5 games point the other way (our side -26.8 a game, theirs -6.2)"
-    ],
-    "invalidation": [
-     "Line moves past +38.5",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 158.6,
-    "gap_a": -8.5,
-    "gap_b": -20.6,
-    "gap_min": 8.5,
-    "pick": "Arkansas-Pine Bluff Golden Lions +42.5",
-    "price": -106,
-    "side": "away",
-    "fair_line": 27.9,
-    "playable_to": 38.5,
-    "sim_cover": 0.908,
-    "history": {
-     "adj": 0.29,
-     "key": "CBB spread dog",
-     "w": 225,
-     "l": 156,
-     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": true,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.95,
-     "veto": 0.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.29
-    },
-    "total_gap": -1.9
    },
    {
     "id": "401921878",
@@ -9435,8 +9438,8 @@
     "home_line": -135.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     -230,
-     190
+     -238,
+     195
     ],
     "total": 5.5,
     "total_open": 6.5,
