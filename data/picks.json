@@ -59108,15 +59108,17 @@
   "date": "2026-12-01",
   "line_at_pick": "SMC -23.5",
   "logged_at": "00:00",
-  "result": null,
-  "final": null,
-  "close": null,
-  "clv": null,
+  "result": "Won",
+  "final": "Hofstra Pride 71, Saint Mary's Gaels 81",
+  "close": "SMC -23.5",
+  "clv": 0.0,
   "review": "PULL",
   "review_log": [
    "12/01 12:00 AM: checked line and injuries - no change",
    "12/01 10:47 AM: PULL - line is now +22.5, past the playable number +22.8"
-  ]
+  ],
+  "units": 0.89,
+  "pl": 0.0
  },
  {
   "learned": null,
@@ -60227,14 +60229,16 @@
   "date": "2026-12-01",
   "line_at_pick": "USD -5.5",
   "logged_at": "00:00",
-  "result": null,
-  "final": null,
-  "close": null,
-  "clv": null,
+  "result": "Lost",
+  "final": "Hawai'i Rainbow Warriors 68, San Diego Toreros 69",
+  "close": "USD -5.5",
+  "clv": 0.0,
   "review": "HOLD",
   "review_log": [
    "12/01 12:00 AM: checked line and injuries - no change"
-  ]
+  ],
+  "units": -1.0,
+  "pl": 0.0
  },
  {
   "learned": null,
@@ -60958,14 +60962,16 @@
   "date": "2026-12-01",
   "line_at_pick": "DAL -170",
   "logged_at": "00:00",
-  "result": null,
-  "final": null,
-  "close": null,
-  "clv": null,
+  "result": "Lost",
+  "final": "Dallas Stars 4, Seattle Kraken 2",
+  "close": "DAL -205",
+  "clv": -4.3,
   "review": "HOLD",
   "review_log": [
    "12/01 12:00 AM: checked line and injuries - no change"
-  ]
+  ],
+  "units": -1.0,
+  "pl": 0.0
  },
  {
   "learned": null,
@@ -61530,5 +61536,2936 @@
   ],
   "units": 0.89,
   "pl": 0.0
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910077",
+  "sport": "NBA",
+  "game": "Denver Nuggets @ Philadelphia 76ers",
+  "home": "Philadelphia 76ers",
+  "away": "Denver Nuggets",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Philadelphia 76ers +5.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 5.6,
+  "components": {
+   "efficiency": 0.96,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 0.75,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.2,
+   "our history": 0.03
+  },
+  "gap_a": 8.6,
+  "gap_b": 12.0,
+  "gap_min": 8.6,
+  "price": -110,
+  "fair_line": -4.8,
+  "playable_to": 1.4,
+  "side": "home",
+  "home_line": 5.5,
+  "home_ml": 186,
+  "away_ml": -224,
+  "flags": [
+   "Philadelphia 76ers on a back-to-back",
+   "Star Jaylen Brown (Philadelphia 76ers) Out",
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Our side has less rest"
+  ],
+  "invalidation": [
+   "Line moves past +1.4",
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Both models agree, but confidence 5.6 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+  "model_a": 3.1,
+  "model_b": 6.5,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.03,
+   "key": "NBA spread dog",
+   "w": 19,
+   "l": 15,
+   "text": "Our record on NBA spread dog: 19-15 (last 60 days, recent counts more) -> +0.03 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "DEN -5.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910079",
+  "sport": "NBA",
+  "game": "Orlando Magic @ Dallas Mavericks",
+  "home": "Dallas Mavericks",
+  "away": "Orlando Magic",
+  "start": "2026-12-03T01:00Z",
+  "pick": "Orlando Magic +1.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.1,
+  "components": {
+   "efficiency": 0.61,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.03
+  },
+  "gap_a": 3.9,
+  "gap_b": -5.5,
+  "gap_min": 5.5,
+  "price": -114,
+  "fair_line": 0.7,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -1.5,
+  "home_ml": -114,
+  "away_ml": -103,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 5.4,
+  "model_b": -4.0,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.03,
+   "key": "NBA spread dog",
+   "w": 19,
+   "l": 15,
+   "text": "Our record on NBA spread dog: 19-15 (last 60 days, recent counts more) -> +0.03 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "DAL -1.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910080",
+  "sport": "NBA",
+  "game": "New York Knicks @ Milwaukee Bucks",
+  "home": "Milwaukee Bucks",
+  "away": "New York Knicks",
+  "start": "2026-12-03T01:00Z",
+  "pick": "Milwaukee Bucks +8.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 0.72,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.2,
+   "our history": 0.03
+  },
+  "gap_a": 2.1,
+  "gap_b": 6.5,
+  "gap_min": 6.5,
+  "price": -110,
+  "fair_line": 4.2,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 8.5,
+  "home_ml": 261,
+  "away_ml": -324,
+  "flags": [
+   "New York Knicks on a back-to-back"
+  ],
+  "against": [],
+  "invalidation": [
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -6.4,
+  "model_b": -2.0,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.03,
+   "key": "NBA spread dog",
+   "w": 19,
+   "l": 15,
+   "text": "Our record on NBA spread dog: 19-15 (last 60 days, recent counts more) -> +0.03 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "NY -8.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910076",
+  "sport": "NBA",
+  "game": "Memphis Grizzlies @ Detroit Pistons",
+  "home": "Detroit Pistons",
+  "away": "Memphis Grizzlies",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Memphis Grizzlies +7.5",
+  "decision": "WATCH",
+  "stake": 0,
+  "conf": 5.3,
+  "components": {
+   "efficiency": 0.69,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 0.75,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.2,
+   "our history": 0.03
+  },
+  "gap_a": -6.2,
+  "gap_b": -8.7,
+  "gap_min": 6.2,
+  "price": -114,
+  "fair_line": 0.1,
+  "playable_to": 5.8,
+  "side": "away",
+  "home_line": -7.5,
+  "home_ml": -263,
+  "away_ml": 216,
+  "flags": [
+   "Memphis Grizzlies on a back-to-back",
+   "Star Cade Cunningham (Detroit Pistons) Out",
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Our side has less rest"
+  ],
+  "invalidation": [
+   "Line moves past +5.8",
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Both models agree, but confidence 5.3 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+  "model_a": 1.3,
+  "model_b": -1.2,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.03,
+   "key": "NBA spread dog",
+   "w": 19,
+   "l": 15,
+   "text": "Our record on NBA spread dog: 19-15 (last 60 days, recent counts more) -> +0.03 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "DET -7.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910084",
+  "sport": "NBA",
+  "game": "Minnesota Timberwolves @ LA Clippers",
+  "home": "LA Clippers",
+  "away": "Minnesota Timberwolves",
+  "start": "2026-12-03T03:30Z",
+  "pick": "Minnesota Timberwolves -4.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.3,
+  "components": {
+   "efficiency": 0.79,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.2,
+   "our history": -0.16
+  },
+  "gap_a": -4.2,
+  "gap_b": -7.1,
+  "gap_min": 7.1,
+  "price": -114,
+  "fair_line": -10.1,
+  "playable_to": null,
+  "side": "away",
+  "home_line": 4.5,
+  "home_ml": 167,
+  "away_ml": -200,
+  "flags": [
+   "LA Clippers on a back-to-back",
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -8.7,
+  "model_b": -11.6,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.16,
+   "key": "NBA spread fav",
+   "w": 21,
+   "l": 25,
+   "text": "Our record on NBA spread fav: 21-25 (last 60 days, recent counts more) -> -0.16 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "MIN -4.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910083",
+  "sport": "NBA",
+  "game": "Sacramento Kings @ Phoenix Suns",
+  "home": "Phoenix Suns",
+  "away": "Sacramento Kings",
+  "start": "2026-12-03T02:00Z",
+  "pick": "Phoenix Suns -10.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 4.6,
+  "components": {
+   "efficiency": 0.62,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 0.75,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.2,
+   "our history": -0.16
+  },
+  "gap_a": -0.8,
+  "gap_b": 5.6,
+  "gap_min": 5.6,
+  "price": -106,
+  "fair_line": -12.9,
+  "playable_to": null,
+  "side": "home",
+  "home_line": -10.5,
+  "home_ml": -400,
+  "away_ml": 315,
+  "flags": [
+   "Phoenix Suns on a back-to-back",
+   "Star Zach LaVine (Sacramento Kings) Out"
+  ],
+  "against": [
+   "Our side has less rest"
+  ],
+  "invalidation": [
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 9.7,
+  "model_b": 16.1,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.16,
+   "key": "NBA spread fav",
+   "w": 21,
+   "l": 25,
+   "text": "Our record on NBA spread fav: 21-25 (last 60 days, recent counts more) -> -0.16 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "PHX -10.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": true,
+  "learned_caution": null,
+  "id": "401909546",
+  "sport": "CBB",
+  "game": "Texas Southern Tigers @ Xavier Musketeers",
+  "home": "Xavier Musketeers",
+  "away": "Texas Southern Tigers",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Texas Southern Tigers +36.5",
+  "decision": "CASH",
+  "stake": 10,
+  "conf": 7.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -9.3,
+  "gap_b": -17.8,
+  "gap_min": 9.3,
+  "price": -105,
+  "fair_line": 23.0,
+  "playable_to": 31.7,
+  "side": "away",
+  "home_line": -36.5,
+  "home_ml": null,
+  "away_ml": null,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -16.4 a game, theirs +0.2)"
+  ],
+  "invalidation": [
+   "Line moves past +31.7",
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Learned play: graded 7.0 (in a paper sport), but CBB dog 20+ is 46-27 (+14.6 units) on the Board - 57.7% after the pull toward 50/50 vs 52.6% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
+  "model_a": 27.2,
+  "model_b": 18.7,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "XAV -36.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401902283",
+  "sport": "CBB",
+  "game": "Presbyterian Blue Hose @ Butler Bulldogs",
+  "home": "Butler Bulldogs",
+  "away": "Presbyterian Blue Hose",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Presbyterian Blue Hose +20.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 7.0,
+  "components": {
+   "efficiency": 0.53,
+   "veto": 1.5,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -4.8,
+  "gap_b": -6.1,
+  "gap_min": 4.8,
+  "price": -111,
+  "fair_line": 15.1,
+  "playable_to": 20.2,
+  "side": "away",
+  "home_line": -20.5,
+  "home_ml": -4000,
+  "away_ml": 1600,
+  "flags": [],
+  "against": [
+   "Last 5 games point the other way (our side -4.4 a game, theirs +9.6)"
+  ],
+  "invalidation": [
+   "Line moves past +20.2",
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
+  "model_a": 15.7,
+  "model_b": 14.4,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "BTLR -20.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401909518",
+  "sport": "CBB",
+  "game": "UMass Lowell River Hawks @ Georgetown Hoyas",
+  "home": "Georgetown Hoyas",
+  "away": "UMass Lowell River Hawks",
+  "start": "2026-12-02T23:30Z",
+  "pick": "UMass Lowell River Hawks +19.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.8,
+  "components": {
+   "efficiency": 0.86,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -7.8,
+  "gap_b": -13.0,
+  "gap_min": 7.8,
+  "price": -115,
+  "fair_line": 9.1,
+  "playable_to": 16.2,
+  "side": "away",
+  "home_line": -19.5,
+  "home_ml": null,
+  "away_ml": null,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Market moved away from this side since open"
+  ],
+  "invalidation": [
+   "Line moves past +16.2",
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.8 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+  "model_a": 11.7,
+  "model_b": 6.5,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "GTWN -19.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401919738",
+  "sport": "CBB",
+  "game": "Chicago State Cougars @ Murray State Racers",
+  "home": "Murray State Racers",
+  "away": "Chicago State Cougars",
+  "start": "2026-12-03T01:00Z",
+  "pick": "Chicago State Cougars +28.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.8,
+  "components": {
+   "efficiency": 0.89,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -8.0,
+  "gap_b": -11.8,
+  "gap_min": 8.0,
+  "price": -114,
+  "fair_line": 18.6,
+  "playable_to": 25.0,
+  "side": "away",
+  "home_line": -28.5,
+  "home_ml": -50000,
+  "away_ml": 4000,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -12.8 a game, theirs +9.6)"
+  ],
+  "invalidation": [
+   "Line moves past +25",
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.8 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+  "model_a": 20.5,
+  "model_b": 16.7,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "MUR -28.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": true,
+  "learned_caution": null,
+  "id": "401920743",
+  "sport": "CBB",
+  "game": "Campbell Fighting Camels @ Longwood Lancers",
+  "home": "Longwood Lancers",
+  "away": "Campbell Fighting Camels",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Longwood Lancers +1.5",
+  "decision": "CASH",
+  "stake": 10,
+  "conf": 6.5,
+  "components": {
+   "efficiency": 0.51,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 4.5,
+  "gap_b": 7.9,
+  "gap_min": 4.5,
+  "price": -115,
+  "fair_line": -4.7,
+  "playable_to": 1.5,
+  "side": "home",
+  "home_line": 1.5,
+  "home_ml": 100,
+  "away_ml": -120,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -3.6 a game, theirs +1.2)"
+  ],
+  "invalidation": [
+   "Line moves past +1.5",
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Learned play: graded 6.5 (under the usual bar), but CBB dog under 10 is 110-72 (+26.0 units) on the Board - 58.2% after the pull toward 50/50 vs 52.9% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.5 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+  "model_a": 3.0,
+  "model_b": 6.4,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "CAM -1.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401920907",
+  "sport": "CBB",
+  "game": "Bucknell Bison @ Delaware Blue Hens",
+  "home": "Delaware Blue Hens",
+  "away": "Bucknell Bison",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Delaware Blue Hens -6.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.4,
+  "components": {
+   "efficiency": 0.59,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.17
+  },
+  "gap_a": 5.3,
+  "gap_b": 7.1,
+  "gap_min": 5.3,
+  "price": -110,
+  "fair_line": -12.7,
+  "playable_to": -7.3,
+  "side": "home",
+  "home_line": -6.5,
+  "home_ml": -250,
+  "away_ml": 205,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "Line moves past -7.3",
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.4 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+  "model_a": 11.8,
+  "model_b": 13.6,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.17,
+   "key": "CBB spread fav",
+   "w": 22,
+   "l": 26,
+   "text": "Our record on CBB spread fav: 22-26 (last 60 days, recent counts more) -> -0.17 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "DEL -6.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401917556",
+  "sport": "CBB",
+  "game": "Fresno State Bulldogs @ Santa Clara Broncos",
+  "home": "Santa Clara Broncos",
+  "away": "Fresno State Bulldogs",
+  "start": "2026-12-03T03:00Z",
+  "pick": "Fresno State Bulldogs +12.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.5,
+  "components": {
+   "efficiency": 0.7,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 1.4,
+  "gap_b": -6.3,
+  "gap_min": 6.3,
+  "price": -110,
+  "fair_line": 10.1,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -12.5,
+  "home_ml": -900,
+  "away_ml": 600,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 13.9,
+  "model_b": 6.2,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "SCU -12.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401921032",
+  "sport": "CBB",
+  "game": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+  "home": "South Carolina Upstate Spartans",
+  "away": "Georgia Southern Eagles",
+  "start": "2026-12-03T00:00Z",
+  "pick": "South Carolina Upstate Spartans +4.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.4,
+  "components": {
+   "efficiency": 0.55,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 2.5,
+  "gap_b": 4.9,
+  "gap_min": 4.9,
+  "price": -107,
+  "fair_line": 0.8,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 4.5,
+  "home_ml": 185,
+  "away_ml": -225,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -2.0,
+  "model_b": 0.4,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "GASO -4.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401920860",
+  "sport": "CBB",
+  "game": "UNC Wilmington Seahawks @ Marshall Thundering Herd",
+  "home": "Marshall Thundering Herd",
+  "away": "UNC Wilmington Seahawks",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Marshall Thundering Herd +3.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.4,
+  "components": {
+   "efficiency": 0.6,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 5.4,
+  "gap_b": 3.7,
+  "gap_min": 5.4,
+  "price": -104,
+  "fair_line": -1.1,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 3.5,
+  "home_ml": 136,
+  "away_ml": -162,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 1.9,
+  "model_b": 0.2,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "UNCW -3.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401920748",
+  "sport": "CBB",
+  "game": "Holy Cross Crusaders @ Northeastern Huskies",
+  "home": "Northeastern Huskies",
+  "away": "Holy Cross Crusaders",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Holy Cross Crusaders +15.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.2,
+  "components": {
+   "efficiency": 0.75,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -3.8,
+  "gap_b": -6.8,
+  "gap_min": 6.8,
+  "price": -115,
+  "fair_line": 10.2,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -15.5,
+  "home_ml": -2100,
+  "away_ml": 1100,
+  "flags": [],
+  "against": [
+   "Market moved away from this side since open"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 11.7,
+  "model_b": 8.7,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "NE -15.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401918058",
+  "sport": "CBB",
+  "game": "California Golden Bears @ Utah Utes",
+  "home": "Utah Utes",
+  "away": "California Golden Bears",
+  "start": "2026-12-03T02:00Z",
+  "pick": "California Golden Bears +1.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.2,
+  "components": {
+   "efficiency": 0.87,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -1.6,
+  "gap_b": -7.8,
+  "gap_min": 7.8,
+  "price": -131,
+  "fair_line": -3.2,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -1.5,
+  "home_ml": -115,
+  "away_ml": -105,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -0.1,
+  "model_b": -6.3,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "UTAH -1.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401919202",
+  "sport": "CBB",
+  "game": "Northern Kentucky Norse @ Oakland Golden Grizzlies",
+  "home": "Oakland Golden Grizzlies",
+  "away": "Northern Kentucky Norse",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Northern Kentucky Norse +6.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.1,
+  "components": {
+   "efficiency": 0.79,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -2.4,
+  "gap_b": -7.1,
+  "gap_min": 7.1,
+  "price": -112,
+  "fair_line": 1.8,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -6.5,
+  "home_ml": -285,
+  "away_ml": 230,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 4.1,
+  "model_b": -0.6,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "OAK -6.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401924955",
+  "sport": "CBB",
+  "game": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+  "home": "Louisiana Ragin' Cajuns",
+  "away": "Houston Christian Huskies",
+  "start": "2026-12-03T01:00Z",
+  "pick": "Houston Christian Huskies +1.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.1,
+  "components": {
+   "efficiency": 0.81,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 0.8,
+  "gap_b": -7.3,
+  "gap_min": 7.3,
+  "price": -106,
+  "fair_line": -1.7,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -1.5,
+  "home_ml": -125,
+  "away_ml": 105,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 2.3,
+  "model_b": -5.8,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "UL -1.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401911460",
+  "sport": "CBB",
+  "game": "Pacific Tigers @ Nevada Wolf Pack",
+  "home": "Nevada Wolf Pack",
+  "away": "Pacific Tigers",
+  "start": "2026-12-03T03:00Z",
+  "pick": "Pacific Tigers +11.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.1,
+  "components": {
+   "efficiency": 0.62,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 0.4,
+  "gap_b": -5.5,
+  "gap_min": 5.5,
+  "price": -113,
+  "fair_line": 8.9,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -11.5,
+  "home_ml": -625,
+  "away_ml": 455,
+  "flags": [],
+  "against": [
+   "Last 5 games point the other way (our side +10.0 a game, theirs +14.6)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 11.9,
+  "model_b": 6.0,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "NEV -11.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401918989",
+  "sport": "CBB",
+  "game": "Jackson State Tigers @ Memphis Tigers",
+  "home": "Memphis Tigers",
+  "away": "Jackson State Tigers",
+  "start": "2026-12-02T17:00Z",
+  "pick": "Jackson State Tigers +27.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -3.8,
+  "gap_b": -12.2,
+  "gap_min": 12.2,
+  "price": -110,
+  "fair_line": 19.5,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -27.5,
+  "home_ml": -20000,
+  "away_ml": 3500,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -18.0 a game, theirs +9.6)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 23.7,
+  "model_b": 15.3,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "MEM -27.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401919205",
+  "sport": "CBB",
+  "game": "Robert Morris Colonials @ IU Indianapolis Jaguars",
+  "home": "IU Indianapolis Jaguars",
+  "away": "Robert Morris Colonials",
+  "start": "2026-12-02T23:30Z",
+  "pick": "IU Indianapolis Jaguars -3.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 0.66,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.17
+  },
+  "gap_a": -4.0,
+  "gap_b": 6.0,
+  "gap_min": 6.0,
+  "price": -110,
+  "fair_line": -4.5,
+  "playable_to": null,
+  "side": "home",
+  "home_line": -3.5,
+  "home_ml": -162,
+  "away_ml": 136,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -0.5,
+  "model_b": 9.5,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.17,
+   "key": "CBB spread fav",
+   "w": 22,
+   "l": 26,
+   "text": "Our record on CBB spread fav: 22-26 (last 60 days, recent counts more) -> -0.17 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "IUIN -3.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401920239",
+  "sport": "CBB",
+  "game": "Dartmouth Big Green @ Davidson Wildcats",
+  "home": "Davidson Wildcats",
+  "away": "Dartmouth Big Green",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Dartmouth Big Green +14.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 0.54,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 0.2,
+  "gap_b": -4.9,
+  "gap_min": 4.9,
+  "price": -111,
+  "fair_line": 12.2,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -14.5,
+  "home_ml": -1450,
+  "away_ml": 850,
+  "flags": [],
+  "against": [
+   "Last 5 games point the other way (our side +4.2 a game, theirs +10.0)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 14.7,
+  "model_b": 9.6,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "DAV -14.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401918997",
+  "sport": "CBB",
+  "game": "West Florida Argonauts @ South Florida Bulls",
+  "home": "South Florida Bulls",
+  "away": "West Florida Argonauts",
+  "start": "2026-12-03T00:00Z",
+  "pick": "West Florida Argonauts +19.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -1.0,
+  "gap_b": -9.8,
+  "gap_min": 9.8,
+  "price": -114,
+  "fair_line": 14.1,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -19.5,
+  "home_ml": null,
+  "away_ml": null,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -6.4 a game, theirs +11.8)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 18.5,
+  "model_b": 9.7,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "USF -19.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401912216",
+  "sport": "CBB",
+  "game": "American University Eagles @ Maryland Terrapins",
+  "home": "Maryland Terrapins",
+  "away": "American University Eagles",
+  "start": "2026-12-03T00:00Z",
+  "pick": "American University Eagles +18.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -3.8,
+  "gap_b": -13.8,
+  "gap_min": 13.8,
+  "price": -109,
+  "fair_line": 9.7,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -18.5,
+  "home_ml": null,
+  "away_ml": null,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Market moved away from this side since open"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 14.7,
+  "model_b": 4.7,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "MD -18.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401926070",
+  "sport": "CBB",
+  "game": "Illinois State Redbirds @ Eastern Illinois Panthers",
+  "home": "Eastern Illinois Panthers",
+  "away": "Illinois State Redbirds",
+  "start": "2026-12-03T01:00Z",
+  "pick": "Eastern Illinois Panthers +18.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 2.8,
+  "gap_b": 11.9,
+  "gap_min": 11.9,
+  "price": -117,
+  "fair_line": 11.2,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 18.5,
+  "home_ml": 1300,
+  "away_ml": -2800,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -11.8 a game, theirs +11.0)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -15.7,
+  "model_b": -6.6,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "ILST -18.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401920359",
+  "sport": "CBB",
+  "game": "Harvard Crimson @ New Hampshire Wildcats",
+  "home": "New Hampshire Wildcats",
+  "away": "Harvard Crimson",
+  "start": "2026-12-02T23:00Z",
+  "pick": "New Hampshire Wildcats +3.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.9,
+  "components": {
+   "efficiency": 0.91,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 4.2,
+  "gap_b": 8.2,
+  "gap_min": 8.2,
+  "price": -106,
+  "fair_line": -2.7,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 3.5,
+  "home_ml": 150,
+  "away_ml": -180,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Market moved away from this side since open"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 0.7,
+  "model_b": 4.7,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "HARV -3.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401919203",
+  "sport": "CBB",
+  "game": "Detroit Mercy Titans @ Purdue Fort Wayne Mastodons",
+  "home": "Purdue Fort Wayne Mastodons",
+  "away": "Detroit Mercy Titans",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Purdue Fort Wayne Mastodons -12.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.9,
+  "components": {
+   "efficiency": 0.56,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.17
+  },
+  "gap_a": -0.2,
+  "gap_b": 5.0,
+  "gap_min": 5.0,
+  "price": -107,
+  "fair_line": -14.9,
+  "playable_to": null,
+  "side": "home",
+  "home_line": -12.5,
+  "home_ml": -850,
+  "away_ml": 575,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 12.3,
+  "model_b": 17.5,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.17,
+   "key": "CBB spread fav",
+   "w": 22,
+   "l": 26,
+   "text": "Our record on CBB spread fav: 22-26 (last 60 days, recent counts more) -> -0.17 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "PFW -12.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401921877",
+  "sport": "CBB",
+  "game": "Minnesota Golden Gophers @ Michigan State Spartans",
+  "home": "Michigan State Spartans",
+  "away": "Minnesota Golden Gophers",
+  "start": "2026-12-02T23:30Z",
+  "pick": "Minnesota Golden Gophers +8.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.8,
+  "components": {
+   "efficiency": 0.79,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 1.4,
+  "gap_b": -7.1,
+  "gap_min": 7.1,
+  "price": -111,
+  "fair_line": 5.6,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -8.5,
+  "home_ml": -410,
+  "away_ml": 320,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Market moved away from this side since open"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 9.9,
+  "model_b": 1.4,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "MSU -8.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401925842",
+  "sport": "CBB",
+  "game": "Maryland Eastern Shore Hawks @ Stony Brook Seawolves",
+  "home": "Stony Brook Seawolves",
+  "away": "Maryland Eastern Shore Hawks",
+  "start": "2026-12-02T23:30Z",
+  "pick": "Maryland Eastern Shore Hawks +19.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.8,
+  "components": {
+   "efficiency": 0.69,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.3,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -3.4,
+  "gap_b": -6.2,
+  "gap_min": 6.2,
+  "price": -115,
+  "fair_line": 14.7,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -19.5,
+  "home_ml": null,
+  "away_ml": null,
+  "flags": [],
+  "against": [
+   "Market moved away from this side since open",
+   "Last 5 games point the other way (our side -12.4 a game, theirs +9.2)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 16.1,
+  "model_b": 13.3,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "STBK -19.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401925711",
+  "sport": "CBB",
+  "game": "Winthrop Eagles @ South Carolina State Bulldogs",
+  "home": "South Carolina State Bulldogs",
+  "away": "Winthrop Eagles",
+  "start": "2026-12-03T00:00Z",
+  "pick": "South Carolina State Bulldogs +2.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.8,
+  "components": {
+   "efficiency": 0.79,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 1.5,
+  "gap_b": 7.1,
+  "gap_min": 7.1,
+  "price": -110,
+  "fair_line": -1.8,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 2.5,
+  "home_ml": 110,
+  "away_ml": -130,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -19.6 a game, theirs -4.0)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -1.0,
+  "model_b": 4.6,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "WIN -2.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401921647",
+  "sport": "CBB",
+  "game": "Vanderbilt Commodores @ Notre Dame Fighting Irish",
+  "home": "Notre Dame Fighting Irish",
+  "away": "Vanderbilt Commodores",
+  "start": "2026-12-03T00:15Z",
+  "pick": "Notre Dame Fighting Irish +6.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.8,
+  "components": {
+   "efficiency": 0.71,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.3,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 0.6,
+  "gap_b": 6.4,
+  "gap_min": 6.4,
+  "price": -118,
+  "fair_line": 3.0,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 6.5,
+  "home_ml": 235,
+  "away_ml": -290,
+  "flags": [],
+  "against": [
+   "Market moved away from this side since open",
+   "Last 5 games point the other way (our side +8.8 a game, theirs +20.2)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -5.9,
+  "model_b": -0.1,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "VAN -6.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401926735",
+  "sport": "CBB",
+  "game": "UT Martin Skyhawks @ Eastern Kentucky Colonels",
+  "home": "Eastern Kentucky Colonels",
+  "away": "UT Martin Skyhawks",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Eastern Kentucky Colonels +3.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.6,
+  "components": {
+   "efficiency": 0.5,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.3,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": 2.1,
+  "gap_b": 4.5,
+  "gap_min": 4.5,
+  "price": -111,
+  "fair_line": 0.2,
+  "playable_to": null,
+  "side": "home",
+  "home_line": 3.5,
+  "home_ml": 145,
+  "away_ml": -175,
+  "flags": [],
+  "against": [
+   "Market moved away from this side since open",
+   "Last 5 games point the other way (our side +0.8 a game, theirs +14.0)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": -1.4,
+  "model_b": 1.0,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "UTM -3.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401921749",
+  "sport": "CBB",
+  "game": "Monmouth Hawks @ Cincinnati Bearcats",
+  "home": "Cincinnati Bearcats",
+  "away": "Monmouth Hawks",
+  "start": "2026-12-03T00:00Z",
+  "pick": "Monmouth Hawks +24.5",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 5.4,
+  "components": {
+   "efficiency": 0.79,
+   "veto": 1.0,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 0.3,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.31
+  },
+  "gap_a": -2.7,
+  "gap_b": -7.1,
+  "gap_min": 7.1,
+  "price": -106,
+  "fair_line": 19.6,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -24.5,
+  "home_ml": -8000,
+  "away_ml": 2200,
+  "flags": [
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Market moved away from this side since open",
+   "Last 5 games point the other way (our side -10.6 a game, theirs +15.2)"
+  ],
+  "invalidation": [
+   "Key starter news (CBB injury reports are thin - check before tip)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 21.8,
+  "model_b": 17.4,
+  "model_a_name": "BPI",
+  "model_b_name": "Ratings",
+  "test_record": {
+   "w": 239,
+   "l": 225,
+   "n": 464,
+   "win": 0.515
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.31,
+   "key": "CBB spread dog",
+   "w": 225,
+   "l": 154,
+   "text": "Our record on CBB spread dog: 225-154 (last 60 days, recent counts more) -> +0.31 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "CIN -24.5",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401892841",
+  "sport": "NHL",
+  "game": "Pittsburgh Penguins @ St. Louis Blues",
+  "home": "St. Louis Blues",
+  "away": "Pittsburgh Penguins",
+  "start": "2026-12-03T01:00Z",
+  "pick": "St. Louis Blues ML (-142)",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 7.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.0
+  },
+  "gap_a": 12.2,
+  "gap_b": 23.8,
+  "gap_min": 12.2,
+  "price": -142,
+  "fair_line": -290,
+  "playable_to": null,
+  "side": "home",
+  "home_line": -142.0,
+  "home_ml": -142,
+  "away_ml": 120,
+  "flags": [
+   "A model is 12+ win-chance points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "A different goalie starts for either team",
+   "Price moves past -290 (our fair price)"
+  ],
+  "reason": "Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'). Past-games test for this kind of pick: 47.3% over 332.",
+  "model_a": 1.1,
+  "model_b": 2.0,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 157,
+   "l": 175,
+   "n": 332,
+   "win": 0.473,
+   "units": -9.79,
+   "roi": -0.029
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   "Arturs Silovs",
+   "Joel Hofer"
+  ],
+  "history": {
+   "adj": -0.0,
+   "key": "NHL ml",
+   "w": 65,
+   "l": 61,
+   "text": "Our record on NHL ml: 65-61 (last 60 days, recent counts more) -> -0.00 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "STL -142",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401892840",
+  "sport": "NHL",
+  "game": "Tampa Bay Lightning @ Montreal Canadiens",
+  "home": "Montreal Canadiens",
+  "away": "Tampa Bay Lightning",
+  "start": "2026-12-03T00:30Z",
+  "pick": "Tampa Bay Lightning ML (+114)",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.8,
+  "components": {
+   "efficiency": 0.77,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.0
+  },
+  "gap_a": -7.7,
+  "gap_b": -21.2,
+  "gap_min": 7.7,
+  "price": 114,
+  "fair_line": -146,
+  "playable_to": null,
+  "side": "away",
+  "home_line": -135.0,
+  "home_ml": -135,
+  "away_ml": 114,
+  "flags": [
+   "A model is 12+ win-chance points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "A different goalie starts for either team",
+   "Price moves past -146 (our fair price)"
+  ],
+  "reason": "Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'); confidence 6.8 is under 7.0. Past-games test for this kind of pick: 47.3% over 332.",
+  "model_a": -0.1,
+  "model_b": -0.9,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 157,
+   "l": 175,
+   "n": 332,
+   "win": 0.473,
+   "units": -9.79,
+   "roi": -0.029
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   "Andrei Vasilevskiy",
+   "Jakub Dobes"
+  ],
+  "history": {
+   "adj": -0.0,
+   "key": "NHL ml",
+   "w": 65,
+   "l": 61,
+   "text": "Our record on NHL ml: 65-61 (last 60 days, recent counts more) -> -0.00 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "MTL -135",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401892842",
+  "sport": "NHL",
+  "game": "Winnipeg Jets @ Utah Mammoth",
+  "home": "Utah Mammoth",
+  "away": "Winnipeg Jets",
+  "start": "2026-12-03T02:30Z",
+  "pick": "Winnipeg Jets ML (+110)",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.6,
+  "components": {
+   "efficiency": 0.58,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.0
+  },
+  "gap_a": -5.8,
+  "gap_b": -17.1,
+  "gap_min": 5.8,
+  "price": 110,
+  "fair_line": -133,
+  "playable_to": null,
+  "side": "away",
+  "home_line": null,
+  "home_ml": -130,
+  "away_ml": 110,
+  "flags": [
+   "A model is 12+ win-chance points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [],
+  "invalidation": [
+   "A different goalie starts for either team",
+   "Price moves past -133 (our fair price)"
+  ],
+  "reason": "Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'); confidence 6.6 is under 7.0. Past-games test for this kind of pick: 47.3% over 332.",
+  "model_a": -0.1,
+  "model_b": -0.8,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 157,
+   "l": 175,
+   "n": 332,
+   "win": 0.473,
+   "units": -9.79,
+   "roi": -0.029
+  },
+  "tier": null,
+  "day": null,
+  "book": "Draft Kings",
+  "goalies": [
+   "Stuart Skinner",
+   "Karel Vejmelka"
+  ],
+  "history": {
+   "adj": -0.0,
+   "key": "NHL ml",
+   "w": 65,
+   "l": 61,
+   "text": "Our record on NHL ml: 65-61 (last 60 days, recent counts more) -> -0.00 to confidence"
+  },
+  "date": "2026-12-02",
+  "line_at_pick": "UTAH -130",
+  "logged_at": "00:10",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/02 12:10 AM: checked line and injuries - no change"
+  ]
  }
 ]
