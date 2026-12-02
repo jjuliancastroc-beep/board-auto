@@ -13,156 +13,6 @@
   "sport": "NBA",
   "games": [
    {
-    "id": "401910077",
-    "sport": "NBA",
-    "game": "Denver Nuggets @ Philadelphia 76ers",
-    "home": "Philadelphia 76ers",
-    "away": "Denver Nuggets",
-    "time": "Wed 6:00 PM CT",
-    "start": "2026-12-03T00:00Z",
-    "book": "DraftKings",
-    "line": "DEN -7.5",
-    "home_line": 7.5,
-    "home_line_open": 5.5,
-    "spread_odds": [
-     -103,
-     -117
-    ],
-    "total": 228.5,
-    "total_open": 224.5,
-    "home_ml": 196,
-    "away_ml": -237,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 3.1,
-    "model_b": 6.5,
-    "games_played": [
-     19,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "11-8",
-     "17-5"
-    ],
-    "venue": "Xfinity Mobile Arena",
-    "tv": "NBA TV",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Dean Wade",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jaylen Brown",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Ariel Hukporti",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Christian Braun",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Spencer Jones",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jamal Murray",
-      "Nikola Jokic"
-     ],
-     [
-      "Jaylen Brown",
-      "Joel Embiid",
-      "LeBron James",
-      "Tyrese Maxey"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     1
-    ],
-    "form5": [
-     -5.2,
-     -2.0
-    ],
-    "decision": "PAPER",
-    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
-    "flags": [
-     "Philadelphia 76ers on a back-to-back",
-     "Star Jaylen Brown (Philadelphia 76ers) Out",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Nuggets 2 day(s), 76ers 1 day(s)",
-     "Line moved 2 pts toward Denver Nuggets since open (+5.5 to +7.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Our side has less rest"
-    ],
-    "invalidation": [
-     "Line moves past +1.4",
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 227.5,
-    "gap_a": 10.6,
-    "gap_b": 14.0,
-    "gap_min": 10.6,
-    "pick": "Philadelphia 76ers +7.5",
-    "price": -117,
-    "side": "home",
-    "fair_line": -4.8,
-    "playable_to": 1.4,
-    "sim_cover": 0.838,
-    "history": {
-     "adj": 0.07,
-     "key": "NBA spread dog",
-     "w": 20,
-     "l": 15,
-     "text": "Our record on NBA spread dog: 20-15 (last 60 days, recent counts more) -> +0.07 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.7,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": 0.07
-    },
-    "total_gap": -1.0,
-    "stake": 0
-   },
-   {
     "id": "401910079",
     "sport": "NBA",
     "game": "Orlando Magic @ Dallas Mavericks",
@@ -478,346 +328,6 @@
     "total_gap": 2.1
    },
    {
-    "id": "401910076",
-    "sport": "NBA",
-    "game": "Memphis Grizzlies @ Detroit Pistons",
-    "home": "Detroit Pistons",
-    "away": "Memphis Grizzlies",
-    "time": "Wed 6:00 PM CT",
-    "start": "2026-12-03T00:00Z",
-    "book": "DraftKings",
-    "line": "DET -6.5",
-    "home_line": -6.5,
-    "home_line_open": -7.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 215.5,
-    "total_open": 217.5,
-    "home_ml": -242,
-    "away_ml": 200,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 1.3,
-    "model_b": -1.2,
-    "games_played": [
-     22,
-     20
-    ],
-    "neutral": false,
-    "records": [
-     "15-7",
-     "13-7"
-    ],
-    "venue": "Little Caesars Arena",
-    "tv": "DAZN MEM",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Jalen Duren",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Cade Cunningham",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Paul Reed",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Kevin Huerter",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Ebuka Okorie",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Taurean Prince",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Zach Edey",
-      "pos": "C",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Scotty Pippen Jr.",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Cameron Boozer",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jerami Grant",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "GG Jackson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Richie Saunders",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Cam Spencer",
-      "Cedric Coward",
-      "Ty Jerome"
-     ],
-     [
-      "Ausar Thompson",
-      "Cade Cunningham",
-      "Duncan Robinson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     2
-    ],
-    "form5": [
-     3.0,
-     5.8
-    ],
-    "decision": "WATCH",
-    "reason": "Both models agree, but confidence 4.9 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
-    "flags": [
-     "Memphis Grizzlies on a back-to-back",
-     "Star Cade Cunningham (Detroit Pistons) Out",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Grizzlies 1 day(s), Pistons 2 day(s)",
-     "Line moved 1 pts toward Memphis Grizzlies since open (-7.5 to -6.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Our side has less rest"
-    ],
-    "invalidation": [
-     "Line moves past +5.8",
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 223.1,
-    "gap_a": -5.2,
-    "gap_b": -7.7,
-    "gap_min": 5.2,
-    "pick": "Memphis Grizzlies +6.5",
-    "price": -108,
-    "side": "away",
-    "fair_line": 0.1,
-    "playable_to": 5.8,
-    "sim_cover": 0.697,
-    "history": {
-     "adj": 0.07,
-     "key": "NBA spread dog",
-     "w": 20,
-     "l": 15,
-     "text": "Our record on NBA spread dog: 20-15 (last 60 days, recent counts more) -> +0.07 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.58,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": 0.07
-    },
-    "total_gap": 7.6,
-    "total_lean": "Over 215.5 (season scoring says 223.1) - WATCH only, totals have no past-games test yet",
-    "stake": 0
-   },
-   {
-    "id": "401910088",
-    "sport": "NBA",
-    "game": "Toronto Raptors @ San Antonio Spurs",
-    "home": "San Antonio Spurs",
-    "away": "Toronto Raptors",
-    "time": "Wed 7:00 PM CT",
-    "start": "2026-12-03T01:00Z",
-    "book": "DraftKings",
-    "line": "SA -14.5",
-    "home_line": -14.5,
-    "home_line_open": -12.5,
-    "spread_odds": [
-     -117,
-     -103
-    ],
-    "total": 215.5,
-    "total_open": 217.5,
-    "home_ml": -700,
-    "away_ml": 505,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 9.4,
-    "model_b": 11.7,
-    "games_played": [
-     20,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "8-12",
-     "17-5"
-    ],
-    "venue": "Frost Bank Center",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Stephon Castle",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Julian Champagnie",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Tobias Harris",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jayden Quaintance",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Kawhi Leonard",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "RJ Barrett",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Immanuel Quickley",
-      "Jakob Poeltl",
-      "RJ Barrett",
-      "Scottie Barnes"
-     ],
-     [
-      "De'Aaron Fox",
-      "Dylan Harper",
-      "Victor Wembanyama"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     2
-    ],
-    "form5": [
-     6.0,
-     5.6
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "Toronto Raptors on a back-to-back",
-     "Star RJ Barrett (Toronto Raptors) Out"
-    ],
-    "factors": [
-     "Rest: Raptors 1 day(s), Spurs 2 day(s)",
-     "Line moved 2 pts toward San Antonio Spurs since open (-12.5 to -14.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Our side has less rest"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 223.8,
-    "gap_a": -5.1,
-    "gap_b": -2.8,
-    "gap_min": 5.1,
-    "pick": "Toronto Raptors +14.5",
-    "price": -117,
-    "side": "away",
-    "fair_line": 10.5,
-    "playable_to": null,
-    "sim_cover": 0.625,
-    "history": {
-     "adj": 0.07,
-     "key": "NBA spread dog",
-     "w": 20,
-     "l": 15,
-     "text": "Our record on NBA spread dog: 20-15 (last 60 days, recent counts more) -> +0.07 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 4.7,
-    "components": {
-     "efficiency": 0.57,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": 0.07
-    },
-    "total_gap": 8.3,
-    "total_lean": "Over 215.5 (season scoring says 223.8) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401910083",
     "sport": "NBA",
     "game": "Sacramento Kings @ Phoenix Suns",
@@ -953,6 +463,184 @@
      "our history": -0.16
     },
     "total_gap": 4.6
+   },
+   {
+    "id": "401910076",
+    "sport": "NBA",
+    "game": "Memphis Grizzlies @ Detroit Pistons",
+    "home": "Detroit Pistons",
+    "away": "Memphis Grizzlies",
+    "time": "Wed 6:00 PM CT",
+    "start": "2026-12-03T00:00Z",
+    "book": "DraftKings",
+    "line": "DET -4.5",
+    "home_line": -4.5,
+    "home_line_open": -7.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 214.5,
+    "total_open": 217.5,
+    "home_ml": -173,
+    "away_ml": 146,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 1.3,
+    "model_b": -1.2,
+    "games_played": [
+     22,
+     20
+    ],
+    "neutral": false,
+    "records": [
+     "15-7",
+     "13-7"
+    ],
+    "venue": "Little Caesars Arena",
+    "tv": "DAZN MEM",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Cade Cunningham",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Jalen Duren",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Paul Reed",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Kevin Huerter",
+      "pos": "G",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Ebuka Okorie",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Taurean Prince",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Scotty Pippen Jr.",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Cameron Boozer",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Jerami Grant",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "GG Jackson",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Richie Saunders",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Cam Spencer",
+      "Cedric Coward",
+      "Ty Jerome"
+     ],
+     [
+      "Ausar Thompson",
+      "Cade Cunningham",
+      "Duncan Robinson"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     2
+    ],
+    "form5": [
+     3.0,
+     5.8
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "Memphis Grizzlies on a back-to-back",
+     "Star Cade Cunningham (Detroit Pistons) Out"
+    ],
+    "factors": [
+     "Rest: Grizzlies 1 day(s), Pistons 2 day(s)",
+     "Line moved 3 pts toward Memphis Grizzlies since open (-7.5 to -4.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Our side has less rest"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 223.1,
+    "gap_a": -3.2,
+    "gap_b": -5.7,
+    "gap_min": 5.7,
+    "pick": "Memphis Grizzlies +4.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 0.1,
+    "playable_to": null,
+    "sim_cover": 0.639,
+    "history": {
+     "adj": 0.07,
+     "key": "NBA spread dog",
+     "w": 20,
+     "l": 15,
+     "text": "Our record on NBA spread dog: 20-15 (last 60 days, recent counts more) -> +0.07 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 4.5,
+    "components": {
+     "efficiency": 0.63,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": 0.07
+    },
+    "total_gap": 8.6,
+    "total_lean": "Over 214.5 (season scoring says 223.1) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910082",
@@ -1108,6 +796,171 @@
     "total_gap": 3.3
    },
    {
+    "id": "401910085",
+    "sport": "NBA",
+    "game": "Indiana Pacers @ Atlanta Hawks",
+    "home": "Atlanta Hawks",
+    "away": "Indiana Pacers",
+    "time": "Wed 7:00 PM CT",
+    "start": "2026-12-03T01:00Z",
+    "book": "DraftKings",
+    "line": "ATL -5.5",
+    "home_line": -5.5,
+    "home_line_open": -6.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 225.5,
+    "total_open": 230.5,
+    "home_ml": -228,
+    "away_ml": 189,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 7.0,
+    "model_b": 9.2,
+    "games_played": [
+     21,
+     20
+    ],
+    "neutral": false,
+    "records": [
+     "7-14",
+     "13-7"
+    ],
+    "venue": "State Farm Arena",
+    "tv": "",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Jock Landale",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Asa Newell",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "CJ McCollum",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Mouhamed Gueye",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Henri Veesaar",
+      "pos": "C",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "T.J. McConnell",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Johnny Furphy",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Tyrese Haliburton",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Ben Sheppard",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Andrew Nembhard",
+      "Ivica Zubac",
+      "Pascal Siakam"
+     ],
+     [
+      "Jalen Johnson",
+      "Nickeil Alexander-Walker"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     1
+    ],
+    "form5": [
+     -2.0,
+     8.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [
+     "Indiana Pacers on a back-to-back",
+     "Atlanta Hawks on a back-to-back"
+    ],
+    "factors": [
+     "Rest: Pacers 1 day(s), Hawks 1 day(s)",
+     "Line moved 1 pts toward Indiana Pacers since open (-6.5 to -5.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +8.8 a game, theirs -2.0)"
+    ],
+    "against": [],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 226.4,
+    "gap_a": 1.5,
+    "gap_b": 3.7,
+    "gap_min": 3.7,
+    "pick": "Atlanta Hawks -5.5",
+    "price": -116,
+    "side": "home",
+    "fair_line": -8.1,
+    "playable_to": null,
+    "sim_cover": 0.583,
+    "history": {
+     "adj": -0.16,
+     "key": "NBA spread fav",
+     "w": 21,
+     "l": 25,
+     "text": "Our record on NBA spread fav: 21-25 (last 60 days, recent counts more) -> -0.16 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.41,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": -0.16
+    },
+    "total_gap": 0.9
+   },
+   {
     "id": "401910078",
     "sport": "NBA",
     "game": "Charlotte Hornets @ Boston Celtics",
@@ -1250,8 +1103,8 @@
     "home_line": 8.5,
     "home_line_open": 9.5,
     "spread_odds": [
-     -115,
-     -106
+     -107,
+     -113
     ],
     "total": 228.5,
     "total_open": 230.5,
@@ -1361,7 +1214,7 @@
     "gap_b": 1.5,
     "gap_min": 2.3,
     "pick": "New Orleans Pelicans +8.5",
-    "price": -106,
+    "price": -113,
     "side": "home",
     "fair_line": 6.6,
     "playable_to": null,
@@ -1554,94 +1407,268 @@
     "total_lean": "Over 214.5 (season scoring says 222.7) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401910085",
+    "id": "401910077",
     "sport": "NBA",
-    "game": "Indiana Pacers @ Atlanta Hawks",
-    "home": "Atlanta Hawks",
-    "away": "Indiana Pacers",
-    "time": "Wed 7:00 PM CT",
-    "start": "2026-12-03T01:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
+    "game": "Denver Nuggets @ Philadelphia 76ers",
+    "home": "Philadelphia 76ers",
+    "away": "Denver Nuggets",
+    "time": "Wed 6:00 PM CT",
+    "start": "2026-12-03T00:00Z",
+    "book": "DraftKings",
+    "line": "DEN -7.5",
+    "home_line": 7.5,
+    "home_line_open": 5.5,
     "spread_odds": [
-     null,
-     null
+     -115,
+     -105
     ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
+    "total": 227.5,
+    "total_open": 224.5,
+    "home_ml": 228,
+    "away_ml": -279,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
-    "model_a": 7.0,
-    "model_b": 9.2,
+    "model_a": 3.1,
+    "model_b": 6.5,
     "games_played": [
-     21,
-     20
+     19,
+     22
     ],
     "neutral": false,
     "records": [
-     "7-14",
-     "13-7"
+     "11-8",
+     "17-5"
     ],
-    "venue": "State Farm Arena",
-    "tv": "",
+    "venue": "Xfinity Mobile Arena",
+    "tv": "NBA TV",
     "indoor": true,
     "inj_home": [
      {
-      "player": "Jock Landale",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Asa Newell",
+      "player": "Dominick Barlow",
       "pos": "F",
       "status": "Out"
      },
      {
-      "player": "CJ McCollum",
+      "player": "Dean Wade",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Jaylen Brown",
       "pos": "G",
       "status": "Out"
      },
      {
-      "player": "Mouhamed Gueye",
-      "pos": "F",
+      "player": "Joel Embiid",
+      "pos": "C",
       "status": "Out"
      },
      {
-      "player": "Henri Veesaar",
+      "player": "LeBron James",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Ariel Hukporti",
       "pos": "C",
       "status": "Out"
      }
     ],
     "inj_away": [
      {
-      "player": "Johnny Furphy",
+      "player": "Christian Braun",
       "pos": "G",
-      "status": "Out"
+      "status": "Day-To-Day"
      },
      {
-      "player": "Tyrese Haliburton",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Ben Sheppard",
-      "pos": "G",
+      "player": "Spencer Jones",
+      "pos": "F",
       "status": "Out"
      }
     ],
     "stars": [
      [
-      "Andrew Nembhard",
-      "Ivica Zubac",
-      "Pascal Siakam"
+      "Jamal Murray",
+      "Nikola Jokic"
      ],
      [
-      "Jalen Johnson",
-      "Nickeil Alexander-Walker"
+      "Jaylen Brown",
+      "LeBron James",
+      "Tyrese Maxey"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     1
+    ],
+    "form5": [
+     -5.2,
+     -2.0
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Star Jaylen Brown (Philadelphia 76ers) Out; Star LeBron James (Philadelphia 76ers) Day-To-Day",
+    "flags": [
+     "Philadelphia 76ers on a back-to-back",
+     "Star Jaylen Brown (Philadelphia 76ers) Out",
+     "Star LeBron James (Philadelphia 76ers) Day-To-Day",
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Nuggets 2 day(s), 76ers 1 day(s)",
+     "Line moved 2 pts toward Denver Nuggets since open (+5.5 to +7.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Our side has less rest"
+    ],
+    "invalidation": [
+     "Line moves past +1.4",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 227.5,
+    "veto_sides": [
+     "game"
+    ],
+    "gap_a": 10.6,
+    "gap_b": 14.0,
+    "gap_min": 10.6,
+    "pick": "Philadelphia 76ers +7.5",
+    "price": -105,
+    "side": "home",
+    "fair_line": -4.8,
+    "playable_to": 1.4,
+    "sim_cover": 0.838,
+    "history": {
+     "adj": 0.07,
+     "key": "NBA spread dog",
+     "w": 20,
+     "l": 15,
+     "text": "Our record on NBA spread dog: 20-15 (last 60 days, recent counts more) -> +0.07 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 3.9,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 0.0,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": 0.07
+    },
+    "total_gap": 0.0
+   },
+   {
+    "id": "401910088",
+    "sport": "NBA",
+    "game": "Toronto Raptors @ San Antonio Spurs",
+    "home": "San Antonio Spurs",
+    "away": "Toronto Raptors",
+    "time": "Wed 7:00 PM CT",
+    "start": "2026-12-03T01:00Z",
+    "book": "DraftKings",
+    "line": "SA -15.5",
+    "home_line": -15.5,
+    "home_line_open": -12.5,
+    "spread_odds": [
+     -110,
+     -110
+    ],
+    "total": 214.5,
+    "total_open": 217.5,
+    "home_ml": -1040,
+    "away_ml": 670,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 9.4,
+    "model_b": 11.7,
+    "games_played": [
+     20,
+     22
+    ],
+    "neutral": false,
+    "records": [
+     "8-12",
+     "17-5"
+    ],
+    "venue": "Frost Bank Center",
+    "tv": "",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Stephon Castle",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Julian Champagnie",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Tobias Harris",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Jayden Quaintance",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Collin Murray-Boyles",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Immanuel Quickley",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Scottie Barnes",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Kawhi Leonard",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "RJ Barrett",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Jakob Poeltl",
+      "Jamal Shead",
+      "RJ Barrett",
+      "Scottie Barnes"
+     ],
+     [
+      "De'Aaron Fox",
+      "Dylan Harper",
+      "Victor Wembanyama"
      ]
     ],
     "goalies": [
@@ -1650,25 +1677,74 @@
     ],
     "rest": [
      1,
-     1
+     2
     ],
     "form5": [
-     -2.0,
-     8.8
+     6.0,
+     5.6
     ],
     "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
+    "reason": "Veto: Star Scottie Barnes (Toronto Raptors) Day-To-Day; Star RJ Barrett (Toronto Raptors) Out",
     "flags": [
-     "Indiana Pacers on a back-to-back",
-     "Atlanta Hawks on a back-to-back"
+     "Toronto Raptors on a back-to-back",
+     "Star Scottie Barnes (Toronto Raptors) Day-To-Day",
+     "Star RJ Barrett (Toronto Raptors) Out"
     ],
     "factors": [
-     "Rest: Pacers 1 day(s), Hawks 1 day(s)",
-     "Indoors - weather does not matter"
+     "Rest: Raptors 1 day(s), Spurs 2 day(s)",
+     "Line moved 3 pts toward San Antonio Spurs since open (-12.5 to -15.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
-    "against": [],
-    "invalidation": [],
-    "total_model": 226.4
+    "against": [
+     "Our side has less rest"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 223.8,
+    "veto_sides": [
+     "game"
+    ],
+    "gap_a": -6.1,
+    "gap_b": -3.8,
+    "gap_min": 6.1,
+    "pick": "Toronto Raptors +15.5",
+    "price": -110,
+    "side": "away",
+    "fair_line": 10.5,
+    "playable_to": null,
+    "sim_cover": 0.655,
+    "history": {
+     "adj": 0.07,
+     "key": "NBA spread dog",
+     "w": 20,
+     "l": 15,
+     "text": "Our record on NBA spread dog: 20-15 (last 60 days, recent counts more) -> +0.07 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": true,
+    "conf": 2.6,
+    "components": {
+     "efficiency": 0.68,
+     "veto": 0.0,
+     "models": 0.5,
+     "starters": 0.0,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": 0.07
+    },
+    "total_gap": 9.3,
+    "total_lean": "Over 214.5 (season scoring says 223.8) - WATCH only, totals have no past-games test yet"
    }
   ],
   "n_past": 311,
@@ -2521,8 +2597,8 @@
     "home_line": -12.5,
     "home_line_open": -12.5,
     "spread_odds": [
-     -115,
-     -106
+     -104,
+     -116
     ],
     "total": 160.5,
     "total_open": 158.5,
@@ -2586,7 +2662,7 @@
     "gap_b": -6.3,
     "gap_min": 6.3,
     "pick": "Fresno State Bulldogs +12.5",
-    "price": -115,
+    "price": -104,
     "side": "away",
     "fair_line": 10.1,
     "playable_to": null,
@@ -2983,7 +3059,7 @@
      -111,
      -109
     ],
-    "total": 155.5,
+    "total": 154.5,
     "total_open": 148.5,
     "home_ml": -1350,
     "away_ml": 800,
@@ -3079,7 +3155,7 @@
      "situational": 0.5,
      "our history": 0.29
     },
-    "total_gap": -5.9
+    "total_gap": -4.9
    },
    {
     "id": "401919202",
@@ -3212,7 +3288,7 @@
      -108,
      -112
     ],
-    "total": 129.5,
+    "total": 130.5,
     "total_open": 132.5,
     "home_ml": -125,
     "away_ml": 105,
@@ -3309,8 +3385,8 @@
      "situational": 0.5,
      "our history": 0.29
     },
-    "total_gap": 8.9,
-    "total_lean": "Over 129.5 (season scoring says 138.4) - WATCH only, totals have no past-games test yet"
+    "total_gap": 7.9,
+    "total_lean": "Over 130.5 (season scoring says 138.4) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401911460",
@@ -3427,6 +3503,123 @@
      "our history": 0.29
     },
     "total_gap": 3.1
+   },
+   {
+    "id": "401920239",
+    "sport": "CBB",
+    "game": "Dartmouth Big Green @ Davidson Wildcats",
+    "home": "Davidson Wildcats",
+    "away": "Dartmouth Big Green",
+    "time": "Wed 6:00 PM CT",
+    "start": "2026-12-03T00:00Z",
+    "book": "DraftKings",
+    "line": "DAV -14.5",
+    "home_line": -14.5,
+    "home_line_open": -13.5,
+    "spread_odds": [
+     -118,
+     -103
+    ],
+    "total": 140.5,
+    "total_open": 141.5,
+    "home_ml": -1350,
+    "away_ml": 800,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 14.8,
+    "model_b": 9.6,
+    "games_played": [
+     8,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "4-4",
+     "6-2"
+    ],
+    "venue": "John M. Belk Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Anton Strelnikov",
+      "Cameron McNamee",
+      "Landon Williams"
+     ],
+     [
+      "Ian Platteeuw",
+      "Nick Janowski",
+      "Sam Brown"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     3
+    ],
+    "form5": [
+     4.2,
+     10.0
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Green 3 day(s), Wildcats 3 day(s)",
+     "Line moved 1 pts toward Davidson Wildcats since open (-13.5 to -14.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +4.2 a game, theirs +10.0)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 144.7,
+    "gap_a": 0.3,
+    "gap_b": -4.9,
+    "gap_min": 4.9,
+    "pick": "Dartmouth Big Green +14.5",
+    "price": -118,
+    "side": "away",
+    "fair_line": 12.2,
+    "playable_to": null,
+    "sim_cover": 0.582,
+    "history": {
+     "adj": 0.29,
+     "key": "CBB spread dog",
+     "w": 225,
+     "l": 156,
+     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.0,
+    "components": {
+     "efficiency": 0.54,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.29
+    },
+    "total_gap": 4.2
    },
    {
     "id": "401919203",
@@ -3678,8 +3871,8 @@
     ],
     "total": 157.5,
     "total_open": 160.5,
-    "home_ml": 102,
-    "away_ml": -122,
+    "home_ml": 105,
+    "away_ml": -125,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -1.0,
@@ -3905,13 +4098,13 @@
     "home_line": 5.5,
     "home_line_open": 7.5,
     "spread_odds": [
-     -111,
-     -108
+     -102,
+     -119
     ],
     "total": 152.5,
     "total_open": 152.5,
-    "home_ml": 200,
-    "away_ml": -245,
+    "home_ml": 190,
+    "away_ml": -230,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -6.0,
@@ -3972,7 +4165,7 @@
     "gap_b": 5.4,
     "gap_min": 5.4,
     "pick": "Notre Dame Fighting Irish +5.5",
-    "price": -108,
+    "price": -119,
     "side": "home",
     "fair_line": 3.0,
     "playable_to": null,
@@ -5042,6 +5235,119 @@
     "total_gap": 3.9
    },
    {
+    "id": "401922510",
+    "sport": "CBB",
+    "game": "Valparaiso Beacons @ UIC Flames",
+    "home": "UIC Flames",
+    "away": "Valparaiso Beacons",
+    "time": "Wed 6:00 PM CT",
+    "start": "2026-12-03T00:00Z",
+    "book": "DraftKings",
+    "line": "UIC -4.5",
+    "home_line": -4.5,
+    "home_line_open": -4.5,
+    "spread_odds": [
+     -113,
+     -107
+    ],
+    "total": 140.5,
+    "total_open": 139.5,
+    "home_ml": -192,
+    "away_ml": 160,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 4.6,
+    "model_b": 3.5,
+    "games_played": [
+     7,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "5-2",
+     "5-3"
+    ],
+    "venue": "Credit Union 1 Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "JT Pettigrew",
+      "Rakim Chaney"
+     ],
+     [
+      "Benny Gealer",
+      "Gabe Cupps",
+      "Mekhi Lowery"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     3
+    ],
+    "form5": [
+     4.6,
+     -2.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Beacons 4 day(s), Flames 3 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +4.6 a game, theirs -2.0)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 145.2,
+    "gap_a": 0.1,
+    "gap_b": -1.0,
+    "gap_min": 1.0,
+    "pick": "Valparaiso Beacons +4.5",
+    "price": -113,
+    "side": "away",
+    "fair_line": 4.0,
+    "playable_to": null,
+    "sim_cover": 0.517,
+    "history": {
+     "adj": 0.29,
+     "key": "CBB spread dog",
+     "w": 225,
+     "l": 156,
+     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.4,
+    "components": {
+     "efficiency": 0.11,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.29
+    },
+    "total_gap": 4.7
+   },
+   {
     "id": "401921032",
     "sport": "CBB",
     "game": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
@@ -5153,121 +5459,6 @@
      "our history": 0.29
     },
     "total_gap": -0.6
-   },
-   {
-    "id": "401920239",
-    "sport": "CBB",
-    "game": "Dartmouth Big Green @ Davidson Wildcats",
-    "home": "Davidson Wildcats",
-    "away": "Dartmouth Big Green",
-    "time": "Wed 6:00 PM CT",
-    "start": "2026-12-03T00:00Z",
-    "book": "DraftKings",
-    "line": "DAV -13.5",
-    "home_line": -13.5,
-    "home_line_open": -13.5,
-    "spread_odds": [
-     -102,
-     -118
-    ],
-    "total": 140.5,
-    "total_open": 141.5,
-    "home_ml": -1350,
-    "away_ml": 800,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 14.8,
-    "model_b": 9.6,
-    "games_played": [
-     8,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "4-4",
-     "6-2"
-    ],
-    "venue": "John M. Belk Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Anton Strelnikov",
-      "Cameron McNamee",
-      "Landon Williams"
-     ],
-     [
-      "Ian Platteeuw",
-      "Nick Janowski",
-      "Sam Brown"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     3
-    ],
-    "form5": [
-     4.2,
-     10.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Green 3 day(s), Wildcats 3 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +4.2 a game, theirs +10.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 144.7,
-    "gap_a": 1.3,
-    "gap_b": -3.9,
-    "gap_min": 3.9,
-    "pick": "Dartmouth Big Green +13.5",
-    "price": -102,
-    "side": "away",
-    "fair_line": 12.2,
-    "playable_to": null,
-    "sim_cover": 0.547,
-    "history": {
-     "adj": 0.29,
-     "key": "CBB spread dog",
-     "w": 225,
-     "l": 156,
-     "text": "Our record on CBB spread dog: 225-156 (last 60 days, recent counts more) -> +0.29 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.4,
-    "components": {
-     "efficiency": 0.43,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.29
-    },
-    "total_gap": 4.2
    },
    {
     "id": "401911034",
@@ -5969,10 +6160,10 @@
      -110,
      -110
     ],
-    "total": 151.5,
+    "total": 150.5,
     "total_open": 152.5,
-    "home_ml": -1350,
-    "away_ml": 800,
+    "home_ml": -1200,
+    "away_ml": 750,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 13.2,
@@ -6068,7 +6259,7 @@
      "situational": 0.5,
      "our history": 0.29
     },
-    "total_gap": -0.9
+    "total_gap": 0.1
    },
    {
     "id": "401917985",
@@ -6663,7 +6854,7 @@
      -106,
      -114
     ],
-    "total": 161.5,
+    "total": 160.5,
     "total_open": 163.5,
     "home_ml": null,
     "away_ml": null,
@@ -6766,7 +6957,7 @@
      "situational": 0.5,
      "our history": 0.29
     },
-    "total_gap": -2.9
+    "total_gap": -1.9
    },
    {
     "id": "401921878",
@@ -7357,13 +7548,13 @@
     "home_line": -1.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -102,
+     -103,
      -118
     ],
-    "total": 150.5,
+    "total": 148.5,
     "total_open": 152.5,
-    "home_ml": -135,
-    "away_ml": 114,
+    "home_ml": -130,
+    "away_ml": 110,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 2.7,
@@ -7457,7 +7648,7 @@
      "situational": 0.5,
      "our history": -0.17
     },
-    "total_gap": 1.5
+    "total_gap": 3.5
    },
    {
     "id": "401902283",
@@ -7937,7 +8128,7 @@
      -108,
      -111
     ],
-    "total": 156.5,
+    "total": 155.5,
     "total_open": 151.5,
     "home_ml": -675,
     "away_ml": 490,
@@ -8034,7 +8225,7 @@
      "situational": 0.5,
      "our history": 0.29
     },
-    "total_gap": -1.8
+    "total_gap": -0.8
    },
    {
     "id": "401912216",
@@ -8402,7 +8593,7 @@
      -113,
      -107
     ],
-    "total": 150.5,
+    "total": 149.5,
     "total_open": 151.5,
     "home_ml": -135,
     "away_ml": 114,
@@ -8500,123 +8691,7 @@
      "situational": 0.5,
      "our history": -0.17
     },
-    "total_gap": -0.7
-   },
-   {
-    "id": "401922510",
-    "sport": "CBB",
-    "game": "Valparaiso Beacons @ UIC Flames",
-    "home": "UIC Flames",
-    "away": "Valparaiso Beacons",
-    "time": "Wed 6:00 PM CT",
-    "start": "2026-12-03T00:00Z",
-    "book": "DraftKings",
-    "line": "UIC -3.5",
-    "home_line": -3.5,
-    "home_line_open": -4.5,
-    "spread_odds": [
-     -105,
-     -115
-    ],
-    "total": 140.5,
-    "total_open": 139.5,
-    "home_ml": -185,
-    "away_ml": 154,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 4.6,
-    "model_b": 3.5,
-    "games_played": [
-     7,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "5-2",
-     "5-3"
-    ],
-    "venue": "Credit Union 1 Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "JT Pettigrew",
-      "Rakim Chaney"
-     ],
-     [
-      "Benny Gealer",
-      "Gabe Cupps",
-      "Mekhi Lowery"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     4.6,
-     -2.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Beacons 4 day(s), Flames 3 day(s)",
-     "Line moved 1 pts toward Valparaiso Beacons since open (-4.5 to -3.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -2.0 a game, theirs +4.6)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 145.2,
-    "gap_a": 1.1,
-    "gap_b": -0.0,
-    "gap_min": 1.1,
-    "pick": "UIC Flames -3.5",
-    "price": -115,
-    "side": "home",
-    "fair_line": -4.0,
-    "playable_to": null,
-    "sim_cover": 0.519,
-    "history": {
-     "adj": -0.17,
-     "key": "CBB spread fav",
-     "w": 22,
-     "l": 26,
-     "text": "Our record on CBB spread fav: 22-26 (last 60 days, recent counts more) -> -0.17 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.6,
-    "components": {
-     "efficiency": 0.12,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.17
-    },
-    "total_gap": 4.7
+    "total_gap": 0.3
    },
    {
     "id": "401921268",
@@ -8631,10 +8706,10 @@
     "home_line": -22.5,
     "home_line_open": -23.5,
     "spread_odds": [
-     -103,
-     -117
+     -108,
+     -112
     ],
-    "total": 140.5,
+    "total": 139.5,
     "total_open": 138.5,
     "home_ml": -9000,
     "away_ml": 2500,
@@ -8702,7 +8777,7 @@
     "gap_b": -14.4,
     "gap_min": 14.4,
     "pick": "Loyola Maryland Greyhounds +22.5",
-    "price": -103,
+    "price": -108,
     "side": "away",
     "fair_line": 13.8,
     "playable_to": null,
@@ -8735,7 +8810,7 @@
      "situational": 0.5,
      "our history": 0.29
     },
-    "total_gap": 4.1
+    "total_gap": 5.1
    },
    {
     "id": "401926208",
