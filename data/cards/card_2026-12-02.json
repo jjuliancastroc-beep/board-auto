@@ -13,6 +13,162 @@
   "sport": "NBA",
   "games": [
    {
+    "id": "401910084",
+    "sport": "NBA",
+    "game": "Minnesota Timberwolves @ LA Clippers",
+    "home": "LA Clippers",
+    "away": "Minnesota Timberwolves",
+    "time": "Wed 9:30 PM CT",
+    "start": "2026-12-03T03:30Z",
+    "book": "DraftKings",
+    "line": "MIN -4.5",
+    "home_line": 4.5,
+    "home_line_open": 4.5,
+    "spread_odds": [
+     -114,
+     -106
+    ],
+    "total": 216.5,
+    "total_open": 216.5,
+    "home_ml": 167,
+    "away_ml": -200,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -9.0,
+    "model_b": -9.5,
+    "games_played": [
+     22,
+     20
+    ],
+    "neutral": false,
+    "records": [
+     "16-6",
+     "5-15"
+    ],
+    "venue": "Intuit Dome",
+    "tv": "NBA TV, ClipperVision, DAZN MIN",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Yanic Konan Niederhauser",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Bradley Beal",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Jordan Miller",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "LaMelo Ball",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Jaylen Clark",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Donte DiVincenzo",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Anthony Edwards",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Ayo Dosunmu",
+      "Jaden McDaniels",
+      "Rudy Gobert"
+     ],
+     [
+      "Darius Garland",
+      "Rui Hachimura"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     1
+    ],
+    "form5": [
+     11.0,
+     -4.6
+    ],
+    "decision": "PAPER",
+    "reason": "Both models agree, but confidence 6.5 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "flags": [
+     "Minnesota Timberwolves on a back-to-back",
+     "LA Clippers on a back-to-back"
+    ],
+    "factors": [
+     "Rest: Timberwolves 1 day(s), Clippers 1 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +11.0 a game, theirs -4.6)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Line moves past -4.5",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 222.7,
+    "gap_a": -4.5,
+    "gap_b": -5.0,
+    "gap_min": 4.5,
+    "pick": "Minnesota Timberwolves -4.5",
+    "price": -114,
+    "side": "away",
+    "fair_line": -9.3,
+    "playable_to": -4.5,
+    "sim_cover": 0.648,
+    "history": {
+     "adj": -0.16,
+     "key": "NBA spread fav",
+     "w": 21,
+     "l": 25,
+     "text": "Our record on NBA spread fav: 21-25 (last 60 days, recent counts more) -> -0.16 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 6.5,
+    "components": {
+     "efficiency": 0.5,
+     "veto": 1.5,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": -0.16
+    },
+    "total_gap": 6.2,
+    "total_lean": "Over 216.5 (season scoring says 222.7) - WATCH only, totals have no past-games test yet",
+    "stake": 0
+   },
+   {
     "id": "401910077",
     "sport": "NBA",
     "game": "Denver Nuggets @ Philadelphia 76ers",
@@ -21,14 +177,14 @@
     "time": "Wed 6:00 PM CT",
     "start": "2026-12-03T00:00Z",
     "book": "DraftKings",
-    "line": "DEN -5.5",
-    "home_line": 5.5,
+    "line": "DEN -6.5",
+    "home_line": 6.5,
     "home_line_open": 5.5,
     "spread_odds": [
-     -115,
-     -105
+     -108,
+     -112
     ],
-    "total": 225.5,
+    "total": 226.5,
     "total_open": 224.5,
     "home_ml": 186,
     "away_ml": -224,
@@ -102,7 +258,7 @@
      -2.0
     ],
     "decision": "PAPER",
-    "reason": "Both models agree, but confidence 5.6 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
     "flags": [
      "Philadelphia 76ers on a back-to-back",
      "Star Jaylen Brown (Philadelphia 76ers) Out",
@@ -110,7 +266,9 @@
     ],
     "factors": [
      "Rest: Nuggets 2 day(s), 76ers 1 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Denver Nuggets since open (+5.5 to +6.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
      "Our side has less rest"
@@ -120,15 +278,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 227.5,
-    "gap_a": 8.6,
-    "gap_b": 12.0,
-    "gap_min": 8.6,
-    "pick": "Philadelphia 76ers +5.5",
-    "price": -105,
+    "gap_a": 9.6,
+    "gap_b": 13.0,
+    "gap_min": 9.6,
+    "pick": "Philadelphia 76ers +6.5",
+    "price": -112,
     "side": "home",
     "fair_line": -4.8,
     "playable_to": 1.4,
-    "sim_cover": 0.795,
+    "sim_cover": 0.817,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -145,9 +303,9 @@
     "models_agree": true,
     "one_model": false,
     "veto": false,
-    "conf": 5.6,
+    "conf": 5.7,
     "components": {
-     "efficiency": 0.96,
+     "efficiency": 1.0,
      "veto": 1.0,
      "models": 1.5,
      "starters": 0.75,
@@ -157,7 +315,7 @@
      "situational": 0.2,
      "our history": 0.07
     },
-    "total_gap": 2.0,
+    "total_gap": 1.0,
     "stake": 0
    },
    {
@@ -182,7 +340,7 @@
     "away_ml": -103,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
-    "model_a": 5.4,
+    "model_a": 5.3,
     "model_b": -4.0,
     "games_played": [
      19,
@@ -288,7 +446,7 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 221.6,
-    "gap_a": 3.9,
+    "gap_a": 3.8,
     "gap_b": -5.5,
     "gap_min": 5.5,
     "pick": "Orlando Magic +1.5",
@@ -343,7 +501,7 @@
      -110,
      -110
     ],
-    "total": 221.5,
+    "total": 220.5,
     "total_open": 219.5,
     "home_ml": 261,
     "away_ml": -324,
@@ -470,7 +628,7 @@
      "situational": 0.2,
      "our history": 0.07
     },
-    "total_gap": 1.1
+    "total_gap": 2.1
    },
    {
     "id": "401910076",
@@ -656,160 +814,6 @@
     "stake": 0
    },
    {
-    "id": "401910084",
-    "sport": "NBA",
-    "game": "Minnesota Timberwolves @ LA Clippers",
-    "home": "LA Clippers",
-    "away": "Minnesota Timberwolves",
-    "time": "Wed 9:30 PM CT",
-    "start": "2026-12-03T03:30Z",
-    "book": "DraftKings",
-    "line": "MIN -4.5",
-    "home_line": 4.5,
-    "home_line_open": 4.5,
-    "spread_odds": [
-     -114,
-     -106
-    ],
-    "total": 216.5,
-    "total_open": 216.5,
-    "home_ml": 167,
-    "away_ml": -200,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -8.7,
-    "model_b": -11.6,
-    "games_played": [
-     21,
-     20
-    ],
-    "neutral": false,
-    "records": [
-     "15-6",
-     "5-15"
-    ],
-    "venue": "Intuit Dome",
-    "tv": "NBA TV, ClipperVision, DAZN MIN",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Yanic Konan Niederhauser",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Bradley Beal",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Jordan Miller",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "LaMelo Ball",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Jaylen Clark",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Donte DiVincenzo",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Anthony Edwards",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Ayo Dosunmu",
-      "Jaden McDaniels",
-      "Rudy Gobert"
-     ],
-     [
-      "Darius Garland",
-      "Rui Hachimura"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     1
-    ],
-    "form5": [
-     11.0,
-     -4.6
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "LA Clippers on a back-to-back",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Timberwolves 3 day(s), Clippers 1 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +11.0 a game, theirs -4.6)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 222.8,
-    "gap_a": -4.2,
-    "gap_b": -7.1,
-    "gap_min": 7.1,
-    "pick": "Minnesota Timberwolves -4.5",
-    "price": -114,
-    "side": "away",
-    "fair_line": -10.1,
-    "playable_to": null,
-    "sim_cover": 0.674,
-    "history": {
-     "adj": -0.16,
-     "key": "NBA spread fav",
-     "w": 21,
-     "l": 25,
-     "text": "Our record on NBA spread fav: 21-25 (last 60 days, recent counts more) -> -0.16 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.3,
-    "components": {
-     "efficiency": 0.79,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.16
-    },
-    "total_gap": 6.3,
-    "total_lean": "Over 216.5 (season scoring says 222.8) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401910083",
     "sport": "NBA",
     "game": "Sacramento Kings @ Phoenix Suns",
@@ -913,7 +917,7 @@
     "side": "home",
     "fair_line": -12.9,
     "playable_to": null,
-    "sim_cover": 0.577,
+    "sim_cover": 0.576,
     "history": {
      "adj": -0.16,
      "key": "NBA spread fav",
@@ -1216,7 +1220,7 @@
     "side": "away",
     "fair_line": 10.2,
     "playable_to": null,
-    "sim_cover": 0.541,
+    "sim_cover": 0.542,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -1544,17 +1548,17 @@
     "time": "Wed 7:00 PM CT",
     "start": "2026-12-03T01:00Z",
     "book": "DraftKings",
-    "line": "SA -12.5",
-    "home_line": -12.5,
+    "line": "SA -13.5",
+    "home_line": -13.5,
     "home_line_open": -12.5,
     "spread_odds": [
-     -110,
-     -110
+     -112,
+     -108
     ],
     "total": 216.5,
     "total_open": 217.5,
-    "home_ml": -569,
-    "away_ml": 426,
+    "home_ml": -620,
+    "away_ml": 455,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 9.4,
@@ -1638,7 +1642,9 @@
     ],
     "factors": [
      "Rest: Raptors 1 day(s), Spurs 2 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward San Antonio Spurs since open (-12.5 to -13.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
      "Our side has less rest"
@@ -1647,15 +1653,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 223.8,
-    "gap_a": -3.1,
-    "gap_b": -0.8,
-    "gap_min": 3.1,
-    "pick": "Toronto Raptors +12.5",
-    "price": -110,
+    "gap_a": -4.1,
+    "gap_b": -1.8,
+    "gap_min": 4.1,
+    "pick": "Toronto Raptors +13.5",
+    "price": -112,
     "side": "away",
     "fair_line": 10.5,
     "playable_to": null,
-    "sim_cover": 0.562,
+    "sim_cover": 0.594,
     "history": {
      "adj": 0.07,
      "key": "NBA spread dog",
@@ -1672,9 +1678,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 4.0,
+    "conf": 4.1,
     "components": {
-     "efficiency": 0.35,
+     "efficiency": 0.46,
      "veto": 1.5,
      "models": 0.0,
      "starters": 0.75,
@@ -1688,7 +1694,7 @@
     "total_lean": "Over 216.5 (season scoring says 223.8) - WATCH only, totals have no past-games test yet"
    }
   ],
-  "n_past": 310,
+  "n_past": 311,
   "model_note": "Opponent-adjusted ratings model and last-10-games form. Checks star players (team leaders) on the injury report, back-to-backs and rest, line movement."
  },
  {
@@ -8527,7 +8533,7 @@
      -110,
      -110
     ],
-    "total": 164.5,
+    "total": 163.5,
     "total_open": 168.5,
     "home_ml": -122,
     "away_ml": 102,
@@ -8624,7 +8630,7 @@
      "situational": 0.5,
      "our history": -0.17
     },
-    "total_gap": -2.8
+    "total_gap": -1.8
    },
    {
     "id": "401919810",
