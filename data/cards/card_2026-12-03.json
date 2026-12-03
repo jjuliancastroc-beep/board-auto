@@ -15,13 +15,13 @@
     "home_line": 1.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -104,
-     -116
+     101,
+     -121
     ],
     "total": 43.5,
     "total_open": 47.5,
-    "home_ml": -103,
-    "away_ml": -115,
+    "home_ml": -105,
+    "away_ml": -113,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 1.7,
@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Chiefs 7 day(s), Rams 8 day(s)",
      "Line moved 5 pts toward Kansas City Chiefs since open (-3.5 to +1.5 home)",
-     "Kickoff forecast: wind 3 mph (gusts 5), 62F, rain chance 20%",
+     "Kickoff forecast: wind 4 mph (gusts 6), 62F, rain chance 23%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -110,10 +110,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 3.1,
-     "gust": 5.1,
-     "rain": 20,
-     "temp": 61.5,
+     "wind": 4.3,
+     "gust": 6.3,
+     "rain": 23,
+     "temp": 61.6,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -125,7 +125,7 @@
     "gap_b": 1.6,
     "gap_min": 3.2,
     "pick": "Los Angeles Rams +1.5",
-    "price": -116,
+    "price": -121,
     "side": "home",
     "fair_line": -0.9,
     "playable_to": null,
@@ -1579,13 +1579,13 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -101,
-     -120
+     -119,
+     -102
     ],
     "total": 153.5,
     "total_open": 149.5,
-    "home_ml": -102,
-    "away_ml": -118,
+    "home_ml": 105,
+    "away_ml": -125,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 1.1,
@@ -1645,7 +1645,7 @@
     "gap_b": 3.6,
     "gap_min": 3.6,
     "pick": "Southern Illinois Salukis +1.5",
-    "price": -120,
+    "price": -102,
     "side": "home",
     "fair_line": -1.6,
     "playable_to": null,
@@ -2138,121 +2138,6 @@
     "total_lean": "Under 166.5 (season scoring says 160.3) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401913416",
-    "sport": "CBB",
-    "game": "Eastern Washington Eagles @ Portland State Vikings",
-    "home": "Portland State Vikings",
-    "away": "Eastern Washington Eagles",
-    "time": "Thu 9:00 PM CT",
-    "start": "2026-12-04T03:00Z",
-    "book": "DraftKings",
-    "line": "PRST -4.5",
-    "home_line": -4.5,
-    "home_line_open": -6.5,
-    "spread_odds": [
-     -111,
-     -109
-    ],
-    "total": 155.5,
-    "total_open": 154.5,
-    "home_ml": -205,
-    "away_ml": 170,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 5.6,
-    "model_b": 8.8,
-    "games_played": [
-     8,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "2-6",
-     "5-4"
-    ],
-    "venue": "Viking Pavilion",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Alton Hamilton IV",
-      "Jamil Miller",
-      "Malachi Richmond"
-     ],
-     [
-      "Jaquay Randolph",
-      "Yaroslav Nikonov"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     5
-    ],
-    "form5": [
-     -5.2,
-     1.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Eagles 4 day(s), Vikings 5 day(s)",
-     "Line moved 2 pts toward Eastern Washington Eagles since open (-6.5 to -4.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +1.8 a game, theirs -5.2)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 156.0,
-    "gap_a": 1.1,
-    "gap_b": 4.3,
-    "gap_min": 4.3,
-    "pick": "Portland State Vikings -4.5",
-    "price": -109,
-    "side": "home",
-    "fair_line": -7.2,
-    "playable_to": null,
-    "sim_cover": 0.597,
-    "history": {
-     "adj": -0.23,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.48,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.23
-    },
-    "total_gap": 0.5
-   },
-   {
     "id": "401917377",
     "sport": "CBB",
     "game": "California Baptist Lancers @ UC San Diego Tritons",
@@ -2483,6 +2368,121 @@
     "total_lean": "Over 137.5 (season scoring says 145.3) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401913416",
+    "sport": "CBB",
+    "game": "Eastern Washington Eagles @ Portland State Vikings",
+    "home": "Portland State Vikings",
+    "away": "Eastern Washington Eagles",
+    "time": "Thu 9:00 PM CT",
+    "start": "2026-12-04T03:00Z",
+    "book": "DraftKings",
+    "line": "PRST -5.5",
+    "home_line": -5.5,
+    "home_line_open": -6.5,
+    "spread_odds": [
+     -112,
+     -108
+    ],
+    "total": 154.5,
+    "total_open": 154.5,
+    "home_ml": -218,
+    "away_ml": 180,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 5.6,
+    "model_b": 8.8,
+    "games_played": [
+     8,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "2-6",
+     "5-4"
+    ],
+    "venue": "Viking Pavilion",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Alton Hamilton IV",
+      "Jamil Miller",
+      "Malachi Richmond"
+     ],
+     [
+      "Jaquay Randolph",
+      "Yaroslav Nikonov"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     5
+    ],
+    "form5": [
+     -5.2,
+     1.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Eagles 4 day(s), Vikings 5 day(s)",
+     "Line moved 1 pts toward Eastern Washington Eagles since open (-6.5 to -5.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +1.8 a game, theirs -5.2)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 156.0,
+    "gap_a": 0.1,
+    "gap_b": 3.3,
+    "gap_min": 3.3,
+    "pick": "Portland State Vikings -5.5",
+    "price": -108,
+    "side": "home",
+    "fair_line": -7.2,
+    "playable_to": null,
+    "sim_cover": 0.562,
+    "history": {
+     "adj": -0.23,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.23 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.1,
+    "components": {
+     "efficiency": 0.37,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.23
+    },
+    "total_gap": 1.5
+   },
+   {
     "id": "401922225",
     "sport": "CBB",
     "game": "South Dakota Coyotes @ North Florida Ospreys",
@@ -2595,6 +2595,122 @@
     },
     "total_gap": -6.1,
     "total_lean": "Under 162.5 (season scoring says 156.4) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401917378",
+    "sport": "CBB",
+    "game": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
+    "home": "Cal State Bakersfield Roadrunners",
+    "away": "UC Santa Barbara Gauchos",
+    "time": "Thu 8:30 PM CT",
+    "start": "2026-12-04T02:30Z",
+    "book": "DraftKings",
+    "line": "UCSB -9.5",
+    "home_line": 9.5,
+    "home_line_open": 10.5,
+    "spread_odds": [
+     -108,
+     -112
+    ],
+    "total": 148.5,
+    "total_open": 147.5,
+    "home_ml": 360,
+    "away_ml": -470,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -8.8,
+    "model_b": -5.6,
+    "games_played": [
+     7,
+     7
+    ],
+    "neutral": false,
+    "records": [
+     "7-0",
+     "4-3"
+    ],
+    "venue": "Icardo Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Aidan Mahaney",
+      "Eric Dibami",
+      "Miro Little"
+     ],
+     [
+      "Bryce Cofield",
+      "Kjay Bradley"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     6,
+     5
+    ],
+    "form5": [
+     20.2,
+     0.2
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Gauchos 6 day(s), Roadrunners 5 day(s)",
+     "Line moved 1 pts toward Cal State Bakersfield Roadrunners since open (+10.5 to +9.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Last 5 games point the other way (our side +0.2 a game, theirs +20.2)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 148.6,
+    "gap_a": 0.7,
+    "gap_b": 3.9,
+    "gap_min": 3.9,
+    "pick": "Cal State Bakersfield Roadrunners +9.5",
+    "price": -112,
+    "side": "home",
+    "fair_line": 7.2,
+    "playable_to": null,
+    "sim_cover": 0.583,
+    "history": {
+     "adj": 0.3,
+     "key": "CBB spread dog",
+     "w": 243,
+     "l": 168,
+     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.43,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.3
+    },
+    "total_gap": 0.1
    },
    {
     "id": "401921143",
@@ -2833,122 +2949,6 @@
     "total_gap": 5.8
    },
    {
-    "id": "401917378",
-    "sport": "CBB",
-    "game": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
-    "home": "Cal State Bakersfield Roadrunners",
-    "away": "UC Santa Barbara Gauchos",
-    "time": "Thu 8:30 PM CT",
-    "start": "2026-12-04T02:30Z",
-    "book": "DraftKings",
-    "line": "UCSB -8.5",
-    "home_line": 8.5,
-    "home_line_open": 10.5,
-    "spread_odds": [
-     -117,
-     -103
-    ],
-    "total": 147.5,
-    "total_open": 147.5,
-    "home_ml": 350,
-    "away_ml": -455,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -8.8,
-    "model_b": -5.6,
-    "games_played": [
-     7,
-     7
-    ],
-    "neutral": false,
-    "records": [
-     "7-0",
-     "4-3"
-    ],
-    "venue": "Icardo Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Aidan Mahaney",
-      "Eric Dibami",
-      "Miro Little"
-     ],
-     [
-      "Bryce Cofield",
-      "Kjay Bradley"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     6,
-     5
-    ],
-    "form5": [
-     20.2,
-     0.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Gauchos 6 day(s), Roadrunners 5 day(s)",
-     "Line moved 2 pts toward Cal State Bakersfield Roadrunners since open (+10.5 to +8.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side +0.2 a game, theirs +20.2)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 148.6,
-    "gap_a": -0.3,
-    "gap_b": 2.9,
-    "gap_min": 2.9,
-    "pick": "Cal State Bakersfield Roadrunners +8.5",
-    "price": -103,
-    "side": "home",
-    "fair_line": 7.2,
-    "playable_to": null,
-    "sim_cover": 0.547,
-    "history": {
-     "adj": 0.3,
-     "key": "CBB spread dog",
-     "w": 243,
-     "l": 168,
-     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.32,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.3
-    },
-    "total_gap": 1.1
-   },
-   {
     "id": "401917379",
     "sport": "CBB",
     "game": "Cal Poly Mustangs @ Cal State Northridge Matadors",
@@ -2961,13 +2961,13 @@
     "home_line": -4.5,
     "home_line_open": -5.5,
     "spread_odds": [
-     -107,
-     -113
+     -112,
+     -108
     ],
     "total": 173.5,
     "total_open": 170.5,
-    "home_ml": -205,
-    "away_ml": 170,
+    "home_ml": -192,
+    "away_ml": 160,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 5.1,
@@ -3029,7 +3029,7 @@
     "gap_b": 1.3,
     "gap_min": 1.3,
     "pick": "Cal State Northridge Matadors -4.5",
-    "price": -113,
+    "price": -108,
     "side": "home",
     "fair_line": -5.5,
     "playable_to": null,
@@ -5096,8 +5096,8 @@
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-04T01:00Z",
     "book": "DraftKings",
-    "line": "NSH -205",
-    "home_line": -205.0,
+    "line": "NSH -198",
+    "home_line": -198.0,
     "home_line_open": -1.5,
     "spread_odds": [
      -148,
@@ -5105,8 +5105,8 @@
     ],
     "total": 5.5,
     "total_open": 6.5,
-    "home_ml": -205,
-    "away_ml": 170,
+    "home_ml": -198,
+    "away_ml": 164,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.9,
@@ -5155,7 +5155,7 @@
     ],
     "factors": [
      "Rest: Blackhawks 3 day(s), Predators 3 day(s)",
-     "Line moved 203.5 pts toward Nashville Predators since open (-1.5 to -205 home)",
+     "Line moved 196.5 pts toward Nashville Predators since open (-1.5 to -198 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Spencer Knight (Blackhawks), Juuse Saros (Predators)"
     ],
@@ -5165,20 +5165,20 @@
      "Price moves past +112 (our fair price)"
     ],
     "total_model": 6.3,
-    "gap_a": 0.7,
-    "gap_b": -23.9,
+    "gap_a": 1.5,
+    "gap_b": -23.1,
     "win_prob": [
      0.471,
      0.529
     ],
     "market_prob": [
-     0.355,
-     0.645
+     0.363,
+     0.637
     ],
-    "pick": "Chicago Blackhawks ML (+170)",
-    "price": 170,
+    "pick": "Chicago Blackhawks ML (+164)",
+    "price": 164,
     "side": "away",
-    "gap_min": 23.9,
+    "gap_min": 23.1,
     "fair_line": 112,
     "models_agree": false,
     "one_model": true,
