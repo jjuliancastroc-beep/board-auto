@@ -66230,7 +66230,7 @@
   ]
  },
  {
-  "learned": null,
+  "learned": true,
   "learned_caution": null,
   "id": "401892852",
   "sport": "NHL",
@@ -66238,14 +66238,14 @@
   "home": "Seattle Kraken",
   "away": "Dallas Stars",
   "start": "2026-12-04T03:00Z",
-  "pick": "Seattle Kraken ML (+170)",
-  "decision": "WATCH",
-  "stake": null,
-  "conf": 6.1,
+  "pick": "Seattle Kraken ML (+185)",
+  "decision": "CASH",
+  "stake": 10,
+  "conf": 7.0,
   "components": {
-   "efficiency": 0.63,
+   "efficiency": 0.52,
    "veto": 1.5,
-   "models": 0.5,
+   "models": 1.5,
    "starters": 1.5,
    "coaching": 0.5,
    "against": 1.0,
@@ -66253,23 +66253,23 @@
    "situational": 0.5,
    "our history": -0.0
   },
-  "gap_a": 6.3,
-  "gap_b": 3.3,
-  "gap_min": 6.3,
-  "price": 170,
+  "gap_a": 8.2,
+  "gap_b": 5.2,
+  "gap_min": 5.2,
+  "price": 185,
   "fair_line": 148,
   "playable_to": null,
   "side": "home",
-  "home_line": 205.0,
-  "home_ml": 170,
-  "away_ml": -205,
+  "home_line": 225.0,
+  "home_ml": 185,
+  "away_ml": -225,
   "flags": [],
   "against": [],
   "invalidation": [
    "A different goalie starts for either team",
    "Price moves past +148 (our fair price)"
   ],
-  "reason": "Only one model clears the bar - never a bet by itself.",
+  "reason": "Learned play: graded 7.0 (in a paper sport), but NHL ML dog is 17-22 (+1.8 units) on the Board - 47.2% after the pull toward 50/50 vs 43.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'). Past-games test for this kind of pick: 47.3% over 332.",
   "model_a": -0.5,
   "model_b": -0.6,
   "model_a_name": "Ratings",
@@ -66284,7 +66284,7 @@
   },
   "tier": null,
   "day": null,
-  "book": "DraftKings",
+  "book": "Draft Kings",
   "goalies": [
    "Jake Oettinger",
    "Joey Daccord"
@@ -66297,15 +66297,17 @@
    "text": "Our record on NHL ml: 67-63 (last 60 days, recent counts more) -> -0.00 to confidence"
   },
   "date": "2026-12-03",
-  "line_at_pick": "DAL -205",
-  "logged_at": "08:41",
+  "line_at_pick": "DAL -225",
+  "logged_at": "12:27",
   "result": null,
   "final": null,
   "close": null,
   "clv": null,
   "review": "HOLD",
   "review_log": [
-   "12/03 08:41 AM: checked line and injuries - no change"
+   "12/03 08:41 AM: checked line and injuries - no change",
+   "12:27 upgraded to main (Seattle Kraken ML (+185), conf 7.0)",
+   "12/03 12:27 PM: checked line and injuries - no change"
   ]
  }
 ]

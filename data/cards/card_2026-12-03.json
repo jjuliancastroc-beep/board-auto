@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Chiefs 7 day(s), Rams 8 day(s)",
      "Line moved 5 pts toward Kansas City Chiefs since open (-3.5 to +1.5 home)",
-     "Kickoff forecast: wind 2 mph (gusts 2), 60F, rain chance 19%",
+     "Kickoff forecast: wind 2 mph (gusts 2), 60F, rain chance 17%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -112,7 +112,7 @@
     "wind": {
      "wind": 1.6,
      "gust": 2.5,
-     "rain": 19,
+     "rain": 17,
      "temp": 60.5,
      "src": "Open-Meteo"
     },
@@ -490,7 +490,7 @@
      -112,
      -108
     ],
-    "total": 237.5,
+    "total": 236.5,
     "total_open": 240.5,
     "home_ml": 136,
     "away_ml": -162,
@@ -511,11 +511,6 @@
     "tv": "NBA TV, DAZN CLE",
     "indoor": true,
     "inj_home": [
-     {
-      "player": "Leonard Miller",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
      {
       "player": "Norman Powell",
       "pos": "G",
@@ -635,7 +630,7 @@
      "situational": 0.5,
      "our history": 0.16
     },
-    "total_gap": -1.3
+    "total_gap": -0.3
    }
   ],
   "n_past": 322,
@@ -660,7 +655,7 @@
      -109,
      -111
     ],
-    "total": 159.5,
+    "total": 158.5,
     "total_open": 159.5,
     "home_ml": -575,
     "away_ml": 425,
@@ -758,7 +753,7 @@
      "situational": 0.5,
      "our history": 0.3
     },
-    "total_gap": 1.0
+    "total_gap": 2.0
    },
    {
     "id": "401917376",
@@ -1355,7 +1350,7 @@
      -112,
      -108
     ],
-    "total": 143.5,
+    "total": 145.5,
     "total_open": 145.5,
     "home_ml": 230,
     "away_ml": -285,
@@ -1453,8 +1448,8 @@
      "situational": 0.5,
      "our history": 0.3
     },
-    "total_gap": 9.9,
-    "total_lean": "Over 143.5 (season scoring says 153.4) - WATCH only, totals have no past-games test yet"
+    "total_gap": 7.9,
+    "total_lean": "Over 145.5 (season scoring says 153.4) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401925068",
@@ -1703,8 +1698,8 @@
     ],
     "total": 137.5,
     "total_open": 137.5,
-    "home_ml": 110,
-    "away_ml": -130,
+    "home_ml": 114,
+    "away_ml": -135,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -1.2,
@@ -4061,6 +4056,129 @@
     "locked": true
    },
    {
+    "id": "401892852",
+    "sport": "NHL",
+    "game": "Dallas Stars @ Seattle Kraken",
+    "home": "Seattle Kraken",
+    "away": "Dallas Stars",
+    "time": "Thu 9:00 PM CT",
+    "start": "2026-12-04T03:00Z",
+    "book": "Draft Kings",
+    "line": "DAL -225",
+    "home_line": 225.0,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     130,
+     -155
+    ],
+    "total": 5.5,
+    "total_open": 5.5,
+    "home_ml": 185,
+    "away_ml": -225,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -0.5,
+    "model_b": -0.6,
+    "games_played": [
+     24,
+     22
+    ],
+    "neutral": false,
+    "records": [
+     "17-8-2",
+     "12-11-2"
+    ],
+    "venue": "Climate Pledge Arena",
+    "tv": "Disney+, ESPN+, Hulu",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Jason Robertson",
+      "Mikko Rantanen"
+     ],
+     [
+      "Brandon Montour",
+      "Jordan Eberle"
+     ]
+    ],
+    "goalies": [
+     "Jake Oettinger",
+     "Joey Daccord"
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     0.4,
+     -0.4
+    ],
+    "decision": "CASH",
+    "reason": "Learned play: graded 7.0 (in a paper sport), but NHL ML dog is 17-22 (+1.8 units) on the Board - 47.2% after the pull toward 50/50 vs 43.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'). Past-games test for this kind of pick: 47.3% over 332.",
+    "flags": [],
+    "factors": [
+     "Rest: Stars 2 day(s), Kraken 2 day(s)",
+     "Line moved 223.5 pts toward Dallas Stars since open (+1.5 to +225 home)",
+     "Indoors - weather does not matter",
+     "Probable goalies: Jake Oettinger (Stars), Joey Daccord (Kraken)"
+    ],
+    "against": [],
+    "invalidation": [
+     "A different goalie starts for either team",
+     "Price moves past +148 (our fair price)"
+    ],
+    "total_model": 6.2,
+    "gap_a": 8.2,
+    "gap_b": 5.2,
+    "win_prob": [
+     0.596,
+     0.404
+    ],
+    "market_prob": [
+     0.664,
+     0.336
+    ],
+    "pick": "Seattle Kraken ML (+185)",
+    "price": 185,
+    "side": "home",
+    "gap_min": 5.2,
+    "fair_line": 148,
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "test_record": {
+     "w": 157,
+     "l": 175,
+     "n": 332,
+     "win": 0.473,
+     "units": -9.79,
+     "roi": -0.029
+    },
+    "history": {
+     "adj": -0.0,
+     "key": "NHL ml",
+     "w": 67,
+     "l": 63,
+     "text": "Our record on NHL ml: 67-63 (last 60 days, recent counts more) -> -0.00 to confidence"
+    },
+    "conf": 7.0,
+    "components": {
+     "efficiency": 0.52,
+     "veto": 1.5,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.0
+    },
+    "stake": 10,
+    "learned": true
+   },
+   {
     "id": "401892851",
     "sport": "NHL",
     "game": "Washington Capitals @ Edmonton Oilers",
@@ -4730,127 +4848,6 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.2,
-     "our history": -0.0
-    }
-   },
-   {
-    "id": "401892852",
-    "sport": "NHL",
-    "game": "Dallas Stars @ Seattle Kraken",
-    "home": "Seattle Kraken",
-    "away": "Dallas Stars",
-    "time": "Thu 9:00 PM CT",
-    "start": "2026-12-04T03:00Z",
-    "book": "Draft Kings",
-    "line": "DAL -205",
-    "home_line": 205.0,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     140,
-     -166
-    ],
-    "total": 5.5,
-    "total_open": 5.5,
-    "home_ml": 170,
-    "away_ml": -205,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -0.5,
-    "model_b": -0.6,
-    "games_played": [
-     24,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "17-8-2",
-     "12-11-2"
-    ],
-    "venue": "Climate Pledge Arena",
-    "tv": "Disney+, ESPN+, Hulu",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Jason Robertson",
-      "Mikko Rantanen"
-     ],
-     [
-      "Brandon Montour",
-      "Jordan Eberle"
-     ]
-    ],
-    "goalies": [
-     "Jake Oettinger",
-     "Joey Daccord"
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     0.4,
-     -0.4
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Stars 2 day(s), Kraken 2 day(s)",
-     "Line moved 203.5 pts toward Dallas Stars since open (+1.5 to +205 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Jake Oettinger (Stars), Joey Daccord (Kraken)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past +148 (our fair price)"
-    ],
-    "total_model": 6.2,
-    "gap_a": 6.3,
-    "gap_b": 3.3,
-    "win_prob": [
-     0.596,
-     0.404
-    ],
-    "market_prob": [
-     0.645,
-     0.355
-    ],
-    "pick": "Seattle Kraken ML (+170)",
-    "price": 170,
-    "side": "home",
-    "gap_min": 6.3,
-    "fair_line": 148,
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": -0.0,
-     "key": "NHL ml",
-     "w": 67,
-     "l": 63,
-     "text": "Our record on NHL ml: 67-63 (last 60 days, recent counts more) -> -0.00 to confidence"
-    },
-    "conf": 6.1,
-    "components": {
-     "efficiency": 0.63,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
      "our history": -0.0
     }
    },
