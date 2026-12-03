@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Chiefs 7 day(s), Rams 8 day(s)",
      "Line moved 5 pts toward Kansas City Chiefs since open (-3.5 to +1.5 home)",
-     "Kickoff forecast: wind 5 mph (gusts 9), 62F, rain chance 24%",
+     "Kickoff forecast: wind 6 mph (gusts 8), 63F, rain chance 24%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -110,10 +110,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 5.1,
-     "gust": 9.2,
+     "wind": 5.5,
+     "gust": 8.3,
      "rain": 24,
-     "temp": 61.5,
+     "temp": 63.1,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -317,13 +317,13 @@
     "home_line": -10.5,
     "home_line_open": -11.5,
     "spread_odds": [
-     -112,
-     -108
+     -108,
+     -112
     ],
-    "total": 225.5,
+    "total": 226.5,
     "total_open": 224.5,
-    "home_ml": -423,
-    "away_ml": 331,
+    "home_ml": -440,
+    "away_ml": 342,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 11.7,
@@ -434,7 +434,7 @@
     "gap_b": -2.2,
     "gap_min": 2.2,
     "pick": "Utah Jazz +10.5",
-    "price": -112,
+    "price": -108,
     "side": "away",
     "fair_line": 10.0,
     "playable_to": null,
@@ -467,7 +467,7 @@
      "situational": 0.5,
      "our history": 0.16
     },
-    "total_gap": -1.1
+    "total_gap": -2.1
    },
    {
     "id": "401910087",
@@ -635,6 +635,122 @@
   "sport": "CBB",
   "games": [
    {
+    "id": "401922225",
+    "sport": "CBB",
+    "game": "South Dakota Coyotes @ North Florida Ospreys",
+    "home": "North Florida Ospreys",
+    "away": "South Dakota Coyotes",
+    "time": "Thu 6:00 PM CT",
+    "start": "2026-12-04T00:00Z",
+    "book": "DraftKings",
+    "line": "SDAK -1.5",
+    "home_line": 1.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     109,
+     -131
+    ],
+    "total": 162.5,
+    "total_open": 162.5,
+    "home_ml": -112,
+    "away_ml": -108,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 2.0,
+    "model_b": 3.8,
+    "games_played": [
+     11,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "5-6",
+     "5-4"
+    ],
+    "venue": "UNF Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Josiah Dotzler",
+      "Stef van Bussel",
+      "Vince Buzelis"
+     ],
+     [
+      "Ayuba Bryant Jr.",
+      "Kent Jackson"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     5
+    ],
+    "form5": [
+     4.6,
+     12.4
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Coyotes 3 day(s), Ospreys 5 day(s)",
+     "Line moved 3 pts toward South Dakota Coyotes since open (-1.5 to +1.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +12.4 a game, theirs +4.6)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 156.4,
+    "gap_a": 3.5,
+    "gap_b": 5.3,
+    "gap_min": 5.3,
+    "pick": "North Florida Ospreys +1.5",
+    "price": -131,
+    "side": "home",
+    "fair_line": -2.9,
+    "playable_to": null,
+    "sim_cover": 0.656,
+    "history": {
+     "adj": 0.3,
+     "key": "CBB spread dog",
+     "w": 243,
+     "l": 168,
+     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.4,
+    "components": {
+     "efficiency": 0.59,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.3
+    },
+    "total_gap": -6.1,
+    "total_lean": "Under 162.5 (season scoring says 156.4) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401928626",
     "sport": "CBB",
     "game": "Missouri State Bears @ Arkansas State Red Wolves",
@@ -751,52 +867,51 @@
     "total_gap": 2.0
    },
    {
-    "id": "401913417",
+    "id": "401916292",
     "sport": "CBB",
-    "game": "Idaho Vandals @ Northern Colorado Bears",
-    "home": "Northern Colorado Bears",
-    "away": "Idaho Vandals",
-    "time": "Thu 7:00 PM CT",
-    "start": "2026-12-04T01:00Z",
+    "game": "Western Illinois Leathernecks @ Indiana Hoosiers",
+    "home": "Indiana Hoosiers",
+    "away": "Western Illinois Leathernecks",
+    "time": "Thu 5:00 PM CT",
+    "start": "2026-12-03T23:00Z",
     "book": "DraftKings",
-    "line": "IDHO -1.5",
-    "home_line": 1.5,
-    "home_line_open": -1.5,
+    "line": "IU -38.5",
+    "home_line": -38.5,
+    "home_line_open": -35.5,
     "spread_odds": [
-     108,
-     -130
+     -115,
+     -105
     ],
-    "total": 149.5,
-    "total_open": 146.5,
-    "home_ml": -108,
-    "away_ml": -112,
+    "total": 143.5,
+    "total_open": 143.5,
+    "home_ml": null,
+    "away_ml": null,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 2.3,
-    "model_b": -0.8,
+    "model_a": 30.2,
+    "model_b": 18.8,
     "games_played": [
-     8,
+     10,
      9
     ],
     "neutral": false,
     "records": [
-     "4-4",
-     "4-5"
+     "2-8",
+     "9-0"
     ],
-    "venue": "Bank of Colorado Arena",
-    "tv": "ESPN+",
+    "venue": "Simon Skjodt Assembly Hall",
+    "tv": "BTN",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Kase Wynott",
-      "Miles Klapper",
-      "Seth Joba"
+      "Jack Riley",
+      "Makai Kvamme"
      ],
      [
-      "Andrew Crawford",
-      "Langston Reynolds"
+      "Markus Burton",
+      "Samet Yigitoglu"
      ]
     ],
     "goalies": [
@@ -804,36 +919,43 @@
      null
     ],
     "rest": [
-     6,
-     5
+     3,
+     2
     ],
     "form5": [
-     -0.2,
-     -3.8
+     -1.2,
+     16.6
     ],
     "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
     "factors": [
-     "Rest: Vandals 6 day(s), Bears 5 day(s)",
-     "Line moved 3 pts toward Idaho Vandals since open (-1.5 to +1.5 home)",
+     "Rest: Leathernecks 3 day(s), Hoosiers 2 day(s)",
+     "Line moved 3 pts toward Indiana Hoosiers since open (-35.5 to -38.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
-    "against": [],
+    "against": [
+     "One model is only barely past the bar",
+     "Last 5 games point the other way (our side -1.2 a game, theirs +16.6)"
+    ],
     "invalidation": [
+     "Line moves past +34.7",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 152.4,
-    "gap_a": 3.8,
-    "gap_b": 0.7,
-    "gap_min": 3.8,
-    "pick": "Northern Colorado Bears +1.5",
-    "price": -130,
-    "side": "home",
-    "fair_line": -0.8,
-    "playable_to": null,
-    "sim_cover": 0.583,
+    "total_model": 146.2,
+    "gap_a": -8.3,
+    "gap_b": -19.7,
+    "gap_min": 8.3,
+    "pick": "Western Illinois Leathernecks +38.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 24.5,
+    "playable_to": 34.7,
+    "sim_cover": 0.899,
     "history": {
      "adj": 0.3,
      "key": "CBB spread dog",
@@ -847,22 +969,22 @@
      "n": 464,
      "win": 0.515
     },
-    "models_agree": false,
+    "models_agree": true,
     "one_model": false,
-    "veto": false,
-    "conf": 5.7,
+    "veto": true,
+    "conf": 5.5,
     "components": {
-     "efficiency": 0.43,
-     "veto": 1.5,
-     "models": 0.0,
+     "efficiency": 0.93,
+     "veto": 0.0,
+     "models": 1.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.3,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.3
     },
-    "total_gap": 2.9
+    "total_gap": 2.7
    },
    {
     "id": "401919206",
@@ -979,6 +1101,118 @@
     "total_gap": 5.2
    },
    {
+    "id": "401913417",
+    "sport": "CBB",
+    "game": "Idaho Vandals @ Northern Colorado Bears",
+    "home": "Northern Colorado Bears",
+    "away": "Idaho Vandals",
+    "time": "Thu 7:00 PM CT",
+    "start": "2026-12-04T01:00Z",
+    "book": "DraftKings",
+    "line": "UNCO -1.5",
+    "home_line": -1.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     -122,
+     101
+    ],
+    "total": 149.5,
+    "total_open": 146.5,
+    "home_ml": -108,
+    "away_ml": -112,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 2.3,
+    "model_b": -0.8,
+    "games_played": [
+     8,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "4-4",
+     "4-5"
+    ],
+    "venue": "Bank of Colorado Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Kase Wynott",
+      "Miles Klapper",
+      "Seth Joba"
+     ],
+     [
+      "Andrew Crawford",
+      "Langston Reynolds"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     6,
+     5
+    ],
+    "form5": [
+     -0.2,
+     -3.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Vandals 6 day(s), Bears 5 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 152.4,
+    "gap_a": 0.8,
+    "gap_b": -2.3,
+    "gap_min": 2.3,
+    "pick": "Idaho Vandals +1.5",
+    "price": -122,
+    "side": "away",
+    "fair_line": 0.8,
+    "playable_to": null,
+    "sim_cover": 0.526,
+    "history": {
+     "adj": 0.3,
+     "key": "CBB spread dog",
+     "w": 243,
+     "l": 168,
+     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.5,
+    "components": {
+     "efficiency": 0.25,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.3
+    },
+    "total_gap": 2.9
+   },
+   {
     "id": "401911526",
     "sport": "CBB",
     "game": "UC Davis Aggies @ North Dakota State Bison",
@@ -1090,242 +1324,6 @@
      "our history": 0.3
     },
     "total_gap": 2.3
-   },
-   {
-    "id": "401916292",
-    "sport": "CBB",
-    "game": "Western Illinois Leathernecks @ Indiana Hoosiers",
-    "home": "Indiana Hoosiers",
-    "away": "Western Illinois Leathernecks",
-    "time": "Thu 5:00 PM CT",
-    "start": "2026-12-03T23:00Z",
-    "book": "DraftKings",
-    "line": "IU -37.5",
-    "home_line": -37.5,
-    "home_line_open": -35.5,
-    "spread_odds": [
-     -111,
-     -108
-    ],
-    "total": 143.5,
-    "total_open": 143.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 30.2,
-    "model_b": 18.8,
-    "games_played": [
-     10,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "2-8",
-     "9-0"
-    ],
-    "venue": "Simon Skjodt Assembly Hall",
-    "tv": "BTN",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Jack Riley",
-      "Makai Kvamme"
-     ],
-     [
-      "Markus Burton",
-      "Samet Yigitoglu"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     2
-    ],
-    "form5": [
-     -1.2,
-     16.6
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Leathernecks 3 day(s), Hoosiers 2 day(s)",
-     "Line moved 2 pts toward Indiana Hoosiers since open (-35.5 to -37.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "One model is only barely past the bar",
-     "Last 5 games point the other way (our side -1.2 a game, theirs +16.6)"
-    ],
-    "invalidation": [
-     "Line moves past +34.7",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 146.2,
-    "gap_a": -7.3,
-    "gap_b": -18.7,
-    "gap_min": 7.3,
-    "pick": "Western Illinois Leathernecks +37.5",
-    "price": -111,
-    "side": "away",
-    "fair_line": 24.5,
-    "playable_to": 34.7,
-    "sim_cover": 0.882,
-    "history": {
-     "adj": 0.3,
-     "key": "CBB spread dog",
-     "w": 243,
-     "l": 168,
-     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": true,
-    "conf": 5.4,
-    "components": {
-     "efficiency": 0.82,
-     "veto": 0.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.3
-    },
-    "total_gap": 2.7
-   },
-   {
-    "id": "401917376",
-    "sport": "CBB",
-    "game": "UC Riverside Highlanders @ UC Irvine Anteaters",
-    "home": "UC Irvine Anteaters",
-    "away": "UC Riverside Highlanders",
-    "time": "Thu 9:00 PM CT",
-    "start": "2026-12-04T03:00Z",
-    "book": "DraftKings",
-    "line": "UCI -9.5",
-    "home_line": -9.5,
-    "home_line_open": -11.5,
-    "spread_odds": [
-     -111,
-     -108
-    ],
-    "total": 142.5,
-    "total_open": 143.5,
-    "home_ml": -520,
-    "away_ml": 390,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 9.0,
-    "model_b": 5.6,
-    "games_played": [
-     7,
-     7
-    ],
-    "neutral": false,
-    "records": [
-     "4-3",
-     "4-3"
-    ],
-    "venue": "Bren Events Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Aidan Rice",
-      "Tony Duckett",
-      "Tyus Parrish-Tillman"
-     ],
-     [
-      "Jovan Jester Jr.",
-      "Olivier Rioux",
-      "Tama Isaac"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     5
-    ],
-    "form5": [
-     2.0,
-     4.4
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Highlanders 5 day(s), Anteaters 5 day(s)",
-     "Line moved 2 pts toward UC Riverside Highlanders since open (-11.5 to -9.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 145.2,
-    "gap_a": -0.5,
-    "gap_b": -3.9,
-    "gap_min": 3.9,
-    "pick": "UC Riverside Highlanders +9.5",
-    "price": -111,
-    "side": "away",
-    "fair_line": 7.3,
-    "playable_to": null,
-    "sim_cover": 0.58,
-    "history": {
-     "adj": 0.3,
-     "key": "CBB spread dog",
-     "w": 243,
-     "l": 168,
-     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.4,
-    "components": {
-     "efficiency": 0.43,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.3
-    },
-    "total_gap": 2.7
    },
    {
     "id": "401917375",
@@ -1443,6 +1441,120 @@
     },
     "total_gap": 7.9,
     "total_lean": "Over 145.5 (season scoring says 153.4) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401920696",
+    "sport": "CBB",
+    "game": "Princeton Tigers @ Vermont Catamounts",
+    "home": "Vermont Catamounts",
+    "away": "Princeton Tigers",
+    "time": "Thu 5:00 PM CT",
+    "start": "2026-12-03T23:00Z",
+    "book": "DraftKings",
+    "line": "PRIN -3.5",
+    "home_line": 3.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     -111,
+     -108
+    ],
+    "total": 138.5,
+    "total_open": 137.5,
+    "home_ml": 142,
+    "away_ml": -170,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -1.2,
+    "model_b": -0.7,
+    "games_played": [
+     9,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "6-3",
+     "3-7"
+    ],
+    "venue": "Patrick Gymnasium",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Jackson Hicke"
+     ],
+     [
+      "John Broom",
+      "Will Davies"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     5,
+     4
+    ],
+    "form5": [
+     2.0,
+     -7.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Tigers 5 day(s), Catamounts 4 day(s)",
+     "Line moved 2 pts toward Princeton Tigers since open (+1.5 to +3.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -7.6 a game, theirs +2.0)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 142.6,
+    "gap_a": 2.3,
+    "gap_b": 2.8,
+    "gap_min": 2.8,
+    "pick": "Vermont Catamounts +3.5",
+    "price": -108,
+    "side": "home",
+    "fair_line": 0.9,
+    "playable_to": null,
+    "sim_cover": 0.592,
+    "history": {
+     "adj": 0.3,
+     "key": "CBB spread dog",
+     "w": 243,
+     "l": 168,
+     "text": "Our record on CBB spread dog: 243-168 (last 60 days, recent counts more) -> +0.30 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.31,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.3
+    },
+    "total_gap": 4.1
    },
    {
     "id": "401925068",
@@ -1674,50 +1786,53 @@
     "total_gap": 0.7
    },
    {
-    "id": "401920696",
+    "id": "401917376",
     "sport": "CBB",
-    "game": "Princeton Tigers @ Vermont Catamounts",
-    "home": "Vermont Catamounts",
-    "away": "Princeton Tigers",
-    "time": "Thu 5:00 PM CT",
-    "start": "2026-12-03T23:00Z",
+    "game": "UC Riverside Highlanders @ UC Irvine Anteaters",
+    "home": "UC Irvine Anteaters",
+    "away": "UC Riverside Highlanders",
+    "time": "Thu 9:00 PM CT",
+    "start": "2026-12-04T03:00Z",
     "book": "DraftKings",
-    "line": "PRIN -2.5",
-    "home_line": 2.5,
-    "home_line_open": 1.5,
+    "line": "UCI -8.5",
+    "home_line": -8.5,
+    "home_line_open": -11.5,
     "spread_odds": [
-     -118,
-     -102
+     -105,
+     -116
     ],
-    "total": 137.5,
-    "total_open": 137.5,
-    "home_ml": 124,
-    "away_ml": -148,
+    "total": 142.5,
+    "total_open": 143.5,
+    "home_ml": -500,
+    "away_ml": 380,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -1.2,
-    "model_b": -0.7,
+    "model_a": 9.0,
+    "model_b": 5.6,
     "games_played": [
-     9,
-     10
+     7,
+     7
     ],
     "neutral": false,
     "records": [
-     "6-3",
-     "3-7"
+     "4-3",
+     "4-3"
     ],
-    "venue": "Patrick Gymnasium",
+    "venue": "Bren Events Center",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Jackson Hicke"
+      "Aidan Rice",
+      "Tony Duckett",
+      "Tyus Parrish-Tillman"
      ],
      [
-      "John Broom",
-      "Will Davies"
+      "Jovan Jester Jr.",
+      "Olivier Rioux",
+      "Tama Isaac"
      ]
     ],
     "goalies": [
@@ -1726,37 +1841,36 @@
     ],
     "rest": [
      5,
-     4
+     5
     ],
     "form5": [
      2.0,
-     -7.6
+     4.4
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Tigers 5 day(s), Catamounts 4 day(s)",
-     "Line moved 1 pts toward Princeton Tigers since open (+1.5 to +2.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
+     "Rest: Highlanders 5 day(s), Anteaters 5 day(s)",
+     "Line moved 3 pts toward UC Riverside Highlanders since open (-11.5 to -8.5 home)",
+     "Indoors - weather does not matter"
     ],
     "against": [
-     "Last 5 games point the other way (our side -7.6 a game, theirs +2.0)"
+     "Market moved away from this side since open"
     ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 142.6,
-    "gap_a": 1.3,
-    "gap_b": 1.8,
-    "gap_min": 1.8,
-    "pick": "Vermont Catamounts +2.5",
-    "price": -102,
-    "side": "home",
-    "fair_line": 0.9,
+    "total_model": 145.2,
+    "gap_a": 0.5,
+    "gap_b": -2.9,
+    "gap_min": 2.9,
+    "pick": "UC Riverside Highlanders +8.5",
+    "price": -105,
+    "side": "away",
+    "fair_line": 7.3,
     "playable_to": null,
-    "sim_cover": 0.556,
+    "sim_cover": 0.544,
     "history": {
      "adj": 0.3,
      "key": "CBB spread dog",
@@ -1773,9 +1887,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 5.2,
+    "conf": 5.3,
     "components": {
-     "efficiency": 0.2,
+     "efficiency": 0.32,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -1785,7 +1899,7 @@
      "situational": 0.5,
      "our history": 0.3
     },
-    "total_gap": 5.1
+    "total_gap": 2.7
    },
    {
     "id": "401911281",
@@ -2362,120 +2476,6 @@
     "total_gap": 1.5
    },
    {
-    "id": "401922225",
-    "sport": "CBB",
-    "game": "South Dakota Coyotes @ North Florida Ospreys",
-    "home": "North Florida Ospreys",
-    "away": "South Dakota Coyotes",
-    "time": "Thu 6:00 PM CT",
-    "start": "2026-12-04T00:00Z",
-    "book": "DraftKings",
-    "line": "UNF -1.5",
-    "home_line": -1.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -128,
-     106
-    ],
-    "total": 162.5,
-    "total_open": 162.5,
-    "home_ml": -112,
-    "away_ml": -108,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 2.0,
-    "model_b": 3.8,
-    "games_played": [
-     11,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "5-6",
-     "5-4"
-    ],
-    "venue": "UNF Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Josiah Dotzler",
-      "Stef van Bussel",
-      "Vince Buzelis"
-     ],
-     [
-      "Ayuba Bryant Jr.",
-      "Kent Jackson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     5
-    ],
-    "form5": [
-     4.6,
-     12.4
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Coyotes 3 day(s), Ospreys 5 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +12.4 a game, theirs +4.6)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 156.4,
-    "gap_a": 0.5,
-    "gap_b": 2.3,
-    "gap_min": 2.3,
-    "pick": "North Florida Ospreys -1.5",
-    "price": 106,
-    "side": "home",
-    "fair_line": -2.9,
-    "playable_to": null,
-    "sim_cover": 0.551,
-    "history": {
-     "adj": -0.23,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.26,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.23
-    },
-    "total_gap": -6.1,
-    "total_lean": "Under 162.5 (season scoring says 156.4) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401917378",
     "sport": "CBB",
     "game": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
@@ -2953,7 +2953,7 @@
      -111,
      -108
     ],
-    "total": 138.5,
+    "total": 139.5,
     "total_open": 139.5,
     "home_ml": null,
     "away_ml": null,
@@ -3057,7 +3057,7 @@
      "situational": 0.5,
      "our history": 0.3
     },
-    "total_gap": 5.8
+    "total_gap": 4.8
    },
    {
     "id": "401928391",
@@ -3192,7 +3192,7 @@
      -106,
      -115
     ],
-    "total": 151.5,
+    "total": 150.5,
     "total_open": 153.5,
     "home_ml": -148,
     "away_ml": 124,
@@ -3289,8 +3289,8 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 9.1,
-    "total_lean": "Over 151.5 (season scoring says 160.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 10.1,
+    "total_lean": "Over 150.5 (season scoring says 160.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401913420",
@@ -4587,17 +4587,17 @@
     "time": "Thu 6:30 PM CT",
     "start": "2026-12-04T00:30Z",
     "book": "DraftKings",
-    "line": "PHI -112",
-    "home_line": -112.0,
+    "line": "NYI -112",
+    "home_line": 112.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     -290,
-     235
+     225,
+     -278
     ],
     "total": 5.5,
     "total_open": 5.5,
-    "home_ml": -112,
-    "away_ml": -108,
+    "home_ml": -108,
+    "away_ml": -112,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.1,
@@ -4649,7 +4649,7 @@
     "flags": [],
     "factors": [
      "Rest: Islanders 2 day(s), Flyers 3 day(s)",
-     "Line moved 113.5 pts toward Philadelphia Flyers since open (+1.5 to -112 home)",
+     "Line moved 110.5 pts toward New York Islanders since open (+1.5 to +112 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Ilya Sorokin (Islanders), Joseph Woll (Flyers)"
     ],
@@ -4659,20 +4659,20 @@
      "Price moves past -128 (our fair price)"
     ],
     "total_model": 6.1,
-    "gap_a": -1.4,
-    "gap_b": -11.6,
+    "gap_a": -0.5,
+    "gap_b": -10.7,
     "win_prob": [
      0.561,
      0.439
     ],
     "market_prob": [
-     0.496,
-     0.504
+     0.504,
+     0.496
     ],
-    "pick": "New York Islanders ML (-108)",
-    "price": -108,
+    "pick": "New York Islanders ML (-112)",
+    "price": -112,
     "side": "away",
-    "gap_min": 11.6,
+    "gap_min": 10.7,
     "fair_line": -128,
     "models_agree": false,
     "one_model": true,
@@ -4714,17 +4714,17 @@
     "time": "Thu 9:00 PM CT",
     "start": "2026-12-04T03:00Z",
     "book": "DraftKings",
-    "line": "MIN -155",
-    "home_line": 155.0,
+    "line": "MIN -148",
+    "home_line": 148.0,
     "home_line_open": 1.5,
     "spread_odds": [
      170,
      -205
     ],
-    "total": 6.5,
+    "total": 5.5,
     "total_open": 5.5,
-    "home_ml": 130,
-    "away_ml": -155,
+    "home_ml": 124,
+    "away_ml": -148,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.6,
@@ -4768,7 +4768,7 @@
     "flags": [],
     "factors": [
      "Rest: Wild 2 day(s), Kings 2 day(s)",
-     "Line moved 153.5 pts toward Minnesota Wild since open (+1.5 to +155 home)",
+     "Line moved 146.5 pts toward Minnesota Wild since open (+1.5 to +148 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Jesper Wallstedt (Wild), Darcy Kuemper (Kings)"
     ],
@@ -4778,20 +4778,20 @@
      "Price moves past -184 (our fair price)"
     ],
     "total_model": 6.0,
-    "gap_a": -2.0,
-    "gap_b": -10.8,
+    "gap_a": -3.1,
+    "gap_b": -11.9,
     "win_prob": [
      0.647,
      0.353
     ],
     "market_prob": [
-     0.583,
-     0.417
+     0.572,
+     0.428
     ],
-    "pick": "Minnesota Wild ML (-155)",
-    "price": -155,
+    "pick": "Minnesota Wild ML (-148)",
+    "price": -148,
     "side": "away",
-    "gap_min": 10.8,
+    "gap_min": 11.9,
     "fair_line": -184,
     "models_agree": false,
     "one_model": true,
