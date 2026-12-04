@@ -471,7 +471,7 @@
     ],
     "factors": [
      "Rest: Gamecocks 6 day(s), Flames 6 day(s)",
-     "Kickoff forecast: wind 0 mph (gusts 14), 58F, rain chance 25%"
+     "Kickoff forecast: wind 3 mph (gusts 3), 60F, rain chance 51%"
     ],
     "against": [
      "Last 5 games point the other way (our side +12.2 a game, theirs +20.0)"
@@ -482,11 +482,11 @@
     "tier": "G5/mixed",
     "day": "Midweek",
     "wind": {
-     "wind": 0.3,
-     "gust": 13.6,
-     "rain": 25,
-     "temp": 57.7,
-     "src": "Open-Meteo"
+     "wind": 3.0,
+     "gust": 3.0,
+     "rain": 51,
+     "temp": 60,
+     "src": "NWS"
     },
     "weather": {
      "text": "Cloudy",
@@ -1348,8 +1348,8 @@
     ],
     "total": 138.5,
     "total_open": 140.5,
-    "home_ml": null,
-    "away_ml": null,
+    "home_ml": 102,
+    "away_ml": -122,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 2.5,
@@ -1917,8 +1917,8 @@
     ],
     "total": 146.5,
     "total_open": 147.5,
-    "home_ml": null,
-    "away_ml": null,
+    "home_ml": -410,
+    "away_ml": 320,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 9.9,
