@@ -6113,11 +6113,11 @@
   "start": "2026-12-06T03:00:00Z",
   "line": 3.5,
   "pr": 0.5813,
-  "mh": 0.552,
+  "mh": 0.527,
   "call": "PASS",
   "side": "higher",
-  "edge": 0.0,
-  "bk": 0.5522,
+  "edge": 0.9,
+  "bk": 0.5459,
   "conf": 4.5,
   "tmo": 1
  },
@@ -8575,7 +8575,7 @@
   "call": "PASS",
   "side": "lower",
   "edge": 0.4,
-  "bk": 0.4441,
+  "bk": 0.4438,
   "conf": 4.9,
   "tmo": 1
  },
@@ -10151,11 +10151,11 @@
   "start": "2026-12-06T03:00:00Z",
   "line": 3.5,
   "pr": 0.2932,
-  "mh": 0.43,
+  "mh": 0.455,
   "call": "PASS",
   "side": "higher",
-  "edge": 1.1,
-  "bk": 0.4517,
+  "edge": 0.1,
+  "bk": 0.4579,
   "conf": 2.5,
   "tmo": 1
  },
@@ -10965,14 +10965,14 @@
   "aid": "4903027",
   "eid": "401909453",
   "start": "2026-12-06T03:00:00Z",
-  "line": 27.5,
-  "pr": 0.5461,
-  "mh": 0.519,
+  "line": 28.5,
+  "pr": 0.3974,
+  "mh": 0.502,
   "call": "PASS",
   "side": "higher",
-  "edge": 1.7,
-  "bk": 0.5528,
-  "conf": 3.9,
+  "edge": 0.1,
+  "bk": 0.5043,
+  "conf": 2.9,
   "tmo": 0
  },
  "2026-12-05|5107199|pts_rebs_asts": {
@@ -10996,8 +10996,8 @@
   "mh": 0.471,
   "call": "PASS",
   "side": "higher",
-  "edge": 0.9,
-  "bk": 0.4884,
+  "edge": 1.7,
+  "bk": 0.5053,
   "conf": 2.9,
   "tmo": 1
  },
@@ -22838,7 +22838,7 @@
   "eid": "401909745",
   "start": "2026-12-05T17:00:00Z",
   "line": 18.5,
-  "pr": 0.239,
+  "pr": 0.2382,
   "mh": 0.512,
   "call": "PASS",
   "side": "higher",
@@ -22904,7 +22904,7 @@
   "eid": "401909497",
   "start": "2026-12-05T18:00:00Z",
   "line": 11.5,
-  "pr": 0.383,
+  "pr": 0.3853,
   "mh": 0.468,
   "call": "PASS",
   "side": "higher",
@@ -23356,11 +23356,11 @@
   "line": 16.5,
   "pr": 0.2879,
   "mh": 0.518,
-  "call": "LEAN",
-  "side": "lower",
-  "edge": 6.3,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
   "bk": null,
-  "conf": 5.5,
+  "conf": 3.9,
   "tmo": 0
  },
  "2026-12-05|5144108|points": {
@@ -23376,7 +23376,7 @@
   "eid": "401909754",
   "start": "2026-12-05T17:00:00Z",
   "line": 16.5,
-  "pr": 0.347,
+  "pr": 0.3488,
   "mh": 0.509,
   "call": "PASS",
   "side": "higher",
@@ -24375,6 +24375,5020 @@
   "edge": 6.3,
   "bk": null,
   "conf": 5.5,
+  "tmo": 0
+ },
+ "2026-12-05|3899972|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.644
+   ],
+   "Sleeper": [
+    3.5,
+    0.4365
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3899972",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.6796,
+  "mh": 0.644,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 7.6,
+  "tmo": 0
+ },
+ "2026-12-05|5080230|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.611
+   ],
+   "Sleeper": [
+    1.5,
+    0.5817
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5080230",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6785,
+  "mh": 0.611,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 7.3,
+  "tmo": 0
+ },
+ "2026-12-05|5291947|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.584
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5291947",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.744,
+  "mh": 0.584,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.8,
+  "tmo": 0
+ },
+ "2026-12-05|4874919|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.564
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4874919",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.6057,
+  "mh": 0.564,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.8,
+  "tmo": 0
+ },
+ "2026-12-05|4915349|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.621
+   ],
+   "Sleeper": [
+    1.5,
+    0.5908
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4915349",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6714,
+  "mh": 0.621,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.6,
+  "tmo": 0
+ },
+ "2026-12-05|5188599|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.6
+   ],
+   "Sleeper": [
+    1.5,
+    0.5742
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5188599",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6762,
+  "mh": 0.6,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.6,
+  "tmo": 0
+ },
+ "2026-12-05|5291947|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.455
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "5291947",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.5158,
+  "mh": 0.455,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.4,
+  "tmo": 0
+ },
+ "2026-12-05|5208|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.447
+   ],
+   "Sleeper": [
+    0.5,
+    0.4609
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5208",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.5322,
+  "mh": 0.447,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.4,
+  "tmo": 0
+ },
+ "2026-12-05|3124|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.582
+   ],
+   "Sleeper": [
+    2.5,
+    0.3893
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3124",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.6216,
+  "mh": 0.582,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.3,
+  "tmo": 0
+ },
+ "2026-12-05|5080152|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.476
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5080152",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6194,
+  "mh": 0.476,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.3,
+  "tmo": 0
+ },
+ "2026-12-05|3899972|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.498
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3899972",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.5819,
+  "mh": 0.498,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.1,
+  "tmo": 0
+ },
+ "2026-12-05|3067951|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.548
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3067951",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.5945,
+  "mh": 0.548,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 6.0,
+  "tmo": 0
+ },
+ "2026-12-05|4352732|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.551
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4352732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.5961,
+  "mh": 0.551,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.8,
+  "tmo": 0
+ },
+ "2026-12-05|4781553|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.383
+   ],
+   "Sleeper": [
+    0.5,
+    0.413
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4781553",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.5729,
+  "mh": 0.383,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.8,
+  "tmo": 0
+ },
+ "2026-12-05|3114|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.595
+   ],
+   "Sleeper": [
+    1.5,
+    0.5886
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3114",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.591,
+  "mh": 0.595,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.7,
+  "tmo": 0
+ },
+ "2026-12-05|3852|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.553
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3852",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.7078,
+  "mh": 0.553,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.7,
+  "tmo": 0
+ },
+ "2026-12-05|3042003|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.542
+   ],
+   "Sleeper": [
+    1.5,
+    0.5307
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3042003",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.465,
+  "mh": 0.542,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.7,
+  "tmo": 0
+ },
+ "2026-12-05|4565227|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.558
+   ],
+   "Sleeper": [
+    1.5,
+    0.5781
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4565227",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6077,
+  "mh": 0.558,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.7,
+  "tmo": 0
+ },
+ "2026-12-05|4915855|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.6
+   ],
+   "Sleeper": [
+    1.5,
+    0.5962
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4915855",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.603,
+  "mh": 0.6,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.7,
+  "tmo": 0
+ },
+ "2026-12-05|3899978|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.656
+   ],
+   "Sleeper": [
+    3.5,
+    0.433
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3899978",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 2.5,
+  "pr": 0.6676,
+  "mh": 0.656,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.7,
+  "tmo": 0
+ },
+ "2026-12-05|5275337|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.498
+   ],
+   "Sleeper": [
+    1.5,
+    0.5197
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5275337",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6237,
+  "mh": 0.498,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.6,
+  "tmo": 0
+ },
+ "2026-12-05|4915855|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.452
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4915855",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.5846,
+  "mh": 0.452,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.5,
+  "tmo": 0
+ },
+ "2026-12-05|4268466|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.56
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4268466",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5977,
+  "mh": 0.56,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.3,
+  "tmo": 0
+ },
+ "2026-12-05|3899978|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.568
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3899978",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.4678,
+  "mh": 0.568,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.3,
+  "tmo": 0
+ },
+ "2026-12-05|5216860|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.406
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5216860",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.4084,
+  "mh": 0.406,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.2,
+  "tmo": 0
+ },
+ "2026-12-05|3942061|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.496
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3942061",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.54,
+  "mh": 0.496,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.2,
+  "tmo": 0
+ },
+ "2026-12-05|4874719|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.578
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4874719",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.6309,
+  "mh": 0.578,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.1,
+  "tmo": 0
+ },
+ "2026-12-05|3899939|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.549
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3899939",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.5751,
+  "mh": 0.549,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.1,
+  "tmo": 0
+ },
+ "2026-12-05|5037|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.409
+   ],
+   "Sleeper": [
+    0.5,
+    0.4126
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5037",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.477,
+  "mh": 0.409,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.1,
+  "tmo": 0
+ },
+ "2026-12-05|4565222|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.557
+   ],
+   "Sleeper": [
+    0.5,
+    0.5568
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4565222",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.6125,
+  "mh": 0.557,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.0,
+  "tmo": 0
+ },
+ "2026-12-05|3124|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.356
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3124",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.4334,
+  "mh": 0.356,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.0,
+  "tmo": 0
+ },
+ "2026-12-05|3114732|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.62
+   ],
+   "Sleeper": [
+    2.5,
+    0.3989
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3114732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.6115,
+  "mh": 0.62,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.0,
+  "tmo": 0
+ },
+ "2026-12-05|3114732|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.461
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3114732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5244,
+  "mh": 0.461,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.0,
+  "tmo": 0
+ },
+ "2026-12-05|4024854|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.449
+   ],
+   "Sleeper": [
+    0.5,
+    0.454
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4024854",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5893,
+  "mh": 0.449,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 5.0,
+  "tmo": 0
+ },
+ "2026-12-05|4697413|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.608
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4697413",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.5941,
+  "mh": 0.608,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.8,
+  "tmo": 0
+ },
+ "2026-12-05|4697413|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.432
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4697413",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.4149,
+  "mh": 0.432,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.8,
+  "tmo": 0
+ },
+ "2026-12-05|3648008|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.515
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3648008",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.496,
+  "mh": 0.515,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.7,
+  "tmo": 0
+ },
+ "2026-12-05|5291947|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.311
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5291947",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.4176,
+  "mh": 0.311,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.7,
+  "tmo": 0
+ },
+ "2026-12-05|2555315|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.494
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "2555315",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.4467,
+  "mh": 0.494,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.6,
+  "tmo": 0
+ },
+ "2026-12-05|4233594|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.447
+   ],
+   "Sleeper": [
+    2.5,
+    0.4192
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4233594",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.4842,
+  "mh": 0.447,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.5,
+  "tmo": 0
+ },
+ "2026-12-05|2555315|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.413
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "2555315",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.3266,
+  "mh": 0.413,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.4,
+  "tmo": 0
+ },
+ "2026-12-05|2968772|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.429
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "2968772",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.512,
+  "mh": 0.429,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.4,
+  "tmo": 0
+ },
+ "2026-12-05|2562605|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.439
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "2562605",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.4555,
+  "mh": 0.439,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.3,
+  "tmo": 0
+ },
+ "2026-12-05|4874919|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.273
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4874919",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3021,
+  "mh": 0.273,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.3,
+  "tmo": 0
+ },
+ "2026-12-05|3120307|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.471
+   ],
+   "Sleeper": [
+    2.5,
+    0.4637
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3120307",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.5616,
+  "mh": 0.471,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.2,
+  "tmo": 0
+ },
+ "2026-12-05|3114755|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.502
+   ],
+   "Sleeper": [
+    2.5,
+    0.4944
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3114755",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.4882,
+  "mh": 0.502,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.2,
+  "tmo": 0
+ },
+ "2026-12-05|4697438|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.567
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4697438",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5035,
+  "mh": 0.567,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.2,
+  "tmo": 0
+ },
+ "2026-12-05|3942061|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.413
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3942061",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.4272,
+  "mh": 0.413,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.2,
+  "tmo": 0
+ },
+ "2026-12-05|4697413|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.288
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4697413",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3302,
+  "mh": 0.288,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.2,
+  "tmo": 0
+ },
+ "2026-12-05|4845361|three_points_made": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.561
+   ]
+  },
+  "sport": "CBB",
+  "stat": "three_points_made",
+  "aid": "4845361",
+  "eid": "401918951",
+  "start": "2026-12-05T17:00:00Z",
+  "line": 2.5,
+  "pr": 0.511,
+  "mh": 0.561,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.1,
+  "tmo": 0
+ },
+ "2026-12-05|4565236|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.574
+   ],
+   "Sleeper": [
+    2.5,
+    0.5341
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4565236",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.5439,
+  "mh": 0.574,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.1,
+  "tmo": 0
+ },
+ "2026-12-05|4781553|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.437
+   ],
+   "Sleeper": [
+    2.5,
+    0.4153
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4781553",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.4076,
+  "mh": 0.437,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.1,
+  "tmo": 0
+ },
+ "2026-12-05|2555315|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.266
+   ],
+   "Sleeper": [
+    0.5,
+    0.2564
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "2555315",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2335,
+  "mh": 0.266,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.1,
+  "tmo": 0
+ },
+ "2026-12-05|4392471|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.217
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4392471",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3039,
+  "mh": 0.217,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.1,
+  "tmo": 0
+ },
+ "2026-12-05|3852|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.398
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3852",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.6048,
+  "mh": 0.398,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.0,
+  "tmo": 0
+ },
+ "2026-12-05|5136617|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.467
+   ],
+   "Sleeper": [
+    2.5,
+    0.479
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5136617",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.4923,
+  "mh": 0.467,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.0,
+  "tmo": 0
+ },
+ "2026-12-05|5080207|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.528
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5080207",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.52,
+  "mh": 0.528,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.0,
+  "tmo": 0
+ },
+ "2026-12-05|3068087|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.468
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3068087",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.2657,
+  "mh": 0.468,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 4.0,
+  "tmo": 0
+ },
+ "2026-12-05|4845361|points": {
+  "first": {
+   "Underdog": [
+    12.5,
+    0.517
+   ],
+   "Sleeper": [
+    12.5,
+    0.5028
+   ]
+  },
+  "sport": "CBB",
+  "stat": "points",
+  "aid": "4845361",
+  "eid": "401918951",
+  "start": "2026-12-05T17:00:00Z",
+  "line": 12.5,
+  "pr": 0.5283,
+  "mh": 0.517,
+  "call": "LEAN",
+  "side": "lower",
+  "edge": 6.3,
+  "bk": null,
+  "conf": 5.5,
+  "tmo": 0
+ },
+ "2026-12-05|4565222|shots": {
+  "first": {
+   "Underdog": [
+    3.5,
+    0.465
+   ],
+   "Sleeper": [
+    3.5,
+    0.4596
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4565222",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 3.5,
+  "pr": 0.4557,
+  "mh": 0.465,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|3114|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.404
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3114",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3968,
+  "mh": 0.404,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|4233594|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.634
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4233594",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5111,
+  "mh": 0.634,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|2562629|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.491
+   ],
+   "Sleeper": [
+    2.5,
+    0.4762
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "2562629",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 2.5,
+  "pr": 0.4648,
+  "mh": 0.491,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|4874725|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.436
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4874725",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.3825,
+  "mh": 0.436,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|5436|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.494
+   ],
+   "Sleeper": [
+    0.5,
+    0.5127
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5436",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.5038,
+  "mh": 0.494,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|4268466|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.397
+   ],
+   "Sleeper": [
+    0.5,
+    0.3861
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4268466",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.4483,
+  "mh": 0.397,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|2976856|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.285
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "2976856",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3377,
+  "mh": 0.285,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.8,
+  "tmo": 0
+ },
+ "2026-12-05|3042003|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.412
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3042003",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3928,
+  "mh": 0.412,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.7,
+  "tmo": 0
+ },
+ "2026-12-05|4352732|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.393
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4352732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2111,
+  "mh": 0.393,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.7,
+  "tmo": 0
+ },
+ "2026-12-05|4915349|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.485
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4915349",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.4027,
+  "mh": 0.485,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.7,
+  "tmo": 0
+ },
+ "2026-12-05|3988803|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.551
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3988803",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3847,
+  "mh": 0.551,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.7,
+  "tmo": 0
+ },
+ "2026-12-05|2562605|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.337
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "2562605",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3983,
+  "mh": 0.337,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.7,
+  "tmo": 0
+ },
+ "2026-12-05|4233594|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.496
+   ],
+   "Sleeper": [
+    0.5,
+    0.4902
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4233594",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2626,
+  "mh": 0.496,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|3042003|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.285
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3042003",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3622,
+  "mh": 0.285,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4565236|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.356
+   ],
+   "Sleeper": [
+    0.5,
+    0.3783
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4565236",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2663,
+  "mh": 0.356,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2562629|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.291
+   ],
+   "Sleeper": [
+    0.5,
+    0.3234
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "2562629",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2911,
+  "mh": 0.291,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|3114732|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.3
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3114732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3251,
+  "mh": 0.3,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4063433|shots": {
+  "first": {
+   "Underdog": [
+    3.5,
+    0.464
+   ],
+   "Sleeper": [
+    3.5,
+    0.4609
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4063433",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 3.5,
+  "pr": 0.4446,
+  "mh": 0.464,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4697385|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.426
+   ],
+   "Sleeper": [
+    2.5,
+    0.4325
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4697385",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.4308,
+  "mh": 0.426,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2976856|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.352
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "2976856",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3733,
+  "mh": 0.352,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5436|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.204
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5436",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.1682,
+  "mh": 0.204,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4565263|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.198
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4565263",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.1875,
+  "mh": 0.198,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5208|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.282
+   ],
+   "Sleeper": [
+    0.5,
+    0.2969
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5208",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2253,
+  "mh": 0.282,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2967072|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.266
+   ],
+   "Sleeper": [
+    0.5,
+    0.2521
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "2967072",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2633,
+  "mh": 0.266,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5136617|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.302
+   ],
+   "Sleeper": [
+    0.5,
+    0.3176
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5136617",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2485,
+  "mh": 0.302,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2968772|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.347
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "2968772",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3281,
+  "mh": 0.347,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4781553|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.284
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4781553",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3239,
+  "mh": 0.284,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|3899978|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.31
+   ],
+   "Sleeper": [
+    0.5,
+    0.3342
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3899978",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3259,
+  "mh": 0.31,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5080230|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.541
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5080230",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.449,
+  "mh": 0.541,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5080144|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.261
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5080144",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.1219,
+  "mh": 0.261,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5136617|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.334
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5136617",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2053,
+  "mh": 0.334,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4352732|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.311
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4352732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2102,
+  "mh": 0.311,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2967072|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.289
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "2967072",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.1678,
+  "mh": 0.289,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5037|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.376
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5037",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.4168,
+  "mh": 0.376,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4565263|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.239
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4565263",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.177,
+  "mh": 0.239,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4874919|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.36
+   ],
+   "Sleeper": [
+    0.5,
+    0.382
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4874919",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.307,
+  "mh": 0.36,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|4915349|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.32
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4915349",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2748,
+  "mh": 0.32,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2555315|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.337
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "2555315",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2667,
+  "mh": 0.337,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2968772|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.315
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "2968772",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2381,
+  "mh": 0.315,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5208|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.257
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5208",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2993,
+  "mh": 0.257,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5037|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.267
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5037",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.308,
+  "mh": 0.267,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|2967072|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.211
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "2967072",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2655,
+  "mh": 0.211,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|5436|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.315
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5436",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2691,
+  "mh": 0.315,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.6,
+  "tmo": 0
+ },
+ "2026-12-05|3042088|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.473
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3042088",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5513,
+  "mh": 0.473,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.5,
+  "tmo": 0
+ },
+ "2026-12-05|4697446|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.556
+   ],
+   "Sleeper": [
+    1.5,
+    0.5742
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4697446",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 1.5,
+  "pr": 0.6348,
+  "mh": 0.556,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.5,
+  "tmo": 0
+ },
+ "2026-12-05|3988803|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.471
+   ],
+   "Sleeper": [
+    0.5,
+    0.4665
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3988803",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3411,
+  "mh": 0.471,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.5,
+  "tmo": 0
+ },
+ "2026-12-05|5164|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.422
+   ],
+   "Sleeper": [
+    2.5,
+    0.4169
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5164",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 2.5,
+  "pr": 0.3073,
+  "mh": 0.422,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.4,
+  "tmo": 0
+ },
+ "2026-12-05|4268466|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.377
+   ],
+   "Sleeper": [
+    2.5,
+    0.3978
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4268466",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.3116,
+  "mh": 0.377,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.4,
+  "tmo": 0
+ },
+ "2026-12-05|3041996|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.446
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3041996",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.278,
+  "mh": 0.446,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.4,
+  "tmo": 0
+ },
+ "2026-12-05|4697438|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.415
+   ],
+   "Sleeper": [
+    2.5,
+    0.4103
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4697438",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.3196,
+  "mh": 0.415,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.4,
+  "tmo": 0
+ },
+ "2026-12-05|4565263|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.471
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4565263",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.4787,
+  "mh": 0.471,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.4,
+  "tmo": 0
+ },
+ "2026-12-05|4697446|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.488
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4697446",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.4174,
+  "mh": 0.488,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.4,
+  "tmo": 0
+ },
+ "2026-12-05|3899949|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.591
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3899949",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.4348,
+  "mh": 0.591,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.3,
+  "tmo": 0
+ },
+ "2026-12-05|4915855|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.295
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4915855",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3877,
+  "mh": 0.295,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.3,
+  "tmo": 0
+ },
+ "2026-12-05|3648008|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.4
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3648008",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3111,
+  "mh": 0.4,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.2,
+  "tmo": 0
+ },
+ "2026-12-05|3899949|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.584
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3899949",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5179,
+  "mh": 0.584,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.2,
+  "tmo": 0
+ },
+ "2026-12-05|3114722|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.273
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3114722",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2167,
+  "mh": 0.273,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|2562629|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.326
+   ],
+   "Sleeper": [
+    0.5,
+    0.3401
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "2562629",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.265,
+  "mh": 0.326,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3114732|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.255
+   ],
+   "Sleeper": [
+    0.5,
+    0.2639
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3114732",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2828,
+  "mh": 0.255,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4319858|shots": {
+  "first": {
+   "Underdog": [
+    3.5,
+    0.416
+   ],
+   "Sleeper": [
+    3.5,
+    0.4219
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4319858",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 3.5,
+  "pr": 0.387,
+  "mh": 0.416,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|5037|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.496
+   ],
+   "Sleeper": [
+    2.5,
+    0.4818
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5037",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.4017,
+  "mh": 0.496,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4697438|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.3
+   ],
+   "Sleeper": [
+    0.5,
+    0.3186
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4697438",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2926,
+  "mh": 0.3,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3942061|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.283
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3942061",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2671,
+  "mh": 0.283,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3114755|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.401
+   ],
+   "Sleeper": [
+    0.5,
+    0.4231
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3114755",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.328,
+  "mh": 0.401,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3067951|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.331
+   ],
+   "Sleeper": [
+    0.5,
+    0.3443
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3067951",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3397,
+  "mh": 0.331,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4233555|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.405
+   ],
+   "Sleeper": [
+    0.5,
+    0.418
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4233555",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3542,
+  "mh": 0.405,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4697438|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.394
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4697438",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2463,
+  "mh": 0.394,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3899972|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.278
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3899972",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.221,
+  "mh": 0.278,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4024854|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.328
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4024854",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.377,
+  "mh": 0.328,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3988803|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.296
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3988803",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.212,
+  "mh": 0.296,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4319858|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.278
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4319858",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3454,
+  "mh": 0.278,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|5136617|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.212
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5136617",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.1655,
+  "mh": 0.212,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4781553|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.24
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4781553",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.166,
+  "mh": 0.24,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4874919|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.207
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4874919",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.234,
+  "mh": 0.207,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|2555315|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.199
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "2555315",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.1658,
+  "mh": 0.199,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|3041992|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.285
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3041992",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2984,
+  "mh": 0.285,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|4697438|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.269
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4697438",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.128,
+  "mh": 0.269,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.1,
+  "tmo": 0
+ },
+ "2026-12-05|2591155|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.43
+   ],
+   "Sleeper": [
+    2.5,
+    0.4219
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "2591155",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 2.5,
+  "pr": 0.3555,
+  "mh": 0.43,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.0,
+  "tmo": 0
+ },
+ "2026-12-05|5188599|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.482
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "5188599",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.4232,
+  "mh": 0.482,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 3.0,
+  "tmo": 0
+ },
+ "2026-12-05|3114722|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.458
+   ],
+   "Sleeper": [
+    2.5,
+    0.479
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3114722",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.4874,
+  "mh": 0.458,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|3042088|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.386
+   ],
+   "Sleeper": [
+    2.5,
+    0.413
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3042088",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.4276,
+  "mh": 0.386,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|4697395|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.476
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4697395",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.5194,
+  "mh": 0.476,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|4024854|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.462
+   ],
+   "Sleeper": [
+    2.5,
+    0.4609
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4024854",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 2.5,
+  "pr": 0.3943,
+  "mh": 0.462,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|5208|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.563
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5208",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 1.5,
+  "pr": 0.4075,
+  "mh": 0.563,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|5436|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.491
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "5436",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.4303,
+  "mh": 0.491,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|3988803|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.56
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3988803",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.4243,
+  "mh": 0.56,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|4233555|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.401
+   ],
+   "Sleeper": [
+    1.5,
+    0.6144
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "4233555",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 2.5,
+  "pr": 0.3811,
+  "mh": 0.401,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|2967072|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.401
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "2967072",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.4271,
+  "mh": 0.401,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|2562605|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.388
+   ],
+   "Sleeper": [
+    1.5,
+    0.6096
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "2562605",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 2.5,
+  "pr": 0.4417,
+  "mh": 0.388,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|2968772|shots": {
+  "first": {
+   "Underdog": [
+    2.5,
+    0.595
+   ],
+   "Sleeper": [
+    2.5,
+    0.5886
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "2968772",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 2.5,
+  "pr": 0.4769,
+  "mh": 0.595,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|3041992|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.536
+   ],
+   "Sleeper": [
+    1.5,
+    0.5487
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3041992",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.5271,
+  "mh": 0.536,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.9,
+  "tmo": 0
+ },
+ "2026-12-05|3041970|shots": {
+  "first": {
+   "Underdog": [
+    1.5,
+    0.557
+   ],
+   "Sleeper": [
+    1.5,
+    0.5663
+   ]
+  },
+  "sport": "NHL",
+  "stat": "shots",
+  "aid": "3041970",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 1.5,
+  "pr": 0.4818,
+  "mh": 0.557,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.8,
+  "tmo": 0
+ },
+ "2026-12-05|4565227|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.502
+   ],
+   "Sleeper": [
+    0.5,
+    0.4916
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4565227",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.4206,
+  "mh": 0.502,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.8,
+  "tmo": 0
+ },
+ "2026-12-05|5216860|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.347
+   ],
+   "Sleeper": [
+    0.5,
+    0.3646
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5216860",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3112,
+  "mh": 0.347,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.8,
+  "tmo": 0
+ },
+ "2026-12-05|3114722|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.4
+   ],
+   "Sleeper": [
+    0.5,
+    0.4114
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3114722",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3778,
+  "mh": 0.4,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|5080144|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.383
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "5080144",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.2094,
+  "mh": 0.383,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|5080207|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.439
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "5080207",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3491,
+  "mh": 0.439,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|2967072|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.462
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "2967072",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3691,
+  "mh": 0.462,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|4565263|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.37
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4565263",
+  "eid": "401892861",
+  "start": "2026-12-05T19:00:00Z",
+  "line": 0.5,
+  "pr": 0.3178,
+  "mh": 0.37,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|3041970|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.558
+   ],
+   "Sleeper": [
+    0.5,
+    0.5378
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3041970",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.5157,
+  "mh": 0.558,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|3041992|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.408
+   ],
+   "Sleeper": [
+    0.5,
+    0.4114
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3041992",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.4823,
+  "mh": 0.408,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|3041970|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.268
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3041970",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1823,
+  "mh": 0.268,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.7,
+  "tmo": 0
+ },
+ "2026-12-05|4565222|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.348
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4565222",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2529,
+  "mh": 0.348,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3042088|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.261
+   ],
+   "Sleeper": [
+    0.5,
+    0.2654
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3042088",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2607,
+  "mh": 0.261,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3042088|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.31
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3042088",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3242,
+  "mh": 0.31,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3114|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.234
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3114",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.0887,
+  "mh": 0.234,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4233594|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.343
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4233594",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1461,
+  "mh": 0.343,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4565236|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.311
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4565236",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.0867,
+  "mh": 0.311,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4697395|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.202
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4697395",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1764,
+  "mh": 0.202,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|2562629|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.205
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "2562629",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2076,
+  "mh": 0.205,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3124|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.231
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3124",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2317,
+  "mh": 0.231,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3648008|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.214
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3648008",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2409,
+  "mh": 0.214,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3648008|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.257
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3648008",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.1864,
+  "mh": 0.257,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5164|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.263
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5164",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.266,
+  "mh": 0.263,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4319858|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.347
+   ],
+   "Sleeper": [
+    0.5,
+    0.3514
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4319858",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2345,
+  "mh": 0.347,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4915855|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.249
+   ],
+   "Sleeper": [
+    0.5,
+    0.2537
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4915855",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2936,
+  "mh": 0.249,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5188599|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.251
+   ],
+   "Sleeper": [
+    0.5,
+    0.2586
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5188599",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3561,
+  "mh": 0.251,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5080207|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.261
+   ],
+   "Sleeper": [
+    0.5,
+    0.2592
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5080207",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2884,
+  "mh": 0.261,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4024854|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.287
+   ],
+   "Sleeper": [
+    0.5,
+    0.2894
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4024854",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1881,
+  "mh": 0.287,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4565237|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.208
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4565237",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1696,
+  "mh": 0.208,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4915349|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.267
+   ],
+   "Sleeper": [
+    0.5,
+    0.2402
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "4915349",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1558,
+  "mh": 0.267,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3899949|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.282
+   ],
+   "Sleeper": [
+    0.5,
+    0.3062
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3899949",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2168,
+  "mh": 0.282,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3042114|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.289
+   ],
+   "Sleeper": [
+    0.5,
+    0.3292
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3042114",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2305,
+  "mh": 0.289,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4319858|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.33
+   ],
+   "Sleeper": [
+    0.5,
+    0.3469
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4319858",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3963,
+  "mh": 0.33,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4874719|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.418
+   ],
+   "Sleeper": [
+    0.5,
+    0.4247
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4874719",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.2362,
+  "mh": 0.418,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3899949|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.423
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3899949",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3681,
+  "mh": 0.423,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4697385|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.386
+   ],
+   "Sleeper": [
+    0.5,
+    0.4325
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4697385",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3753,
+  "mh": 0.386,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4063433|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.396
+   ],
+   "Sleeper": [
+    0.5,
+    0.3935
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4063433",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2868,
+  "mh": 0.396,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4697446|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.343
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4697446",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.3524,
+  "mh": 0.343,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5188599|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.328
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5188599",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1687,
+  "mh": 0.328,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5080207|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.266
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "5080207",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1573,
+  "mh": 0.266,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5188599|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.209
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5188599",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1104,
+  "mh": 0.209,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3899978|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.23
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3899978",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.1435,
+  "mh": 0.23,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4268466|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.301
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4268466",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3031,
+  "mh": 0.301,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|5080230|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.342
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5080230",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1781,
+  "mh": 0.342,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4063433|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.275
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4063433",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1688,
+  "mh": 0.275,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4565227|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.293
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4565227",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1687,
+  "mh": 0.293,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4233555|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.245
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4233555",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.236,
+  "mh": 0.245,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3899949|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.277
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3899949",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3282,
+  "mh": 0.277,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4697385|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.267
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4697385",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2582,
+  "mh": 0.267,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|4874719|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.239
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "4874719",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.1259,
+  "mh": 0.239,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.6,
+  "tmo": 0
+ },
+ "2026-12-05|3852|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.266
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3852",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3921,
+  "mh": 0.266,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.5,
+  "tmo": 0
+ },
+ "2026-12-05|3120307|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.494
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "3120307",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3843,
+  "mh": 0.494,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.4,
+  "tmo": 0
+ },
+ "2026-12-05|3852|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.207
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3852",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3309,
+  "mh": 0.207,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.2,
+  "tmo": 0
+ },
+ "2026-12-05|3041970|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.243
+   ],
+   "Sleeper": [
+    0.5,
+    0.2417
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "3041970",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2022,
+  "mh": 0.243,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.2,
+  "tmo": 0
+ },
+ "2026-12-05|3041970|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.433
+   ],
+   "Sleeper": [
+    0.5,
+    0.4247
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3041970",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.3627,
+  "mh": 0.433,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.2,
+  "tmo": 0
+ },
+ "2026-12-05|2591155|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.216
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "2591155",
+  "eid": "401892862",
+  "start": "2026-12-05T20:00:00Z",
+  "line": 0.5,
+  "pr": 0.1843,
+  "mh": 0.216,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.2,
+  "tmo": 0
+ },
+ "2026-12-05|3120307|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.332
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "3120307",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2906,
+  "mh": 0.332,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.1,
+  "tmo": 0
+ },
+ "2026-12-05|3114755|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.271
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "3114755",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1165,
+  "mh": 0.271,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.1,
+  "tmo": 0
+ },
+ "2026-12-05|4233575|points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.451
+   ]
+  },
+  "sport": "NHL",
+  "stat": "points",
+  "aid": "4233575",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.4115,
+  "mh": 0.451,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 2.0,
+  "tmo": 0
+ },
+ "2026-12-05|4233575|assists": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.311
+   ]
+  },
+  "sport": "NHL",
+  "stat": "assists",
+  "aid": "4233575",
+  "eid": "401892859",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.193,
+  "mh": 0.311,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 1.9,
+  "tmo": 0
+ },
+ "2026-12-05|5216860|goals": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.283
+   ],
+   "Sleeper": [
+    0.5,
+    0.2894
+   ]
+  },
+  "sport": "NHL",
+  "stat": "goals",
+  "aid": "5216860",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.2235,
+  "mh": 0.283,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 1.8,
+  "tmo": 0
+ },
+ "2026-12-05|5216860|power_play_points": {
+  "first": {
+   "Underdog": [
+    0.5,
+    0.278
+   ]
+  },
+  "sport": "NHL",
+  "stat": "power_play_points",
+  "aid": "5216860",
+  "eid": "401892860",
+  "start": "2026-12-05T18:00:00Z",
+  "line": 0.5,
+  "pr": 0.1819,
+  "mh": 0.278,
+  "call": "PASS",
+  "side": "higher",
+  "edge": 0.0,
+  "bk": null,
+  "conf": 1.8,
   "tmo": 0
  }
 }
