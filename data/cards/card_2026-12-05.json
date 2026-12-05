@@ -502,8 +502,8 @@
     "home_line": -3.0,
     "home_line_open": -3.0,
     "spread_odds": [
-     -112,
-     -108
+     -110,
+     -110
     ],
     "total": 58.5,
     "total_open": 56.5,
@@ -581,7 +581,7 @@
     "gap_b": -2.5,
     "gap_min": 2.5,
     "pick": "Wake Forest Demon Deacons +3",
-    "price": -112,
+    "price": -110,
     "side": "away",
     "fair_line": 2.0,
     "playable_to": null,
@@ -639,7 +639,7 @@
      -111,
      -109
     ],
-    "total": 206.5,
+    "total": 207.5,
     "total_open": 212.5,
     "home_ml": 181,
     "away_ml": -218,
@@ -762,8 +762,8 @@
      "situational": 0.5,
      "our history": 0.15
     },
-    "total_gap": 9.0,
-    "total_lean": "Over 206.5 (season scoring says 215.5) - WATCH only, totals have no past-games test yet",
+    "total_gap": 8.0,
+    "total_lean": "Over 207.5 (season scoring says 215.5) - WATCH only, totals have no past-games test yet",
     "stake": 0
    },
    {
@@ -950,6 +950,125 @@
   "sport": "CBB",
   "games": [
    {
+    "id": "401929041",
+    "sport": "CBB",
+    "game": "Omaha Mavericks @ Lindenwood Lions",
+    "home": "Lindenwood Lions",
+    "away": "Omaha Mavericks",
+    "time": "Sat 1:00 PM CT",
+    "start": "2026-12-05T19:00Z",
+    "book": "Draft Kings",
+    "line": "OMA -1.5",
+    "home_line": 1.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     101,
+     -122
+    ],
+    "total": 149.5,
+    "total_open": 144.5,
+    "home_ml": -108,
+    "away_ml": -112,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 8.2,
+    "model_b": 5.8,
+    "games_played": [
+     10,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "5-5",
+     "3-6"
+    ],
+    "venue": "Hyland Arena",
+    "tv": "ESPN+, Summit League Network",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Deke Thompson",
+      "Grant Stubblefield",
+      "Isaac Ondekane"
+     ],
+     [
+      "Marsai Mason",
+      "Shamiere Green",
+      "Xavier Spencer"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     5
+    ],
+    "form5": [
+     -0.4,
+     -0.8
+    ],
+    "decision": "PAPER",
+    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Mavericks 4 day(s), Lions 5 day(s)",
+     "Line moved 3 pts toward Omaha Mavericks since open (-1.5 to +1.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Line moves past -1.3",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 146.9,
+    "gap_a": 9.7,
+    "gap_b": 7.3,
+    "gap_min": 7.3,
+    "pick": "Lindenwood Lions +1.5",
+    "price": -122,
+    "side": "home",
+    "fair_line": -7.0,
+    "playable_to": -1.3,
+    "sim_cover": 0.781,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 7.1,
+    "components": {
+     "efficiency": 0.81,
+     "veto": 1.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": -2.6,
+    "stake": 0
+   },
+   {
     "id": "401929278",
     "sport": "CBB",
     "game": "La Salle Explorers @ Drexel Dragons",
@@ -1034,7 +1153,7 @@
     "side": "home",
     "fair_line": -4.2,
     "playable_to": 0.3,
-    "sim_cover": 0.697,
+    "sim_cover": 0.698,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -1070,124 +1189,6 @@
     "locked": true
    },
    {
-    "id": "401911709",
-    "sport": "CBB",
-    "game": "Tennessee State Tigers @ Florida A&M Rattlers",
-    "home": "Florida A&M Rattlers",
-    "away": "Tennessee State Tigers",
-    "time": "Sat 5:00 PM CT",
-    "start": "2026-12-05T23:00Z",
-    "book": "Draft Kings",
-    "line": "TNST -19.5",
-    "home_line": 19.5,
-    "home_line_open": 16.5,
-    "spread_odds": [
-     -103,
-     -118
-    ],
-    "total": 150.5,
-    "total_open": 149.5,
-    "home_ml": 1300,
-    "away_ml": -2800,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -14.7,
-    "model_b": -13.8,
-    "games_played": [
-     7,
-     9
-    ],
-    "neutral": true,
-    "records": [
-     "3-4",
-     "0-9"
-    ],
-    "venue": "CareFirst Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Aaron Bradshaw",
-      "Ty-Laur Johnson"
-     ],
-     [
-      "Ben Ndour",
-      "Daisean Williford",
-      "Jaden Kempson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     1
-    ],
-    "form5": [
-     -1.6,
-     -20.4
-    ],
-    "decision": "PAPER",
-    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
-    "flags": [],
-    "factors": [
-     "Rest: Tigers 1 day(s), Rattlers 1 day(s)",
-     "Line moved 3 pts toward Tennessee State Tigers since open (+16.5 to +19.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -20.4 a game, theirs -1.6)"
-    ],
-    "invalidation": [
-     "Line moves past +19.2",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 154.8,
-    "gap_a": 4.8,
-    "gap_b": 5.7,
-    "gap_min": 4.8,
-    "pick": "Florida A&M Rattlers +19.5",
-    "price": -118,
-    "side": "home",
-    "fair_line": 14.2,
-    "playable_to": 19.2,
-    "sim_cover": 0.684,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 7.0,
-    "components": {
-     "efficiency": 0.54,
-     "veto": 1.5,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 4.3,
-    "stake": 0
-   },
-   {
     "id": "401909557",
     "sport": "CBB",
     "game": "UMass Lowell River Hawks @ Boston College Eagles",
@@ -1200,8 +1201,8 @@
     "home_line": -17.5,
     "home_line_open": -17.5,
     "spread_odds": [
-     -108,
-     -112
+     -116,
+     -105
     ],
     "total": 133.5,
     "total_open": 131.5,
@@ -1209,7 +1210,7 @@
     "away_ml": 1200,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 10.9,
+    "model_a": 10.8,
     "model_b": 6.9,
     "games_played": [
      10,
@@ -1259,19 +1260,19 @@
     ],
     "against": [],
     "invalidation": [
-     "Line moves past +15.4",
+     "Line moves past +15.3",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 136.6,
-    "gap_a": -6.6,
+    "gap_a": -6.7,
     "gap_b": -10.6,
-    "gap_min": 6.6,
+    "gap_min": 6.7,
     "pick": "UMass Lowell River Hawks +17.5",
-    "price": -108,
+    "price": -116,
     "side": "away",
     "fair_line": 8.9,
-    "playable_to": 15.4,
-    "sim_cover": 0.782,
+    "playable_to": 15.3,
+    "sim_cover": 0.783,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -1290,7 +1291,7 @@
     "veto": false,
     "conf": 7.0,
     "components": {
-     "efficiency": 0.73,
+     "efficiency": 0.74,
      "veto": 1.0,
      "models": 1.5,
      "starters": 1.5,
@@ -1316,16 +1317,16 @@
     "home_line": -1.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -103,
-     -118
+     -112,
+     -108
     ],
     "total": 142.5,
     "total_open": 140.5,
-    "home_ml": -130,
-    "away_ml": 110,
+    "home_ml": -125,
+    "away_ml": 105,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 6.9,
+    "model_a": 6.8,
     "model_b": 8.0,
     "games_played": [
      11,
@@ -1376,19 +1377,19 @@
     ],
     "against": [],
     "invalidation": [
-     "Line moves past -2.4",
+     "Line moves past -2.3",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 147.6,
-    "gap_a": 5.4,
+    "gap_a": 5.3,
     "gap_b": 6.5,
-    "gap_min": 5.4,
+    "gap_min": 5.3,
     "pick": "North Carolina Central Eagles -1.5",
-    "price": -118,
+    "price": -108,
     "side": "home",
     "fair_line": -7.4,
-    "playable_to": -2.4,
-    "sim_cover": 0.705,
+    "playable_to": -2.3,
+    "sim_cover": 0.704,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -1407,7 +1408,7 @@
     "veto": false,
     "conf": 6.9,
     "components": {
-     "efficiency": 0.6,
+     "efficiency": 0.59,
      "veto": 1.5,
      "models": 1.5,
      "starters": 1.5,
@@ -1506,7 +1507,7 @@
     "side": "away",
     "fair_line": 4.1,
     "playable_to": 9.6,
-    "sim_cover": 0.72,
+    "sim_cover": 0.719,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -1660,51 +1661,52 @@
     "locked": true
    },
    {
-    "id": "401909754",
+    "id": "401922033",
     "sport": "CBB",
-    "game": "Memphis Tigers @ Baylor Bears",
-    "home": "Baylor Bears",
-    "away": "Memphis Tigers",
-    "time": "Sat 11:00 AM CT",
-    "start": "2026-12-05T17:00Z",
+    "game": "Montana Grizzlies @ Utah State Aggies",
+    "home": "Utah State Aggies",
+    "away": "Montana Grizzlies",
+    "time": "Sat 5:30 PM CT",
+    "start": "2026-12-05T23:30Z",
     "book": "Draft Kings",
-    "line": "BAY -10.5",
-    "home_line": -10.5,
-    "home_line_open": -10.5,
+    "line": "USU -25.5",
+    "home_line": -25.5,
+    "home_line_open": -25.5,
     "spread_odds": [
-     -115,
-     -105
+     -105,
+     -115
     ],
-    "total": 158.5,
-    "total_open": 158.5,
-    "home_ml": -575,
-    "away_ml": 425,
+    "total": 151.5,
+    "total_open": 152.5,
+    "home_ml": -10000,
+    "away_ml": 3000,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 8.3,
-    "model_b": 3.7,
+    "model_a": 19.9,
+    "model_b": 16.0,
     "games_played": [
-     9,
+     8,
      8
     ],
     "neutral": false,
     "records": [
-     "7-2",
-     "5-3"
+     "4-4",
+     "7-1"
     ],
-    "venue": "Foster Pavilion",
-    "tv": "ESPN2",
+    "venue": "Dee Glen Smith Spectrum",
+    "tv": "CW",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Jayden Reid",
-      "Julius Thedford"
+      "Clayton Mpiana",
+      "Jordan Clark",
+      "LoLo Rudolph"
      ],
      [
-      "Dylan Mingo",
-      "Kayden Mingo"
+      "Dallin Hall",
+      "Mason Falslev"
      ]
     ],
     "goalies": [
@@ -1712,35 +1714,39 @@
      null
     ],
     "rest": [
-     3,
-     8
+     2,
+     6
     ],
     "form5": [
-     10.8,
-     1.0
+     2.0,
+     17.6
     ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
+    "decision": "PAPER",
+    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.5 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
     "factors": [
-     "Rest: Tigers 3 day(s), Bears 8 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +10.8 a game, theirs +1.0)"
+     "Rest: Grizzlies 2 day(s), Aggies 6 day(s)",
+     "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Last 5 games point the other way (our side +2.0 a game, theirs +17.6)"
+    ],
     "invalidation": [
+     "Line moves past +24.4",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 155.4,
-    "gap_a": -2.2,
-    "gap_b": -6.8,
-    "gap_min": 6.8,
-    "pick": "Memphis Tigers +10.5",
-    "price": -115,
+    "total_model": 152.4,
+    "gap_a": -5.6,
+    "gap_b": -9.5,
+    "gap_min": 5.6,
+    "pick": "Montana Grizzlies +25.5",
+    "price": -105,
     "side": "away",
-    "fair_line": 6.0,
-    "playable_to": null,
-    "sim_cover": 0.658,
+    "fair_line": 17.9,
+    "playable_to": 24.4,
+    "sim_cover": 0.754,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -1754,22 +1760,23 @@
      "n": 464,
      "win": 0.515
     },
-    "models_agree": false,
-    "one_model": true,
+    "models_agree": true,
+    "one_model": false,
     "veto": false,
     "conf": 6.5,
     "components": {
-     "efficiency": 0.75,
-     "veto": 1.5,
-     "models": 0.5,
+     "efficiency": 0.62,
+     "veto": 1.0,
+     "models": 1.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": -3.1
+    "total_gap": 0.9,
+    "stake": 0
    },
    {
     "id": "401911040",
@@ -1855,7 +1862,7 @@
     "side": "away",
     "fair_line": -3.7,
     "playable_to": null,
-    "sim_cover": 0.682,
+    "sim_cover": 0.681,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -1966,9 +1973,9 @@
     "pick": "North Dakota Fighting Hawks +12.5",
     "price": -116,
     "side": "away",
-    "fair_line": 8.4,
+    "fair_line": 8.3,
     "playable_to": null,
-    "sim_cover": 0.646,
+    "sim_cover": 0.647,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -2021,7 +2028,7 @@
     "away_ml": 425,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 11.6,
+    "model_a": 11.7,
     "model_b": 4.1,
     "games_played": [
      8,
@@ -2074,13 +2081,13 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 146.2,
-    "gap_a": 1.1,
+    "gap_a": 1.2,
     "gap_b": -6.4,
     "gap_min": 6.4,
     "pick": "Saint Joseph's Hawks +10.5",
     "price": -111,
     "side": "away",
-    "fair_line": 7.8,
+    "fair_line": 7.9,
     "playable_to": null,
     "sim_cover": 0.595,
     "history": {
@@ -2242,8 +2249,8 @@
     "home_line": 9.5,
     "home_line_open": 9.5,
     "spread_odds": [
-     -105,
-     -115
+     -110,
+     -110
     ],
     "total": 159.5,
     "total_open": 158.5,
@@ -2310,11 +2317,11 @@
     "gap_b": 12.1,
     "gap_min": 12.1,
     "pick": "Gardner-Webb Runnin' Bulldogs +9.5",
-    "price": -115,
+    "price": -110,
     "side": "home",
     "fair_line": 1.5,
     "playable_to": null,
-    "sim_cover": 0.768,
+    "sim_cover": 0.767,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -2429,9 +2436,9 @@
     "pick": "IU Indianapolis Jaguars +1.5",
     "price": -129,
     "side": "home",
-    "fair_line": -6.9,
+    "fair_line": -7.0,
     "playable_to": null,
-    "sim_cover": 0.779,
+    "sim_cover": 0.78,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -2545,7 +2552,7 @@
     "side": "home",
     "fair_line": -1.2,
     "playable_to": null,
-    "sim_cover": 0.596,
+    "sim_cover": 0.597,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -2590,8 +2597,8 @@
     "home_line": -10.5,
     "home_line_open": -8.5,
     "spread_odds": [
-     -106,
-     -115
+     -105,
+     -116
     ],
     "total": 142.5,
     "total_open": 142.5,
@@ -2659,7 +2666,7 @@
     "gap_b": -9.6,
     "gap_min": 9.6,
     "pick": "Houston Christian Huskies +10.5",
-    "price": -106,
+    "price": -105,
     "side": "away",
     "fair_line": 4.9,
     "playable_to": null,
@@ -2717,7 +2724,7 @@
     "away_ml": -238,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -4.5,
+    "model_a": -4.6,
     "model_b": 2.9,
     "games_played": [
      9,
@@ -2771,7 +2778,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 142.3,
-    "gap_a": 1.0,
+    "gap_a": 0.9,
     "gap_b": 8.4,
     "gap_min": 8.4,
     "pick": "Rhode Island Rams +5.5",
@@ -2779,7 +2786,7 @@
     "side": "home",
     "fair_line": 0.8,
     "playable_to": null,
-    "sim_cover": 0.666,
+    "sim_cover": 0.665,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -2948,7 +2955,7 @@
     "away_ml": -130,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -0.2,
+    "model_a": 0.1,
     "model_b": 4.7,
     "games_played": [
      9,
@@ -3003,15 +3010,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 152.3,
-    "gap_a": 1.3,
+    "gap_a": 1.6,
     "gap_b": 6.2,
     "gap_min": 6.2,
     "pick": "Northern Colorado Bears +1.5",
     "price": -101,
     "side": "home",
-    "fair_line": -2.2,
+    "fair_line": -2.4,
     "playable_to": null,
-    "sim_cover": 0.633,
+    "sim_cover": 0.639,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -3060,11 +3067,11 @@
     ],
     "total": 143.5,
     "total_open": 144.5,
-    "home_ml": -380,
-    "away_ml": 300,
+    "home_ml": -410,
+    "away_ml": 320,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 8.3,
+    "model_a": 7.8,
     "model_b": 1.1,
     "games_played": [
      12,
@@ -3119,15 +3126,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 146.4,
-    "gap_a": -0.2,
+    "gap_a": -0.7,
     "gap_b": -7.4,
     "gap_min": 7.4,
     "pick": "South Dakota Coyotes +8.5",
     "price": -108,
     "side": "away",
-    "fair_line": 4.7,
+    "fair_line": 4.5,
     "playable_to": null,
-    "sim_cover": 0.635,
+    "sim_cover": 0.643,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -3159,53 +3166,51 @@
     "total_gap": 2.9
    },
    {
-    "id": "401929041",
+    "id": "401909754",
     "sport": "CBB",
-    "game": "Omaha Mavericks @ Lindenwood Lions",
-    "home": "Lindenwood Lions",
-    "away": "Omaha Mavericks",
-    "time": "Sat 1:00 PM CT",
-    "start": "2026-12-05T19:00Z",
+    "game": "Memphis Tigers @ Baylor Bears",
+    "home": "Baylor Bears",
+    "away": "Memphis Tigers",
+    "time": "Sat 11:00 AM CT",
+    "start": "2026-12-05T17:00Z",
     "book": "Draft Kings",
-    "line": "LIN -1.5",
-    "home_line": -1.5,
-    "home_line_open": -1.5,
+    "line": "BAY -9.5",
+    "home_line": -9.5,
+    "home_line_open": -10.5,
     "spread_odds": [
-     -121,
-     100
+     -103,
+     -117
     ],
-    "total": 149.5,
-    "total_open": 144.5,
-    "home_ml": -118,
-    "away_ml": -102,
+    "total": 157.5,
+    "total_open": 158.5,
+    "home_ml": -550,
+    "away_ml": 410,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 8.4,
-    "model_b": 5.8,
+    "model_a": 8.3,
+    "model_b": 3.7,
     "games_played": [
-     10,
-     9
+     9,
+     8
     ],
     "neutral": false,
     "records": [
-     "5-5",
-     "3-6"
+     "7-2",
+     "5-3"
     ],
-    "venue": "Hyland Arena",
-    "tv": "ESPN+, Summit League Network",
+    "venue": "Foster Pavilion",
+    "tv": "ESPN2",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Deke Thompson",
-      "Grant Stubblefield",
-      "Isaac Ondekane"
+      "Jayden Reid",
+      "Julius Thedford"
      ],
      [
-      "Marsai Mason",
-      "Shamiere Green",
-      "Xavier Spencer"
+      "Dylan Mingo",
+      "Kayden Mingo"
      ]
     ],
     "goalies": [
@@ -3213,40 +3218,44 @@
      null
     ],
     "rest": [
-     4,
-     5
+     3,
+     8
     ],
     "form5": [
-     -0.4,
-     -0.8
+     10.8,
+     1.0
     ],
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [],
     "factors": [
-     "Rest: Mavericks 4 day(s), Lions 5 day(s)",
-     "Indoors - weather does not matter"
+     "Rest: Tigers 3 day(s), Bears 8 day(s)",
+     "Line moved 1 pts toward Memphis Tigers since open (-10.5 to -9.5 home)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +10.8 a game, theirs +1.0)"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 146.9,
-    "gap_a": 6.9,
-    "gap_b": 4.3,
-    "gap_min": 6.9,
-    "pick": "Lindenwood Lions -1.5",
-    "price": 100,
-    "side": "home",
-    "fair_line": -7.1,
+    "total_model": 155.4,
+    "gap_a": -1.2,
+    "gap_b": -5.8,
+    "gap_min": 5.8,
+    "pick": "Memphis Tigers +9.5",
+    "price": -103,
+    "side": "away",
+    "fair_line": 6.0,
     "playable_to": null,
-    "sim_cover": 0.694,
+    "sim_cover": 0.625,
     "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -3259,17 +3268,17 @@
     "veto": false,
     "conf": 6.0,
     "components": {
-     "efficiency": 0.76,
+     "efficiency": 0.64,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": -0.22
+     "our history": 0.26
     },
-    "total_gap": -2.6
+    "total_gap": -2.1
    },
    {
     "id": "401926759",
@@ -3352,7 +3361,7 @@
     "side": "home",
     "fair_line": -5.2,
     "playable_to": null,
-    "sim_cover": 0.631,
+    "sim_cover": 0.63,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -3399,13 +3408,13 @@
      -105,
      -115
     ],
-    "total": 145.5,
+    "total": 143.5,
     "total_open": 144.5,
     "home_ml": 140,
     "away_ml": -166,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -2.2,
+    "model_a": -2.3,
     "model_b": 1.7,
     "games_played": [
      8,
@@ -3457,7 +3466,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 158.2,
-    "gap_a": 1.3,
+    "gap_a": 1.2,
     "gap_b": 5.2,
     "gap_min": 5.2,
     "pick": "Morehead State Eagles +3.5",
@@ -3465,7 +3474,7 @@
     "side": "home",
     "fair_line": 0.3,
     "playable_to": null,
-    "sim_cover": 0.616,
+    "sim_cover": 0.614,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -3494,8 +3503,8 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 12.7,
-    "total_lean": "Over 145.5 (season scoring says 158.2) - WATCH only, totals have no past-games test yet"
+    "total_gap": 14.7,
+    "total_lean": "Over 143.5 (season scoring says 158.2) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920908",
@@ -3519,7 +3528,7 @@
     "away_ml": -125,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 0.9,
+    "model_a": 0.8,
     "model_b": 5.6,
     "games_played": [
      10,
@@ -3573,15 +3582,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 141.6,
-    "gap_a": 2.4,
+    "gap_a": 2.3,
     "gap_b": 7.1,
     "gap_min": 7.1,
     "pick": "Delaware Blue Hens +1.5",
     "price": -110,
     "side": "home",
-    "fair_line": -3.3,
+    "fair_line": -3.2,
     "playable_to": null,
-    "sim_cover": 0.667,
+    "sim_cover": 0.666,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -3634,7 +3643,7 @@
     "away_ml": -325,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -4.2,
+    "model_a": -4.3,
     "model_b": -2.1,
     "games_played": [
      10,
@@ -3687,7 +3696,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 154.9,
-    "gap_a": 3.3,
+    "gap_a": 3.2,
     "gap_b": 5.4,
     "gap_min": 5.4,
     "pick": "UNC Greensboro Spartans +7.5",
@@ -3695,7 +3704,7 @@
     "side": "home",
     "fair_line": 3.2,
     "playable_to": null,
-    "sim_cover": 0.653,
+    "sim_cover": 0.652,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -3727,51 +3736,53 @@
     "total_gap": 3.4
    },
    {
-    "id": "401911043",
+    "id": "401924899",
     "sport": "CBB",
-    "game": "Ohio Bobcats @ Central Michigan Chippewas",
-    "home": "Central Michigan Chippewas",
-    "away": "Ohio Bobcats",
-    "time": "Sat 2:00 PM CT",
-    "start": "2026-12-05T20:00Z",
+    "game": "New Mexico State Aggies @ New Mexico Lobos",
+    "home": "New Mexico Lobos",
+    "away": "New Mexico State Aggies",
+    "time": "Sat 1:15 PM CT",
+    "start": "2026-12-05T19:15Z",
     "book": "Draft Kings",
-    "line": "OHIO -1.5",
-    "home_line": 1.5,
-    "home_line_open": 1.5,
+    "line": "UNM -19.5",
+    "home_line": -19.5,
+    "home_line_open": -18.5,
     "spread_odds": [
-     -121,
-     100
+     -117,
+     -103
     ],
-    "total": 160.5,
-    "total_open": 159.5,
-    "home_ml": 110,
-    "away_ml": -130,
+    "total": 149.5,
+    "total_open": 147.5,
+    "home_ml": -3200,
+    "away_ml": 1400,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 0.0,
-    "model_b": 3.9,
+    "model_a": 16.7,
+    "model_b": 14.3,
     "games_played": [
-     7,
-     8
+     8,
+     7
     ],
     "neutral": false,
     "records": [
-     "4-3",
-     "4-4"
+     "2-6",
+     "5-2"
     ],
-    "venue": "McGuirk Arena",
-    "tv": "ESPN+",
+    "venue": "The Pit",
+    "tv": "CW",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Dusan Makitan",
-      "Jackson Paveletzke"
+      "Gabe Pickens",
+      "Jae'Coby Osborne",
+      "Jermaine Washington"
      ],
      [
-      "Keenan Garner",
-      "Phat Phat Brooks"
+      "Chris Howell",
+      "Hudson Mayes",
+      "Jake Hall"
      ]
     ],
     "goalies": [
@@ -3779,36 +3790,38 @@
      null
     ],
     "rest": [
-     3,
-     3
+     7,
+     6
     ],
     "form5": [
-     -2.8,
-     -12.8
+     -4.4,
+     4.8
     ],
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [],
     "factors": [
-     "Rest: Bobcats 3 day(s), Chippewas 3 day(s)",
-     "Indoors - weather does not matter"
+     "Rest: Aggies 7 day(s), Lobos 6 day(s)",
+     "Line moved 1 pts toward New Mexico Lobos since open (-18.5 to -19.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
-     "Last 5 games point the other way (our side -12.8 a game, theirs -2.8)"
+     "Last 5 games point the other way (our side -4.4 a game, theirs +4.8)"
     ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 156.7,
-    "gap_a": 1.5,
-    "gap_b": 5.4,
-    "gap_min": 5.4,
-    "pick": "Central Michigan Chippewas +1.5",
-    "price": 100,
-    "side": "home",
-    "fair_line": -2.0,
+    "total_model": 151.8,
+    "gap_a": -2.8,
+    "gap_b": -5.2,
+    "gap_min": 5.2,
+    "pick": "New Mexico State Aggies +19.5",
+    "price": -117,
+    "side": "away",
+    "fair_line": 15.5,
     "playable_to": null,
-    "sim_cover": 0.624,
+    "sim_cover": 0.641,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -3827,7 +3840,7 @@
     "veto": false,
     "conf": 6.0,
     "components": {
-     "efficiency": 0.6,
+     "efficiency": 0.58,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
@@ -3837,7 +3850,123 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": -3.8
+    "total_gap": 2.3
+   },
+   {
+    "id": "401928362",
+    "sport": "CBB",
+    "game": "Southern Jaguars @ Fresno State Bulldogs",
+    "home": "Fresno State Bulldogs",
+    "away": "Southern Jaguars",
+    "time": "Sat 1:30 PM CT",
+    "start": "2026-12-05T19:30Z",
+    "book": "Draft Kings",
+    "line": "FRES -12.5",
+    "home_line": -12.5,
+    "home_line_open": -10.5,
+    "spread_odds": [
+     -110,
+     -110
+    ],
+    "total": 156.5,
+    "total_open": 151.5,
+    "home_ml": -700,
+    "away_ml": 500,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 7.7,
+    "model_b": 8.6,
+    "games_played": [
+     9,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "2-7",
+     "6-3"
+    ],
+    "venue": "Save Mart Center",
+    "tv": "USA Net",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Daniel Dormu",
+      "R'Chaun King"
+     ],
+     [
+      "Bradey Henige",
+      "Roger Fabrega Urpina",
+      "Ross Candelino"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     3
+    ],
+    "form5": [
+     -5.8,
+     0.6
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Jaguars 4 day(s), Bulldogs 3 day(s)",
+     "Line moved 2 pts toward Fresno State Bulldogs since open (-10.5 to -12.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -5.8 a game, theirs +0.6)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 160.1,
+    "gap_a": -4.8,
+    "gap_b": -3.9,
+    "gap_min": 4.8,
+    "pick": "Southern Jaguars +12.5",
+    "price": -110,
+    "side": "away",
+    "fair_line": 8.1,
+    "playable_to": null,
+    "sim_cover": 0.655,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.0,
+    "components": {
+     "efficiency": 0.54,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 3.6
    },
    {
     "id": "401911042",
@@ -3955,53 +4084,52 @@
     "total_gap": -3.4
    },
    {
-    "id": "401913425",
+    "id": "401911709",
     "sport": "CBB",
-    "game": "Weber State Wildcats @ Southern Utah Thunderbirds",
-    "home": "Southern Utah Thunderbirds",
-    "away": "Weber State Wildcats",
-    "time": "Sat 7:30 PM CT",
-    "start": "2026-12-06T01:30Z",
+    "game": "Tennessee State Tigers @ Florida A&M Rattlers",
+    "home": "Florida A&M Rattlers",
+    "away": "Tennessee State Tigers",
+    "time": "Sat 5:00 PM CT",
+    "start": "2026-12-05T23:00Z",
     "book": "Draft Kings",
-    "line": "SUU -3.5",
-    "home_line": -3.5,
-    "home_line_open": -3.5,
+    "line": "TNST -19.5",
+    "home_line": 19.5,
+    "home_line_open": 16.5,
     "spread_odds": [
-     -115,
-     -105
+     -103,
+     -118
     ],
-    "total": 161.5,
-    "total_open": 161.5,
-    "home_ml": -162,
-    "away_ml": 136,
+    "total": 150.5,
+    "total_open": 149.5,
+    "home_ml": 1300,
+    "away_ml": -2800,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 9.7,
-    "model_b": 7.6,
+    "model_a": -15.3,
+    "model_b": -13.8,
     "games_played": [
-     9,
-     10
+     7,
+     9
     ],
-    "neutral": false,
+    "neutral": true,
     "records": [
-     "2-7",
-     "3-7"
+     "3-4",
+     "0-9"
     ],
-    "venue": "America First Event Center",
+    "venue": "CareFirst Arena",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Augustine Ekwe",
-      "Dylan Warlick",
-      "Gavin Lowe"
+      "Aaron Bradshaw",
+      "Ty-Laur Johnson"
      ],
      [
-      "Anthony Breland",
-      "JaJuan Nicholls",
-      "Rashaad Davis"
+      "Ben Ndour",
+      "Daisean Williford",
+      "Jaden Kempson"
      ]
     ],
     "goalies": [
@@ -4009,40 +4137,44 @@
      null
     ],
     "rest": [
-     2,
-     2
+     1,
+     1
     ],
     "form5": [
-     -13.0,
-     -11.6
+     -1.6,
+     -20.4
     ],
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [],
     "factors": [
-     "Rest: Wildcats 2 day(s), Thunderbirds 2 day(s)",
-     "Indoors - weather does not matter"
+     "Rest: Tigers 1 day(s), Rattlers 1 day(s)",
+     "Line moved 3 pts toward Tennessee State Tigers since open (+16.5 to +19.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
-    "against": [],
+    "against": [
+     "Last 5 games point the other way (our side -20.4 a game, theirs -1.6)"
+    ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 164.8,
-    "gap_a": 6.2,
-    "gap_b": 4.1,
-    "gap_min": 6.2,
-    "pick": "Southern Utah Thunderbirds -3.5",
-    "price": -105,
+    "total_model": 154.8,
+    "gap_a": 4.2,
+    "gap_b": 5.7,
+    "gap_min": 5.7,
+    "pick": "Florida A&M Rattlers +19.5",
+    "price": -118,
     "side": "home",
-    "fair_line": -8.6,
+    "fair_line": 14.6,
     "playable_to": null,
-    "sim_cover": 0.68,
+    "sim_cover": 0.673,
     "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -4055,17 +4187,17 @@
     "veto": false,
     "conf": 6.0,
     "components": {
-     "efficiency": 0.69,
+     "efficiency": 0.63,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": -0.22
+     "our history": 0.26
     },
-    "total_gap": 3.3
+    "total_gap": 4.3
    },
    {
     "id": "401911820",
@@ -4206,7 +4338,7 @@
     "away_ml": -1000,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -13.8,
+    "model_a": -13.9,
     "model_b": -8.7,
     "games_played": [
      9,
@@ -4261,7 +4393,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 149.5,
-    "gap_a": -0.3,
+    "gap_a": -0.4,
     "gap_b": 4.8,
     "gap_min": 4.8,
     "pick": "Chicago State Cougars +13.5",
@@ -4269,7 +4401,7 @@
     "side": "home",
     "fair_line": 11.3,
     "playable_to": null,
-    "sim_cover": 0.58,
+    "sim_cover": 0.579,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -4300,122 +4432,6 @@
     },
     "total_gap": 11.0,
     "total_lean": "Over 138.5 (season scoring says 149.5) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401928362",
-    "sport": "CBB",
-    "game": "Southern Jaguars @ Fresno State Bulldogs",
-    "home": "Fresno State Bulldogs",
-    "away": "Southern Jaguars",
-    "time": "Sat 1:30 PM CT",
-    "start": "2026-12-05T19:30Z",
-    "book": "Draft Kings",
-    "line": "FRES -12.5",
-    "home_line": -12.5,
-    "home_line_open": -10.5,
-    "spread_odds": [
-     -116,
-     -105
-    ],
-    "total": 156.5,
-    "total_open": 151.5,
-    "home_ml": -700,
-    "away_ml": 500,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 7.7,
-    "model_b": 8.6,
-    "games_played": [
-     9,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "2-7",
-     "6-3"
-    ],
-    "venue": "Save Mart Center",
-    "tv": "USA Net",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Daniel Dormu",
-      "R'Chaun King"
-     ],
-     [
-      "Bradey Henige",
-      "Roger Fabrega Urpina",
-      "Ross Candelino"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     -5.8,
-     0.6
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Jaguars 4 day(s), Bulldogs 3 day(s)",
-     "Line moved 2 pts toward Fresno State Bulldogs since open (-10.5 to -12.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -5.8 a game, theirs +0.6)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 160.1,
-    "gap_a": -4.8,
-    "gap_b": -3.9,
-    "gap_min": 4.8,
-    "pick": "Southern Jaguars +12.5",
-    "price": -116,
-    "side": "away",
-    "fair_line": 8.1,
-    "playable_to": null,
-    "sim_cover": 0.654,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.9,
-    "components": {
-     "efficiency": 0.53,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 3.6
    },
    {
     "id": "401909711",
@@ -4501,7 +4517,7 @@
     "side": "away",
     "fair_line": 16.9,
     "playable_to": null,
-    "sim_cover": 0.695,
+    "sim_cover": 0.694,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -4554,7 +4570,7 @@
     "away_ml": 164,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 3.4,
+    "model_a": 4.6,
     "model_b": 9.8,
     "games_played": [
      9,
@@ -4606,15 +4622,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 151.3,
-    "gap_a": -1.1,
+    "gap_a": 0.1,
     "gap_b": 5.3,
     "gap_min": 5.3,
     "pick": "Northern Illinois Huskies -4.5",
     "price": -112,
     "side": "home",
-    "fair_line": -6.6,
+    "fair_line": -7.2,
     "playable_to": null,
-    "sim_cover": 0.577,
+    "sim_cover": 0.598,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -4659,16 +4675,16 @@
     "home_line": 1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     103,
-     -125
+     -101,
+     -120
     ],
     "total": 162.5,
     "total_open": 162.5,
-    "home_ml": -105,
-    "away_ml": -115,
+    "home_ml": -102,
+    "away_ml": -118,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 0.1,
+    "model_a": 0.9,
     "model_b": 7.5,
     "games_played": [
      7,
@@ -4725,15 +4741,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 160.0,
-    "gap_a": 1.6,
+    "gap_a": 2.4,
     "gap_b": 9.0,
     "gap_min": 9.0,
     "pick": "Cal State Bakersfield Roadrunners +1.5",
-    "price": -125,
+    "price": -120,
     "side": "home",
-    "fair_line": -3.8,
+    "fair_line": -4.2,
     "playable_to": null,
-    "sim_cover": 0.685,
+    "sim_cover": 0.698,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -4765,52 +4781,53 @@
     "total_gap": -2.5
    },
    {
-    "id": "401922033",
+    "id": "401913425",
     "sport": "CBB",
-    "game": "Montana Grizzlies @ Utah State Aggies",
-    "home": "Utah State Aggies",
-    "away": "Montana Grizzlies",
-    "time": "Sat 5:30 PM CT",
-    "start": "2026-12-05T23:30Z",
+    "game": "Weber State Wildcats @ Southern Utah Thunderbirds",
+    "home": "Southern Utah Thunderbirds",
+    "away": "Weber State Wildcats",
+    "time": "Sat 7:30 PM CT",
+    "start": "2026-12-06T01:30Z",
     "book": "Draft Kings",
-    "line": "USU -25.5",
-    "home_line": -25.5,
-    "home_line_open": -25.5,
+    "line": "SUU -3.5",
+    "home_line": -3.5,
+    "home_line_open": -3.5,
     "spread_odds": [
-     -105,
-     -115
+     -115,
+     -105
     ],
-    "total": 151.5,
-    "total_open": 152.5,
-    "home_ml": -10000,
-    "away_ml": 3000,
+    "total": 161.5,
+    "total_open": 161.5,
+    "home_ml": -162,
+    "away_ml": 136,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 21.1,
-    "model_b": 16.0,
+    "model_a": 8.3,
+    "model_b": 7.6,
     "games_played": [
-     8,
-     8
+     9,
+     10
     ],
     "neutral": false,
     "records": [
-     "4-4",
-     "7-1"
+     "2-7",
+     "3-7"
     ],
-    "venue": "Dee Glen Smith Spectrum",
-    "tv": "CW",
+    "venue": "America First Event Center",
+    "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Clayton Mpiana",
-      "Jordan Clark",
-      "LoLo Rudolph"
+      "Augustine Ekwe",
+      "Dylan Warlick",
+      "Gavin Lowe"
      ],
      [
-      "Dallin Hall",
-      "Mason Falslev"
+      "Anthony Breland",
+      "JaJuan Nicholls",
+      "Rashaad Davis"
      ]
     ],
     "goalies": [
@@ -4819,43 +4836,39 @@
     ],
     "rest": [
      2,
-     6
+     2
     ],
     "form5": [
-     2.0,
-     17.6
+     -13.0,
+     -11.6
     ],
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
+    "flags": [],
     "factors": [
-     "Rest: Grizzlies 2 day(s), Aggies 6 day(s)",
+     "Rest: Wildcats 2 day(s), Thunderbirds 2 day(s)",
      "Indoors - weather does not matter"
     ],
-    "against": [
-     "Last 5 games point the other way (our side +2.0 a game, theirs +17.6)"
-    ],
+    "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 152.4,
-    "gap_a": -4.4,
-    "gap_b": -9.5,
-    "gap_min": 9.5,
-    "pick": "Montana Grizzlies +25.5",
+    "total_model": 164.8,
+    "gap_a": 4.8,
+    "gap_b": 4.1,
+    "gap_min": 4.8,
+    "pick": "Southern Utah Thunderbirds -3.5",
     "price": -105,
-    "side": "away",
-    "fair_line": 18.5,
+    "side": "home",
+    "fair_line": -7.9,
     "playable_to": null,
-    "sim_cover": 0.737,
+    "sim_cover": 0.657,
     "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -4866,19 +4879,19 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 5.9,
+    "conf": 5.8,
     "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
+     "efficiency": 0.53,
+     "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 0.65,
+     "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.26
+     "our history": -0.22
     },
-    "total_gap": 0.9
+    "total_gap": 3.3
    },
    {
     "id": "401917383",
@@ -4893,8 +4906,8 @@
     "home_line": -7.5,
     "home_line_open": -7.5,
     "spread_odds": [
-     -112,
-     -108
+     -108,
+     -112
     ],
     "total": 144.5,
     "total_open": 142.5,
@@ -4902,7 +4915,7 @@
     "away_ml": 260,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 9.7,
+    "model_a": 8.9,
     "model_b": 12.5,
     "games_played": [
      8,
@@ -4953,15 +4966,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 147.2,
-    "gap_a": 2.2,
+    "gap_a": 1.4,
     "gap_b": 5.0,
     "gap_min": 5.0,
     "pick": "UC Riverside Highlanders -7.5",
-    "price": -108,
+    "price": -112,
     "side": "home",
-    "fair_line": -11.1,
+    "fair_line": -10.7,
     "playable_to": null,
-    "sim_cover": 0.628,
+    "sim_cover": 0.614,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -5008,13 +5021,13 @@
      -108,
      -112
     ],
-    "total": 143.5,
+    "total": 142.5,
     "total_open": 141.5,
     "home_ml": 142,
     "away_ml": -170,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -0.3,
+    "model_a": -0.2,
     "model_b": 3.9,
     "games_played": [
      11,
@@ -5072,7 +5085,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 145.4,
-    "gap_a": 3.2,
+    "gap_a": 3.3,
     "gap_b": 7.4,
     "gap_min": 7.4,
     "pick": "Delaware State Hornets +3.5",
@@ -5109,7 +5122,124 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 1.9
+    "total_gap": 2.9
+   },
+   {
+    "id": "401911043",
+    "sport": "CBB",
+    "game": "Ohio Bobcats @ Central Michigan Chippewas",
+    "home": "Central Michigan Chippewas",
+    "away": "Ohio Bobcats",
+    "time": "Sat 2:00 PM CT",
+    "start": "2026-12-05T20:00Z",
+    "book": "Draft Kings",
+    "line": "OHIO -3.5",
+    "home_line": 3.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     -102,
+     -119
+    ],
+    "total": 160.5,
+    "total_open": 159.5,
+    "home_ml": 130,
+    "away_ml": -155,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.0,
+    "model_b": 3.9,
+    "games_played": [
+     7,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "4-3",
+     "4-4"
+    ],
+    "venue": "McGuirk Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Dusan Makitan",
+      "Jackson Paveletzke"
+     ],
+     [
+      "Keenan Garner",
+      "Phat Phat Brooks"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     3
+    ],
+    "form5": [
+     -2.8,
+     -12.8
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Bobcats 3 day(s), Chippewas 3 day(s)",
+     "Line moved 2 pts toward Ohio Bobcats since open (+1.5 to +3.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -12.8 a game, theirs -2.8)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 156.7,
+    "gap_a": 3.5,
+    "gap_b": 7.4,
+    "gap_min": 7.4,
+    "pick": "Central Michigan Chippewas +3.5",
+    "price": -119,
+    "side": "home",
+    "fair_line": -2.0,
+    "playable_to": null,
+    "sim_cover": 0.69,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 5.7,
+    "components": {
+     "efficiency": 0.82,
+     "veto": 1.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": -3.8
    },
    {
     "id": "401925758",
@@ -5133,7 +5263,7 @@
     "away_ml": 2000,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 20.6,
+    "model_a": 20.5,
     "model_b": 11.7,
     "games_played": [
      9,
@@ -5189,15 +5319,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 147.4,
-    "gap_a": -1.9,
+    "gap_a": -2.0,
     "gap_b": -10.8,
     "gap_min": 10.8,
     "pick": "Drake Bulldogs +22.5",
     "price": -105,
     "side": "away",
-    "fair_line": 16.2,
+    "fair_line": 16.1,
     "playable_to": null,
-    "sim_cover": 0.718,
+    "sim_cover": 0.719,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -5246,11 +5376,11 @@
     ],
     "total": 158.5,
     "total_open": 156.5,
-    "home_ml": -850,
-    "away_ml": 575,
+    "home_ml": -900,
+    "away_ml": 600,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 14.0,
+    "model_a": 13.2,
     "model_b": 17.2,
     "games_played": [
      7,
@@ -5305,15 +5435,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 154.3,
-    "gap_a": 1.5,
+    "gap_a": 0.7,
     "gap_b": 4.7,
     "gap_min": 4.7,
     "pick": "UC Santa Barbara Gauchos -12.5",
     "price": -107,
     "side": "home",
-    "fair_line": -15.6,
+    "fair_line": -15.2,
     "playable_to": null,
-    "sim_cover": 0.612,
+    "sim_cover": 0.598,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -5431,7 +5561,7 @@
     "side": "away",
     "fair_line": 9.5,
     "playable_to": null,
-    "sim_cover": 0.675,
+    "sim_cover": 0.676,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -5484,7 +5614,7 @@
     "away_ml": 2000,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 16.8,
+    "model_a": 16.9,
     "model_b": 2.8,
     "games_played": [
      8,
@@ -5535,18 +5665,18 @@
      "One model is only barely past the bar"
     ],
     "invalidation": [
-     "Line moves past +21.3",
+     "Line moves past +21.4",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 146.9,
-    "gap_a": -6.7,
+    "gap_a": -6.6,
     "gap_b": -20.7,
-    "gap_min": 6.7,
+    "gap_min": 6.6,
     "pick": "Oral Roberts Golden Eagles +23.5",
     "price": -108,
     "side": "away",
     "fair_line": 9.8,
-    "playable_to": 21.3,
+    "playable_to": 21.4,
     "sim_cover": 0.893,
     "history": {
      "adj": 0.26,
@@ -5600,7 +5730,7 @@
     "away_ml": -102,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -2.1,
+    "model_a": -2.0,
     "model_b": 2.6,
     "games_played": [
      9,
@@ -5652,15 +5782,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 153.5,
-    "gap_a": -3.6,
+    "gap_a": -3.5,
     "gap_b": 1.1,
-    "gap_min": 3.6,
+    "gap_min": 3.5,
     "pick": "Kennesaw State Owls +1.5",
     "price": -111,
     "side": "away",
     "fair_line": 0.3,
     "playable_to": null,
-    "sim_cover": 0.544,
+    "sim_cover": 0.543,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -5679,7 +5809,7 @@
     "veto": false,
     "conf": 5.7,
     "components": {
-     "efficiency": 0.4,
+     "efficiency": 0.39,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -5713,7 +5843,7 @@
     "away_ml": -470,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -6.7,
+    "model_a": -6.8,
     "model_b": -6.5,
     "games_played": [
      9,
@@ -5764,15 +5894,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 151.3,
-    "gap_a": 2.8,
+    "gap_a": 2.7,
     "gap_b": 3.0,
     "gap_min": 3.0,
     "pick": "Evansville Purple Aces +9.5",
     "price": -117,
     "side": "home",
-    "fair_line": 6.6,
+    "fair_line": 6.7,
     "playable_to": null,
-    "sim_cover": 0.603,
+    "sim_cover": 0.602,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -5821,8 +5951,8 @@
     ],
     "total": 139.5,
     "total_open": 140.5,
-    "home_ml": -285,
-    "away_ml": 230,
+    "home_ml": -265,
+    "away_ml": 215,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 5.0,
@@ -5884,7 +6014,7 @@
     "side": "away",
     "fair_line": 4.2,
     "playable_to": null,
-    "sim_cover": 0.582,
+    "sim_cover": 0.583,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -5915,6 +6045,120 @@
     },
     "total_gap": 10.9,
     "total_lean": "Over 139.5 (season scoring says 150.4) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401912234",
+    "sport": "CBB",
+    "game": "Army Black Knights @ UAlbany Great Danes",
+    "home": "UAlbany Great Danes",
+    "away": "Army Black Knights",
+    "time": "Sat 6:00 PM CT",
+    "start": "2026-12-06T00:00Z",
+    "book": "Draft Kings",
+    "line": "UALB -3.5",
+    "home_line": -3.5,
+    "home_line_open": -3.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 140.5,
+    "total_open": 139.5,
+    "home_ml": -155,
+    "away_ml": 130,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.4,
+    "model_b": 1.0,
+    "games_played": [
+     10,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "4-6",
+     "4-6"
+    ],
+    "venue": "Broadview Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Dillon Watt",
+      "Ryan Curry",
+      "Tate Laczkowski"
+     ],
+     [
+      "Ollie Engen",
+      "Tyler Jones",
+      "U-Mier Graham"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     -5.0,
+     -11.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Knights 3 day(s), Danes 4 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side -5.0 a game, theirs -11.8)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 141.1,
+    "gap_a": -3.1,
+    "gap_b": -2.5,
+    "gap_min": 3.1,
+    "pick": "Army Black Knights +3.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 0.7,
+    "playable_to": null,
+    "sim_cover": 0.6,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.6,
+    "components": {
+     "efficiency": 0.35,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 0.6
    },
    {
     "id": "401911350",
@@ -6029,6 +6273,119 @@
     "total_gap": -1.8
    },
    {
+    "id": "401909777",
+    "sport": "CBB",
+    "game": "Purdue Boilermakers @ Iowa State Cyclones",
+    "home": "Iowa State Cyclones",
+    "away": "Purdue Boilermakers",
+    "time": "Sat 7:00 PM CT",
+    "start": "2026-12-06T01:00Z",
+    "book": "Draft Kings",
+    "line": "ISU -9.5",
+    "home_line": -9.5,
+    "home_line_open": -6.5,
+    "spread_odds": [
+     -111,
+     -109
+    ],
+    "total": 138.5,
+    "total_open": 141.5,
+    "home_ml": -425,
+    "away_ml": 330,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 8.4,
+    "model_b": 6.3,
+    "games_played": [
+     9,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "4-5",
+     "5-3"
+    ],
+    "venue": "Hilton Coliseum",
+    "tv": "ESPN",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Antione West Jr",
+      "Daniel Jacobsen"
+     ],
+     [
+      "Tamin Lipsey",
+      "Tre Singleton"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     4
+    ],
+    "form5": [
+     6.0,
+     9.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Boilermakers 4 day(s), Cyclones 4 day(s)",
+     "Line moved 3 pts toward Iowa State Cyclones since open (-6.5 to -9.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 142.3,
+    "gap_a": -1.1,
+    "gap_b": -3.2,
+    "gap_min": 3.2,
+    "pick": "Purdue Boilermakers +9.5",
+    "price": -111,
+    "side": "away",
+    "fair_line": 7.4,
+    "playable_to": null,
+    "sim_cover": 0.577,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.6,
+    "components": {
+     "efficiency": 0.35,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 3.8
+   },
+   {
     "id": "401909700",
     "sport": "CBB",
     "game": "Dayton Flyers @ Florida State Seminoles",
@@ -6050,7 +6407,7 @@
     "away_ml": 410,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 8.1,
+    "model_a": 8.0,
     "model_b": 10.7,
     "games_played": [
      9,
@@ -6103,15 +6460,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 153.3,
-    "gap_a": -2.4,
+    "gap_a": -2.5,
     "gap_b": 0.2,
-    "gap_min": 2.4,
+    "gap_min": 2.5,
     "pick": "Dayton Flyers +10.5",
     "price": -112,
     "side": "away",
-    "fair_line": 9.4,
+    "fair_line": 9.3,
     "playable_to": null,
-    "sim_cover": 0.541,
+    "sim_cover": 0.542,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -6226,7 +6583,7 @@
     "side": "away",
     "fair_line": -0.2,
     "playable_to": null,
-    "sim_cover": 0.562,
+    "sim_cover": 0.563,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -6504,7 +6861,7 @@
     "away_ml": 310,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 6.9,
+    "model_a": 7.0,
     "model_b": 6.1,
     "games_played": [
      9,
@@ -6556,15 +6913,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 155.1,
-    "gap_a": -1.6,
+    "gap_a": -1.5,
     "gap_b": -2.4,
     "gap_min": 2.4,
     "pick": "UNLV Rebels +8.5",
     "price": -108,
     "side": "away",
-    "fair_line": 6.5,
+    "fair_line": 6.6,
     "playable_to": null,
-    "sim_cover": 0.571,
+    "sim_cover": 0.57,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -6596,53 +6953,52 @@
     "total_gap": -0.4
    },
    {
-    "id": "401920763",
+    "id": "401913423",
     "sport": "CBB",
-    "game": "Middle Tennessee Blue Raiders @ Belmont Bruins",
-    "home": "Belmont Bruins",
-    "away": "Middle Tennessee Blue Raiders",
-    "time": "Sat 7:00 PM CT",
-    "start": "2026-12-06T01:00Z",
+    "game": "Idaho State Bengals @ Utah Tech Trailblazers",
+    "home": "Utah Tech Trailblazers",
+    "away": "Idaho State Bengals",
+    "time": "Sat 8:00 PM CT",
+    "start": "2026-12-06T02:00Z",
     "book": "Draft Kings",
-    "line": "BEL -6.5",
-    "home_line": -6.5,
-    "home_line_open": -6.5,
+    "line": "UTU -2.5",
+    "home_line": -2.5,
+    "home_line_open": -2.5,
     "spread_odds": [
-     -115,
-     -106
+     -111,
+     -109
     ],
-    "total": 142.5,
-    "total_open": 141.5,
-    "home_ml": -250,
-    "away_ml": 205,
+    "total": 153.5,
+    "total_open": 151.5,
+    "home_ml": -142,
+    "away_ml": 120,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 5.5,
-    "model_b": 4.0,
+    "model_a": 4.2,
+    "model_b": -0.1,
     "games_played": [
-     10,
+     8,
      9
     ],
     "neutral": false,
     "records": [
-     "7-3",
-     "5-4"
+     "3-5",
+     "3-6"
     ],
-    "venue": "Curb Event Center Arena",
+    "venue": "Burns Arena",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Jahvin Carter",
-      "Ofri Naveh",
-      "Quintero Barnett"
+      "MaCarhy Morris",
+      "Malachi Johnson"
      ],
      [
-      "Aleksa Ristic",
-      "Jack Smiley",
-      "Vincent Neugebauer"
+      "Christian Gibson",
+      "Ethan Potter",
+      "Mark Brown Jr."
      ]
     ],
     "goalies": [
@@ -6650,35 +7006,35 @@
      null
     ],
     "rest": [
-     4,
-     4
+     2,
+     2
     ],
     "form5": [
-     4.8,
-     0.0
+     7.4,
+     -1.2
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Raiders 4 day(s), Bruins 4 day(s)",
+     "Rest: Bengals 2 day(s), Trailblazers 2 day(s)",
      "Indoors - weather does not matter",
-     "Last 5 games agree (our side +4.8 a game, theirs +0.0)"
+     "Last 5 games agree (our side +7.4 a game, theirs -1.2)"
     ],
     "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 144.9,
-    "gap_a": -1.0,
-    "gap_b": -2.5,
-    "gap_min": 2.5,
-    "pick": "Middle Tennessee Blue Raiders +6.5",
-    "price": -115,
+    "total_model": 158.5,
+    "gap_a": 1.7,
+    "gap_b": -2.6,
+    "gap_min": 2.6,
+    "pick": "Idaho State Bengals +2.5",
+    "price": -111,
     "side": "away",
-    "fair_line": 4.7,
+    "fair_line": 2.1,
     "playable_to": null,
-    "sim_cover": 0.563,
+    "sim_cover": 0.516,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -6697,7 +7053,7 @@
     "veto": false,
     "conf": 5.5,
     "components": {
-     "efficiency": 0.28,
+     "efficiency": 0.29,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -6707,235 +7063,7 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 2.4
-   },
-   {
-    "id": "401909777",
-    "sport": "CBB",
-    "game": "Purdue Boilermakers @ Iowa State Cyclones",
-    "home": "Iowa State Cyclones",
-    "away": "Purdue Boilermakers",
-    "time": "Sat 7:00 PM CT",
-    "start": "2026-12-06T01:00Z",
-    "book": "Draft Kings",
-    "line": "ISU -8.5",
-    "home_line": -8.5,
-    "home_line_open": -6.5,
-    "spread_odds": [
-     -114,
-     -106
-    ],
-    "total": 138.5,
-    "total_open": 141.5,
-    "home_ml": -360,
-    "away_ml": 285,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 8.4,
-    "model_b": 6.3,
-    "games_played": [
-     9,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "4-5",
-     "5-3"
-    ],
-    "venue": "Hilton Coliseum",
-    "tv": "ESPN",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Antione West Jr",
-      "Daniel Jacobsen"
-     ],
-     [
-      "Tamin Lipsey",
-      "Tre Singleton"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     4
-    ],
-    "form5": [
-     6.0,
-     9.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Boilermakers 4 day(s), Cyclones 4 day(s)",
-     "Line moved 2 pts toward Iowa State Cyclones since open (-6.5 to -8.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 142.3,
-    "gap_a": -0.1,
-    "gap_b": -2.2,
-    "gap_min": 2.2,
-    "pick": "Purdue Boilermakers +8.5",
-    "price": -114,
-    "side": "away",
-    "fair_line": 7.4,
-    "playable_to": null,
-    "sim_cover": 0.541,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.5,
-    "components": {
-     "efficiency": 0.24,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 3.8
-   },
-   {
-    "id": "401924899",
-    "sport": "CBB",
-    "game": "New Mexico State Aggies @ New Mexico Lobos",
-    "home": "New Mexico Lobos",
-    "away": "New Mexico State Aggies",
-    "time": "Sat 1:15 PM CT",
-    "start": "2026-12-05T19:15Z",
-    "book": "Draft Kings",
-    "line": "UNM -18.5",
-    "home_line": -18.5,
-    "home_line_open": -18.5,
-    "spread_odds": [
-     -105,
-     -115
-    ],
-    "total": 149.5,
-    "total_open": 147.5,
-    "home_ml": -3200,
-    "away_ml": 1400,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 16.8,
-    "model_b": 14.3,
-    "games_played": [
-     8,
-     7
-    ],
-    "neutral": false,
-    "records": [
-     "2-6",
-     "5-2"
-    ],
-    "venue": "The Pit",
-    "tv": "CW",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Gabe Pickens",
-      "Jae'Coby Osborne",
-      "Jermaine Washington"
-     ],
-     [
-      "Chris Howell",
-      "Hudson Mayes",
-      "Jake Hall"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     7,
-     6
-    ],
-    "form5": [
-     -4.4,
-     4.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Aggies 7 day(s), Lobos 6 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -4.4 a game, theirs +4.8)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 151.8,
-    "gap_a": -1.7,
-    "gap_b": -4.2,
-    "gap_min": 4.2,
-    "pick": "New Mexico State Aggies +18.5",
-    "price": -105,
-    "side": "away",
-    "fair_line": 15.6,
-    "playable_to": null,
-    "sim_cover": 0.606,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.4,
-    "components": {
-     "efficiency": 0.46,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 2.3
+    "total_gap": 5.0
    },
    {
     "id": "401921760",
@@ -7185,8 +7313,8 @@
     ],
     "total": 148.5,
     "total_open": 147.5,
-    "home_ml": 114,
-    "away_ml": -135,
+    "home_ml": 120,
+    "away_ml": -142,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 1.7,
@@ -7252,7 +7380,7 @@
     "side": "home",
     "fair_line": -0.4,
     "playable_to": null,
-    "sim_cover": 0.604,
+    "sim_cover": 0.603,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -7284,6 +7412,121 @@
     "total_gap": 3.7
    },
    {
+    "id": "401923308",
+    "sport": "CBB",
+    "game": "Stony Brook Seawolves @ Maine Black Bears",
+    "home": "Maine Black Bears",
+    "away": "Stony Brook Seawolves",
+    "time": "Sat 12:00 PM CT",
+    "start": "2026-12-05T18:00Z",
+    "book": "Draft Kings",
+    "line": "STBK -6.5",
+    "home_line": 6.5,
+    "home_line_open": 5.5,
+    "spread_odds": [
+     -102,
+     -118
+    ],
+    "total": 135.5,
+    "total_open": 135.5,
+    "home_ml": 195,
+    "away_ml": -238,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -3.2,
+    "model_b": -3.3,
+    "games_played": [
+     8,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "6-2",
+     "5-6"
+    ],
+    "venue": "Skip Chappelle Court in Memorial Gymnasium",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Bryan Ndjonga",
+      "Ozgur Cengiz"
+     ],
+     [
+      "Ayden Evans",
+      "Hudson Franz"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     14.2,
+     0.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Seawolves 3 day(s), Bears 4 day(s)",
+     "Line moved 1 pts toward Stony Brook Seawolves since open (+5.5 to +6.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +0.8 a game, theirs +14.2)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 139.3,
+    "gap_a": 3.3,
+    "gap_b": 3.2,
+    "gap_min": 3.3,
+    "pick": "Maine Black Bears +6.5",
+    "price": -118,
+    "side": "home",
+    "fair_line": 3.3,
+    "playable_to": null,
+    "sim_cover": 0.616,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.36,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 3.8
+   },
+   {
     "id": "401921805",
     "sport": "CBB",
     "game": "App State Mountaineers @ Kentucky Wildcats",
@@ -7305,7 +7548,7 @@
     "away_ml": 1400,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 13.9,
+    "model_a": 13.7,
     "model_b": 3.3,
     "games_played": [
      10,
@@ -7358,15 +7601,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 145.5,
-    "gap_a": -3.6,
+    "gap_a": -3.8,
     "gap_b": -14.2,
     "gap_min": 14.2,
     "pick": "App State Mountaineers +17.5",
     "price": -105,
     "side": "away",
-    "fair_line": 8.6,
+    "fair_line": 8.5,
     "playable_to": null,
-    "sim_cover": 0.791,
+    "sim_cover": 0.793,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -7396,120 +7639,6 @@
      "our history": 0.26
     },
     "total_gap": 2.0
-   },
-   {
-    "id": "401919831",
-    "sport": "CBB",
-    "game": "Mercyhurst Lakers @ Morgan State Bears",
-    "home": "Morgan State Bears",
-    "away": "Mercyhurst Lakers",
-    "time": "Sat 1:00 PM CT",
-    "start": "2026-12-05T19:00Z",
-    "book": "Draft Kings",
-    "line": "MERC -3.5",
-    "home_line": 3.5,
-    "home_line_open": 3.5,
-    "spread_odds": [
-     -110,
-     -110
-    ],
-    "total": 140.5,
-    "total_open": 139.5,
-    "home_ml": 142,
-    "away_ml": -170,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -0.9,
-    "model_b": 0.4,
-    "games_played": [
-     10,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "4-6",
-     "4-5"
-    ],
-    "venue": "Hill Field House",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Deraje Agbaosi",
-      "Jake Lemelman"
-     ],
-     [
-      "Alfred Worrell Jr.",
-      "Ibrahima Traore",
-      "Keith Richard"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     7
-    ],
-    "form5": [
-     -0.2,
-     -11.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Lakers 4 day(s), Bears 7 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -11.6 a game, theirs -0.2)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 141.8,
-    "gap_a": 2.6,
-    "gap_b": 3.9,
-    "gap_min": 3.9,
-    "pick": "Morgan State Bears +3.5",
-    "price": -110,
-    "side": "home",
-    "fair_line": 0.3,
-    "playable_to": null,
-    "sim_cover": 0.616,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.3,
-    "components": {
-     "efficiency": 0.43,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 1.3
    },
    {
     "id": "401919811",
@@ -7592,7 +7721,7 @@
     "pick": "Long Island University Sharks +20.5",
     "price": -108,
     "side": "away",
-    "fair_line": 17.3,
+    "fair_line": 17.2,
     "playable_to": null,
     "sim_cover": 0.616,
     "history": {
@@ -7739,6 +7868,237 @@
     "total_lean": "Over 143.5 (season scoring says 152.3) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401920881",
+    "sport": "CBB",
+    "game": "Florida International Panthers @ Jacksonville Dolphins",
+    "home": "Jacksonville Dolphins",
+    "away": "Florida International Panthers",
+    "time": "Sat 2:00 PM CT",
+    "start": "2026-12-05T20:00Z",
+    "book": "Draft Kings",
+    "line": "FIU -4.5",
+    "home_line": 4.5,
+    "home_line_open": 2.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 157.5,
+    "total_open": 156.5,
+    "home_ml": 150,
+    "away_ml": -180,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -0.8,
+    "model_b": -1.0,
+    "games_played": [
+     8,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "5-3",
+     "3-6"
+    ],
+    "venue": "Swisher Gymnasium",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Seydina N'Diaye",
+      "Trey Beamer"
+     ],
+     [
+      "Caleb Williams",
+      "Jamie Phillips Jr."
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     -2.2,
+     -6.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Panthers 3 day(s), Dolphins 4 day(s)",
+     "Line moved 2 pts toward Florida International Panthers since open (+2.5 to +4.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -6.8 a game, theirs -2.2)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 160.0,
+    "gap_a": 3.7,
+    "gap_b": 3.5,
+    "gap_min": 3.7,
+    "pick": "Jacksonville Dolphins +4.5",
+    "price": -116,
+    "side": "home",
+    "fair_line": 0.9,
+    "playable_to": null,
+    "sim_cover": 0.627,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.41,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 2.5
+   },
+   {
+    "id": "401921880",
+    "sport": "CBB",
+    "game": "USC Trojans @ Oregon Ducks",
+    "home": "Oregon Ducks",
+    "away": "USC Trojans",
+    "time": "Sat 3:00 PM CT",
+    "start": "2026-12-05T21:00Z",
+    "book": "Draft Kings",
+    "line": "USC -5.5",
+    "home_line": 5.5,
+    "home_line_open": 4.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 153.5,
+    "total_open": 152.5,
+    "home_ml": 180,
+    "away_ml": -218,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -1.7,
+    "model_b": -1.9,
+    "games_played": [
+     9,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "8-1",
+     "4-4"
+    ],
+    "venue": "Matthew Knight Arena",
+    "tv": "BTN",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Alijah Arenas",
+      "Darius Ratliff",
+      "Rodney Rice"
+     ],
+     [
+      "Fred Payne",
+      "Malique Ewin"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     11.8,
+     -5.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Trojans 3 day(s), Ducks 4 day(s)",
+     "Line moved 1 pts toward USC Trojans since open (+4.5 to +5.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -5.0 a game, theirs +11.8)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 154.8,
+    "gap_a": 3.8,
+    "gap_b": 3.6,
+    "gap_min": 3.8,
+    "pick": "Oregon Ducks +5.5",
+    "price": -116,
+    "side": "home",
+    "fair_line": 1.8,
+    "playable_to": null,
+    "sim_cover": 0.631,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.42,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 1.3
+   },
+   {
     "id": "401911823",
     "sport": "CBB",
     "game": "Wofford Terriers @ Mercer Bears",
@@ -7867,7 +8227,7 @@
      -110,
      -110
     ],
-    "total": 152.5,
+    "total": 153.5,
     "total_open": 151.5,
     "home_ml": null,
     "away_ml": null,
@@ -7970,7 +8330,7 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": -1.5
+    "total_gap": -2.5
    },
    {
     "id": "401925704",
@@ -7994,7 +8354,7 @@
     "away_ml": 2000,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 18.2,
+    "model_a": 18.1,
     "model_b": 6.9,
     "games_played": [
      11,
@@ -8050,7 +8410,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 149.2,
-    "gap_a": -4.3,
+    "gap_a": -4.4,
     "gap_b": -15.6,
     "gap_min": 15.6,
     "pick": "Texas State Bobcats +22.5",
@@ -8091,6 +8451,121 @@
     "total_lean": "Over 136.5 (season scoring says 149.2) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401913424",
+    "sport": "CBB",
+    "game": "Montana State Bobcats @ Northern Arizona Lumberjacks",
+    "home": "Northern Arizona Lumberjacks",
+    "away": "Montana State Bobcats",
+    "time": "Sat 7:00 PM CT",
+    "start": "2026-12-06T01:00Z",
+    "book": "Draft Kings",
+    "line": "MTST -7.5",
+    "home_line": 7.5,
+    "home_line_open": 7.5,
+    "spread_odds": [
+     -105,
+     -115
+    ],
+    "total": 140.5,
+    "total_open": 143.5,
+    "home_ml": 260,
+    "away_ml": -325,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -9.7,
+    "model_b": -4.0,
+    "games_played": [
+     8,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "4-4",
+     "2-6"
+    ],
+    "venue": "Rolle Activity Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Cavin Holden",
+      "Jaden Steppe",
+      "Jed Miller"
+     ],
+     [
+      "Chris Komin",
+      "Lucas Toukam"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     5,
+     2
+    ],
+    "form5": [
+     8.8,
+     -0.2
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Bobcats 5 day(s), Lumberjacks 2 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -0.2 a game, theirs +8.8)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 150.5,
+    "gap_a": -2.2,
+    "gap_b": 3.5,
+    "gap_min": 3.5,
+    "pick": "Northern Arizona Lumberjacks +7.5",
+    "price": -115,
+    "side": "home",
+    "fair_line": 6.8,
+    "playable_to": null,
+    "sim_cover": 0.524,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.39,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 10.0,
+    "total_lean": "Over 140.5 (season scoring says 150.5) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401929193",
     "sport": "CBB",
     "game": "Southern Miss Golden Eagles @ Oregon State Beavers",
@@ -8112,7 +8587,7 @@
     "away_ml": 1200,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 15.2,
+    "model_a": 15.3,
     "model_b": 13.6,
     "games_played": [
      10,
@@ -8165,15 +8640,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 158.6,
-    "gap_a": -2.3,
+    "gap_a": -2.2,
     "gap_b": -3.9,
     "gap_min": 3.9,
     "pick": "Southern Miss Golden Eagles +17.5",
     "price": -118,
     "side": "away",
-    "fair_line": 14.4,
+    "fair_line": 14.5,
     "playable_to": null,
-    "sim_cover": 0.61,
+    "sim_cover": 0.609,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -8340,7 +8815,7 @@
     "away_ml": -125,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 1.3,
+    "model_a": 1.2,
     "model_b": -3.4,
     "games_played": [
      8,
@@ -8394,15 +8869,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 145.4,
-    "gap_a": 2.8,
+    "gap_a": 2.7,
     "gap_b": -1.9,
-    "gap_min": 2.8,
+    "gap_min": 2.7,
     "pick": "Oklahoma Sooners +1.5",
     "price": -108,
     "side": "home",
     "fair_line": 1.1,
     "playable_to": null,
-    "sim_cover": 0.515,
+    "sim_cover": 0.514,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -8421,7 +8896,7 @@
     "veto": false,
     "conf": 5.2,
     "components": {
-     "efficiency": 0.31,
+     "efficiency": 0.3,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -8432,119 +8907,6 @@
      "our history": 0.26
     },
     "total_gap": 3.9
-   },
-   {
-    "id": "401923308",
-    "sport": "CBB",
-    "game": "Stony Brook Seawolves @ Maine Black Bears",
-    "home": "Maine Black Bears",
-    "away": "Stony Brook Seawolves",
-    "time": "Sat 12:00 PM CT",
-    "start": "2026-12-05T18:00Z",
-    "book": "Draft Kings",
-    "line": "STBK -5.5",
-    "home_line": 5.5,
-    "home_line_open": 5.5,
-    "spread_odds": [
-     -118,
-     -102
-    ],
-    "total": 135.5,
-    "total_open": 135.5,
-    "home_ml": 195,
-    "away_ml": -238,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -3.2,
-    "model_b": -3.3,
-    "games_played": [
-     8,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "6-2",
-     "5-6"
-    ],
-    "venue": "Skip Chappelle Court in Memorial Gymnasium",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Bryan Ndjonga",
-      "Ozgur Cengiz"
-     ],
-     [
-      "Ayden Evans",
-      "Hudson Franz"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     14.2,
-     0.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Seawolves 3 day(s), Bears 4 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +0.8 a game, theirs +14.2)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 139.3,
-    "gap_a": 2.3,
-    "gap_b": 2.2,
-    "gap_min": 2.3,
-    "pick": "Maine Black Bears +5.5",
-    "price": -102,
-    "side": "home",
-    "fair_line": 3.3,
-    "playable_to": null,
-    "sim_cover": 0.58,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.25,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 3.8
    },
    {
     "id": "401919210",
@@ -8629,7 +8991,7 @@
     "side": "home",
     "fair_line": 1.9,
     "playable_to": null,
-    "sim_cover": 0.595,
+    "sim_cover": 0.594,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -8648,7 +9010,7 @@
     "veto": false,
     "conf": 5.2,
     "components": {
-     "efficiency": 0.34,
+     "efficiency": 0.33,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -8673,16 +9035,16 @@
     "home_line": 5.5,
     "home_line_open": 4.5,
     "spread_odds": [
-     -111,
-     -109
+     -106,
+     -114
     ],
-    "total": 133.5,
+    "total": 132.5,
     "total_open": 132.5,
     "home_ml": 180,
     "away_ml": -218,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -3.3,
+    "model_a": -3.2,
     "model_b": -6.4,
     "games_played": [
      8,
@@ -8736,11 +9098,11 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 140.4,
-    "gap_a": 2.2,
+    "gap_a": 2.3,
     "gap_b": -0.9,
-    "gap_min": 2.2,
+    "gap_min": 2.3,
     "pick": "Maryland Eastern Shore Hawks +5.5",
-    "price": -109,
+    "price": -114,
     "side": "home",
     "fair_line": 4.8,
     "playable_to": null,
@@ -8773,8 +9135,8 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 6.9,
-    "total_lean": "Over 133.5 (season scoring says 140.4) - WATCH only, totals have no past-games test yet"
+    "total_gap": 7.9,
+    "total_lean": "Over 132.5 (season scoring says 140.4) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401919212",
@@ -8798,7 +9160,7 @@
     "away_ml": 185,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 8.9,
+    "model_a": 8.8,
     "model_b": 5.7,
     "games_played": [
      9,
@@ -8850,15 +9212,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 152.0,
-    "gap_a": 3.4,
+    "gap_a": 3.3,
     "gap_b": 0.2,
-    "gap_min": 3.4,
+    "gap_min": 3.3,
     "pick": "Purdue Fort Wayne Mastodons -5.5",
     "price": -111,
     "side": "home",
-    "fair_line": -7.3,
+    "fair_line": -7.2,
     "playable_to": null,
-    "sim_cover": 0.564,
+    "sim_cover": 0.562,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -8890,6 +9252,122 @@
     "total_gap": 4.5
    },
    {
+    "id": "401918981",
+    "sport": "CBB",
+    "game": "Radford Highlanders @ East Carolina Pirates",
+    "home": "East Carolina Pirates",
+    "away": "Radford Highlanders",
+    "time": "Sat 1:00 PM CT",
+    "start": "2026-12-05T19:00Z",
+    "book": "Draft Kings",
+    "line": "ECU -2.5",
+    "home_line": -2.5,
+    "home_line_open": -3.5,
+    "spread_odds": [
+     -110,
+     -110
+    ],
+    "total": 144.5,
+    "total_open": 144.5,
+    "home_ml": -148,
+    "away_ml": 124,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.0,
+    "model_b": 2.3,
+    "games_played": [
+     10,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "5-5",
+     "4-5"
+    ],
+    "venue": "Williams Arena at Minges Coliseum",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Frederik Erichsen",
+      "Warren Keel Jr."
+     ],
+     [
+      "Cian Medley",
+      "Kaden Cooper",
+      "Trevor Best"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     4
+    ],
+    "form5": [
+     12.6,
+     -1.2
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Highlanders 2 day(s), Pirates 4 day(s)",
+     "Line moved 1 pts toward Radford Highlanders since open (-3.5 to -2.5 home)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +12.6 a game, theirs -1.2)"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 147.9,
+    "gap_a": -2.5,
+    "gap_b": -0.2,
+    "gap_min": 2.5,
+    "pick": "Radford Highlanders +2.5",
+    "price": -110,
+    "side": "away",
+    "fair_line": 1.2,
+    "playable_to": null,
+    "sim_cover": 0.549,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.2,
+    "components": {
+     "efficiency": 0.28,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 3.4
+   },
+   {
     "id": "401911944",
     "sport": "CBB",
     "game": "Georgia State Panthers @ UL Monroe Warhawks",
@@ -8905,7 +9383,7 @@
      -103,
      -117
     ],
-    "total": 153.5,
+    "total": 152.5,
     "total_open": 149.5,
     "home_ml": 210,
     "away_ml": -258,
@@ -9003,236 +9481,8 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 5.7
-   },
-   {
-    "id": "401920881",
-    "sport": "CBB",
-    "game": "Florida International Panthers @ Jacksonville Dolphins",
-    "home": "Jacksonville Dolphins",
-    "away": "Florida International Panthers",
-    "time": "Sat 2:00 PM CT",
-    "start": "2026-12-05T20:00Z",
-    "book": "Draft Kings",
-    "line": "FIU -3.5",
-    "home_line": 3.5,
-    "home_line_open": 2.5,
-    "spread_odds": [
-     -116,
-     -104
-    ],
-    "total": 157.5,
-    "total_open": 156.5,
-    "home_ml": 150,
-    "away_ml": -180,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -0.8,
-    "model_b": -1.0,
-    "games_played": [
-     8,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "5-3",
-     "3-6"
-    ],
-    "venue": "Swisher Gymnasium",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Seydina N'Diaye",
-      "Trey Beamer"
-     ],
-     [
-      "Caleb Williams",
-      "Jamie Phillips Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     -2.2,
-     -6.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Panthers 3 day(s), Dolphins 4 day(s)",
-     "Line moved 1 pts toward Florida International Panthers since open (+2.5 to +3.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -6.8 a game, theirs -2.2)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 160.0,
-    "gap_a": 2.7,
-    "gap_b": 2.5,
-    "gap_min": 2.7,
-    "pick": "Jacksonville Dolphins +3.5",
-    "price": -104,
-    "side": "home",
-    "fair_line": 0.9,
-    "playable_to": null,
-    "sim_cover": 0.592,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.3,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 2.5
-   },
-   {
-    "id": "401921880",
-    "sport": "CBB",
-    "game": "USC Trojans @ Oregon Ducks",
-    "home": "Oregon Ducks",
-    "away": "USC Trojans",
-    "time": "Sat 3:00 PM CT",
-    "start": "2026-12-05T21:00Z",
-    "book": "Draft Kings",
-    "line": "USC -4.5",
-    "home_line": 4.5,
-    "home_line_open": 4.5,
-    "spread_odds": [
-     -111,
-     -108
-    ],
-    "total": 154.5,
-    "total_open": 152.5,
-    "home_ml": 180,
-    "away_ml": -218,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -1.8,
-    "model_b": -1.9,
-    "games_played": [
-     9,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "8-1",
-     "4-4"
-    ],
-    "venue": "Matthew Knight Arena",
-    "tv": "BTN",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Alijah Arenas",
-      "Darius Ratliff",
-      "Rodney Rice"
-     ],
-     [
-      "Fred Payne",
-      "Malique Ewin"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     11.8,
-     -5.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Trojans 3 day(s), Ducks 4 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -5.0 a game, theirs +11.8)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 154.8,
-    "gap_a": 2.7,
-    "gap_b": 2.6,
-    "gap_min": 2.7,
-    "pick": "Oregon Ducks +4.5",
-    "price": -108,
-    "side": "home",
-    "fair_line": 1.9,
-    "playable_to": null,
-    "sim_cover": 0.595,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.3,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 0.3
+    "total_gap": 6.7,
+    "total_lean": "Over 152.5 (season scoring says 159.2) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920384",
@@ -9317,7 +9567,7 @@
     "side": "away",
     "fair_line": 6.8,
     "playable_to": null,
-    "sim_cover": 0.526,
+    "sim_cover": 0.525,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -9349,6 +9599,121 @@
     "total_gap": 4.0
    },
    {
+    "id": "401909547",
+    "sport": "CBB",
+    "game": "Xavier Musketeers @ Cincinnati Bearcats",
+    "home": "Cincinnati Bearcats",
+    "away": "Xavier Musketeers",
+    "time": "Sat 7:00 PM CT",
+    "start": "2026-12-06T01:00Z",
+    "book": "Draft Kings",
+    "line": "CIN -3.5",
+    "home_line": -3.5,
+    "home_line_open": -5.5,
+    "spread_odds": [
+     -108,
+     -112
+    ],
+    "total": 152.5,
+    "total_open": 152.5,
+    "home_ml": -175,
+    "away_ml": 145,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 7.4,
+    "model_b": 6.5,
+    "games_played": [
+     9,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "7-2",
+     "8-1"
+    ],
+    "venue": "Fifth Third Arena (OH)",
+    "tv": "ESPN2",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Filip Borovicanin",
+      "Mike Nwoko"
+     ],
+     [
+      "Elijah Perryman",
+      "Tyler Tejada"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     3
+    ],
+    "form5": [
+     2.2,
+     15.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Musketeers 3 day(s), Bearcats 3 day(s)",
+     "Line moved 2 pts toward Xavier Musketeers since open (-5.5 to -3.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +15.0 a game, theirs +2.2)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 146.4,
+    "gap_a": 3.9,
+    "gap_b": 3.0,
+    "gap_min": 3.9,
+    "pick": "Cincinnati Bearcats -3.5",
+    "price": -112,
+    "side": "home",
+    "fair_line": -6.9,
+    "playable_to": null,
+    "sim_cover": 0.622,
+    "history": {
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.2,
+    "components": {
+     "efficiency": 0.43,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.22
+    },
+    "total_gap": -6.1,
+    "total_lean": "Under 152.5 (season scoring says 146.4) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401911474",
     "sport": "CBB",
     "game": "Seattle U Redhawks @ San Jos\u00e9 State Spartans",
@@ -9370,7 +9735,7 @@
     "away_ml": -142,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -2.5,
+    "model_a": -2.7,
     "model_b": 0.3,
     "games_played": [
      9,
@@ -9423,15 +9788,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 151.4,
-    "gap_a": 0.0,
+    "gap_a": -0.2,
     "gap_b": 2.8,
     "gap_min": 2.8,
     "pick": "San Jos\u00e9 State Spartans +2.5",
     "price": -112,
     "side": "home",
-    "fair_line": 1.1,
+    "fair_line": 1.2,
     "playable_to": null,
-    "sim_cover": 0.551,
+    "sim_cover": 0.547,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -9484,7 +9849,7 @@
     "away_ml": 260,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 7.2,
+    "model_a": 8.1,
     "model_b": 11.2,
     "games_played": [
      8,
@@ -9537,15 +9902,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 158.6,
-    "gap_a": -0.3,
+    "gap_a": 0.6,
     "gap_b": 3.7,
     "gap_min": 3.7,
     "pick": "UC Irvine Anteaters -7.5",
     "price": -105,
     "side": "home",
-    "fair_line": -9.2,
+    "fair_line": -9.6,
     "playable_to": null,
-    "sim_cover": 0.561,
+    "sim_cover": 0.577,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -9704,16 +10069,16 @@
     "home_line": -3.5,
     "home_line_open": -4.5,
     "spread_odds": [
-     -109,
-     -111
+     -106,
+     -115
     ],
-    "total": 156.5,
+    "total": 157.5,
     "total_open": 157.5,
     "home_ml": -180,
     "away_ml": 150,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 2.6,
+    "model_a": 2.5,
     "model_b": 1.6,
     "games_played": [
      9,
@@ -9768,15 +10133,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 160.1,
-    "gap_a": -0.9,
+    "gap_a": -1.0,
     "gap_b": -1.9,
     "gap_min": 1.9,
     "pick": "Winthrop Eagles +3.5",
-    "price": -109,
+    "price": -106,
     "side": "away",
-    "fair_line": 2.1,
+    "fair_line": 2.0,
     "playable_to": null,
-    "sim_cover": 0.551,
+    "sim_cover": 0.553,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -9805,55 +10170,53 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 3.6
+    "total_gap": 2.6
    },
    {
-    "id": "401913422",
+    "id": "401917560",
     "sport": "CBB",
-    "game": "Idaho Vandals @ Portland State Vikings",
-    "home": "Portland State Vikings",
-    "away": "Idaho Vandals",
-    "time": "Sat 4:00 PM CT",
-    "start": "2026-12-05T22:00Z",
+    "game": "San Diego Toreros @ Wyoming Cowboys",
+    "home": "Wyoming Cowboys",
+    "away": "San Diego Toreros",
+    "time": "Sat 3:00 PM CT",
+    "start": "2026-12-05T21:00Z",
     "book": "Draft Kings",
-    "line": "PRST -6.5",
-    "home_line": -6.5,
-    "home_line_open": -6.5,
+    "line": "WYO -8.5",
+    "home_line": -8.5,
+    "home_line_open": -9.5,
     "spread_odds": [
-     -110,
-     -110
+     -115,
+     -105
     ],
-    "total": 149.5,
-    "total_open": 150.5,
-    "home_ml": -270,
-    "away_ml": 220,
+    "total": 143.5,
+    "total_open": 143.5,
+    "home_ml": -425,
+    "away_ml": 330,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 8.2,
-    "model_b": 4.8,
+    "model_a": 11.7,
+    "model_b": 8.7,
     "games_played": [
      9,
-     10
+     9
     ],
     "neutral": false,
     "records": [
-     "4-5",
-     "6-4"
+     "8-1",
+     "7-2"
     ],
-    "venue": "Viking Pavilion",
-    "tv": "ESPN+, Rose City Sports Net",
+    "venue": "Arena-Auditorium",
+    "tv": "MW+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Kase Wynott",
-      "Miles Klapper",
-      "Seth Joba"
+      "Davion Hill",
+      "Sekou Konneh"
      ],
      [
-      "Jaquay Randolph",
-      "Yaroslav Nikonov"
+      "Nasir Meyer"
      ]
     ],
     "goalies": [
@@ -9861,42 +10224,43 @@
      null
     ],
     "rest": [
-     2,
-     2
+     4,
+     3
     ],
     "form5": [
-     1.2,
-     8.0
+     9.4,
+     14.6
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Vandals 2 day(s), Vikings 2 day(s)",
-     "Indoors - weather does not matter"
+     "Rest: Toreros 4 day(s), Cowboys 3 day(s)",
+     "Line moved 1 pts toward San Diego Toreros since open (-9.5 to -8.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +14.6 a game, theirs +9.4)"
     ],
-    "against": [
-     "Last 5 games point the other way (our side +1.2 a game, theirs +8.0)"
-    ],
+    "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 156.0,
-    "gap_a": 1.7,
-    "gap_b": -1.7,
-    "gap_min": 1.7,
-    "pick": "Idaho Vandals +6.5",
-    "price": -110,
-    "side": "away",
-    "fair_line": 6.5,
+    "total_model": 146.3,
+    "gap_a": 3.2,
+    "gap_b": 0.2,
+    "gap_min": 3.2,
+    "pick": "Wyoming Cowboys -8.5",
+    "price": -105,
+    "side": "home",
+    "fair_line": -10.2,
     "playable_to": null,
-    "sim_cover": 0.5,
+    "sim_cover": 0.562,
     "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -9909,18 +10273,17 @@
     "veto": false,
     "conf": 5.1,
     "components": {
-     "efficiency": 0.19,
+     "efficiency": 0.36,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 0.65,
+     "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.26
+     "our history": -0.22
     },
-    "total_gap": 6.5,
-    "total_lean": "Over 149.5 (season scoring says 156.0) - WATCH only, totals have no past-games test yet"
+    "total_gap": 2.8
    },
    {
     "id": "401911824",
@@ -9944,7 +10307,7 @@
     "away_ml": 280,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 6.6,
+    "model_a": 6.5,
     "model_b": 10.2,
     "games_played": [
      8,
@@ -9997,9 +10360,9 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 166.3,
-    "gap_a": -1.9,
+    "gap_a": -2.0,
     "gap_b": 1.7,
-    "gap_min": 1.9,
+    "gap_min": 2.0,
     "pick": "Samford Bulldogs +8.5",
     "price": -111,
     "side": "away",
@@ -10024,7 +10387,7 @@
     "veto": false,
     "conf": 5.1,
     "components": {
-     "efficiency": 0.21,
+     "efficiency": 0.22,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -10037,166 +10400,52 @@
     "total_gap": -4.2
    },
    {
-    "id": "401926865",
+    "id": "401920861",
     "sport": "CBB",
-    "game": "Valparaiso Beacons @ UNC Wilmington Seahawks",
-    "home": "UNC Wilmington Seahawks",
-    "away": "Valparaiso Beacons",
+    "game": "Bethune-Cookman Wildcats @ Marshall Thundering Herd",
+    "home": "Marshall Thundering Herd",
+    "away": "Bethune-Cookman Wildcats",
     "time": "Sat 6:00 PM CT",
     "start": "2026-12-06T00:00Z",
     "book": "Draft Kings",
-    "line": "UNCW -5.5",
-    "home_line": -5.5,
+    "line": "MRSH -7.5",
+    "home_line": -7.5,
     "home_line_open": -6.5,
     "spread_odds": [
-     -103,
-     -117
+     -116,
+     -104
     ],
-    "total": 154.5,
+    "total": 153.5,
     "total_open": 151.5,
-    "home_ml": -258,
-    "away_ml": 210,
+    "home_ml": -265,
+    "away_ml": 215,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 4.5,
-    "model_b": 8.5,
+    "model_a": 5.8,
+    "model_b": 7.6,
     "games_played": [
      8,
-     10
+     9
     ],
     "neutral": false,
     "records": [
-     "5-3",
-     "9-1"
+     "1-7",
+     "4-5"
     ],
-    "venue": "Trask Coliseum",
-    "tv": "FloSports",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "JT Pettigrew",
-      "Rakim Chaney"
-     ],
-     [
-      "Patrick Wessler",
-      "Tahlan Pettway"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     3
-    ],
-    "form5": [
-     5.2,
-     6.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Beacons 3 day(s), Seahawks 3 day(s)",
-     "Line moved 1 pts toward Valparaiso Beacons since open (-6.5 to -5.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 158.1,
-    "gap_a": -1.0,
-    "gap_b": 3.0,
-    "gap_min": 3.0,
-    "pick": "UNC Wilmington Seahawks -5.5",
-    "price": -117,
-    "side": "home",
-    "fair_line": -6.5,
-    "playable_to": null,
-    "sim_cover": 0.536,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.1,
-    "components": {
-     "efficiency": 0.33,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 3.6
-   },
-   {
-    "id": "401912234",
-    "sport": "CBB",
-    "game": "Army Black Knights @ UAlbany Great Danes",
-    "home": "UAlbany Great Danes",
-    "away": "Army Black Knights",
-    "time": "Sat 6:00 PM CT",
-    "start": "2026-12-06T00:00Z",
-    "book": "Draft Kings",
-    "line": "UALB -2.5",
-    "home_line": -2.5,
-    "home_line_open": -3.5,
-    "spread_odds": [
-     -103,
-     -118
-    ],
-    "total": 140.5,
-    "total_open": 139.5,
-    "home_ml": -155,
-    "away_ml": 130,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 0.5,
-    "model_b": 1.0,
-    "games_played": [
-     10,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "4-6",
-     "4-6"
-    ],
-    "venue": "Broadview Center",
+    "venue": "Cam Henderson Center",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Dillon Watt",
-      "Ryan Curry",
-      "Tate Laczkowski"
+      "Daniel Perez-Rouzan",
+      "Jaylen Jones",
+      "Kevin Patton Jr."
      ],
      [
-      "Ollie Engen",
-      "Tyler Jones",
-      "U-Mier Graham"
+      "Luke Rasmussen",
+      "Noah Otshudi"
      ]
     ],
     "goalies": [
@@ -10204,38 +10453,38 @@
      null
     ],
     "rest": [
-     3,
-     4
+     7,
+     3
     ],
     "form5": [
-     -5.0,
-     -11.8
+     -4.0,
+     4.0
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Knights 3 day(s), Danes 4 day(s)",
-     "Line moved 1 pts toward Army Black Knights since open (-3.5 to -2.5 home)",
+     "Rest: Wildcats 7 day(s), Herd 3 day(s)",
+     "Line moved 1 pts toward Marshall Thundering Herd since open (-6.5 to -7.5 home)",
      "Indoors - weather does not matter",
-     "Last 5 games agree (our side -5.0 a game, theirs -11.8)"
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
-     "Market moved away from this side since open"
+     "Last 5 games point the other way (our side -4.0 a game, theirs +4.0)"
     ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 141.1,
-    "gap_a": -2.0,
-    "gap_b": -1.5,
-    "gap_min": 2.0,
-    "pick": "Army Black Knights +2.5",
-    "price": -103,
+    "total_model": 151.6,
+    "gap_a": -1.7,
+    "gap_b": 0.1,
+    "gap_min": 1.7,
+    "pick": "Bethune-Cookman Wildcats +7.5",
+    "price": -116,
     "side": "away",
-    "fair_line": 0.8,
+    "fair_line": 6.7,
     "playable_to": null,
-    "sim_cover": 0.563,
+    "sim_cover": 0.53,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -10254,7 +10503,7 @@
     "veto": false,
     "conf": 5.1,
     "components": {
-     "efficiency": 0.23,
+     "efficiency": 0.19,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -10264,7 +10513,7 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 0.6
+    "total_gap": -1.9
    },
    {
     "id": "401911383",
@@ -10282,13 +10531,13 @@
      100,
      -121
     ],
-    "total": 149.5,
+    "total": 150.5,
     "total_open": 150.5,
     "home_ml": -102,
     "away_ml": -118,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -1.7,
+    "model_a": -1.6,
     "model_b": -0.2,
     "games_played": [
      10,
@@ -10341,7 +10590,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 148.9,
-    "gap_a": -0.2,
+    "gap_a": -0.1,
     "gap_b": 1.3,
     "gap_min": 1.3,
     "pick": "South Carolina State Bulldogs +1.5",
@@ -10349,7 +10598,7 @@
     "side": "home",
     "fair_line": 0.9,
     "playable_to": null,
-    "sim_cover": 0.521,
+    "sim_cover": 0.522,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -10378,54 +10627,56 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": -0.6
+    "total_gap": -1.6
    },
    {
-    "id": "401920985",
+    "id": "401920763",
     "sport": "CBB",
-    "game": "East Texas A&M Lions @ Stephen F. Austin Lumberjacks",
-    "home": "Stephen F. Austin Lumberjacks",
-    "away": "East Texas A&M Lions",
+    "game": "Middle Tennessee Blue Raiders @ Belmont Bruins",
+    "home": "Belmont Bruins",
+    "away": "Middle Tennessee Blue Raiders",
     "time": "Sat 7:00 PM CT",
     "start": "2026-12-06T01:00Z",
     "book": "Draft Kings",
-    "line": "SFA -11.5",
-    "home_line": -11.5,
-    "home_line_open": -11.5,
+    "line": "BEL -5.5",
+    "home_line": -5.5,
+    "home_line_open": -6.5,
     "spread_odds": [
-     -108,
-     -112
+     -105,
+     -115
     ],
     "total": 142.5,
-    "total_open": 144.5,
-    "home_ml": -750,
-    "away_ml": 525,
+    "total_open": 141.5,
+    "home_ml": -250,
+    "away_ml": 205,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 14.4,
-    "model_b": 11.6,
+    "model_a": 5.5,
+    "model_b": 4.0,
     "games_played": [
-     8,
-     8
+     10,
+     9
     ],
     "neutral": false,
     "records": [
-     "4-4",
-     "6-2"
+     "7-3",
+     "5-4"
     ],
-    "venue": "William R. Johnson Coliseum",
+    "venue": "Curb Event Center Arena",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Alonzo Dodd",
-      "Mohamed Diakite"
+      "Jahvin Carter",
+      "Ofri Naveh",
+      "Quintero Barnett"
      ],
      [
-      "Erik Makke",
-      "Gediminas Alisas"
+      "Aleksa Ristic",
+      "Jack Smiley",
+      "Vincent Neugebauer"
      ]
     ],
     "goalies": [
@@ -10433,41 +10684,44 @@
      null
     ],
     "rest": [
-     7,
+     4,
      4
     ],
     "form5": [
-     -11.0,
-     1.6
+     4.8,
+     0.0
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Lions 7 day(s), Lumberjacks 4 day(s)",
+     "Rest: Raiders 4 day(s), Bruins 4 day(s)",
+     "Line moved 1 pts toward Middle Tennessee Blue Raiders since open (-6.5 to -5.5 home)",
      "Indoors - weather does not matter",
-     "Last 5 games agree (our side +1.6 a game, theirs -11.0)"
+     "Last 5 games agree (our side +4.8 a game, theirs +0.0)"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 153.8,
-    "gap_a": 2.9,
-    "gap_b": 0.1,
-    "gap_min": 2.9,
-    "pick": "Stephen F. Austin Lumberjacks -11.5",
-    "price": -112,
-    "side": "home",
-    "fair_line": -13.0,
+    "total_model": 144.9,
+    "gap_a": -0.0,
+    "gap_b": -1.5,
+    "gap_min": 1.5,
+    "pick": "Middle Tennessee Blue Raiders +5.5",
+    "price": -105,
+    "side": "away",
+    "fair_line": 4.7,
     "playable_to": null,
-    "sim_cover": 0.554,
+    "sim_cover": 0.527,
     "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -10480,133 +10734,17 @@
     "veto": false,
     "conf": 5.1,
     "components": {
-     "efficiency": 0.32,
+     "efficiency": 0.16,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": -0.22
+     "our history": 0.26
     },
-    "total_gap": 11.3,
-    "total_lean": "Over 142.5 (season scoring says 153.8) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401909547",
-    "sport": "CBB",
-    "game": "Xavier Musketeers @ Cincinnati Bearcats",
-    "home": "Cincinnati Bearcats",
-    "away": "Xavier Musketeers",
-    "time": "Sat 7:00 PM CT",
-    "start": "2026-12-06T01:00Z",
-    "book": "Draft Kings",
-    "line": "CIN -4.5",
-    "home_line": -4.5,
-    "home_line_open": -5.5,
-    "spread_odds": [
-     -107,
-     -113
-    ],
-    "total": 152.5,
-    "total_open": 152.5,
-    "home_ml": -205,
-    "away_ml": 170,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 7.4,
-    "model_b": 6.5,
-    "games_played": [
-     9,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "7-2",
-     "8-1"
-    ],
-    "venue": "Fifth Third Arena (OH)",
-    "tv": "ESPN2",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Filip Borovicanin",
-      "Mike Nwoko"
-     ],
-     [
-      "Elijah Perryman",
-      "Tyler Tejada"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     3
-    ],
-    "form5": [
-     2.2,
-     15.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Musketeers 3 day(s), Bearcats 3 day(s)",
-     "Line moved 1 pts toward Xavier Musketeers since open (-5.5 to -4.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +15.0 a game, theirs +2.2)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 146.4,
-    "gap_a": 2.9,
-    "gap_b": 2.0,
-    "gap_min": 2.9,
-    "pick": "Cincinnati Bearcats -4.5",
-    "price": -113,
-    "side": "home",
-    "fair_line": -6.9,
-    "playable_to": null,
-    "sim_cover": 0.587,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.1,
-    "components": {
-     "efficiency": 0.32,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": -6.1,
-    "total_lean": "Under 152.5 (season scoring says 146.4) - WATCH only, totals have no past-games test yet"
+    "total_gap": 2.4
    },
    {
     "id": "401909745",
@@ -10630,7 +10768,7 @@
     "away_ml": 124,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 1.7,
+    "model_a": 1.9,
     "model_b": 4.8,
     "games_played": [
      9,
@@ -10683,7 +10821,7 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 161.2,
-    "gap_a": -0.8,
+    "gap_a": -0.6,
     "gap_b": 2.3,
     "gap_min": 2.3,
     "pick": "St. John's Red Storm -2.5",
@@ -10691,7 +10829,7 @@
     "side": "home",
     "fair_line": -3.3,
     "playable_to": null,
-    "sim_cover": 0.528,
+    "sim_cover": 0.531,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -10722,122 +10860,6 @@
     },
     "total_gap": -6.3,
     "total_lean": "Under 167.5 (season scoring says 161.2) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401918951",
-    "sport": "CBB",
-    "game": "Louisville Cardinals @ Michigan Wolverines",
-    "home": "Michigan Wolverines",
-    "away": "Louisville Cardinals",
-    "time": "Sat 11:00 AM CT",
-    "start": "2026-12-05T17:00Z",
-    "book": "Draft Kings",
-    "line": "LOU -5.5",
-    "home_line": 5.5,
-    "home_line_open": 3.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 163.5,
-    "total_open": 164.5,
-    "home_ml": 195,
-    "away_ml": -238,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -4.6,
-    "model_b": -5.3,
-    "games_played": [
-     9,
-     9
-    ],
-    "neutral": true,
-    "records": [
-     "7-2",
-     "5-4"
-    ],
-    "venue": "Little Caesars Arena",
-    "tv": "Peacock",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Flory Bidunga",
-      "Seth Trimble"
-     ],
-     [
-      "Elliot Cadeau",
-      "J.P. Estrella",
-      "Moustapha Thiam"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     4
-    ],
-    "form5": [
-     9.0,
-     -1.4
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Cardinals 4 day(s), Wolverines 4 day(s)",
-     "Line moved 2 pts toward Louisville Cardinals since open (+3.5 to +5.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -1.4 a game, theirs +9.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 161.3,
-    "gap_a": 0.9,
-    "gap_b": 0.2,
-    "gap_min": 0.9,
-    "pick": "Michigan Wolverines +5.5",
-    "price": -112,
-    "side": "home",
-    "fair_line": 4.9,
-    "playable_to": null,
-    "sim_cover": 0.52,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.1,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": -2.2
    },
    {
     "id": "401911041",
@@ -10972,13 +10994,13 @@
      -104,
      -116
     ],
-    "total": 143.5,
+    "total": 142.5,
     "total_open": 142.5,
     "home_ml": -675,
     "away_ml": 490,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 12.4,
+    "model_a": 12.1,
     "model_b": 9.8,
     "games_played": [
      11,
@@ -11032,15 +11054,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 145.8,
-    "gap_a": 1.9,
+    "gap_a": 1.6,
     "gap_b": -0.7,
-    "gap_min": 1.9,
+    "gap_min": 1.6,
     "pick": "Campbell Fighting Camels -10.5",
     "price": -116,
     "side": "home",
-    "fair_line": -11.1,
+    "fair_line": -10.9,
     "playable_to": null,
-    "sim_cover": 0.521,
+    "sim_cover": 0.516,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -11059,7 +11081,7 @@
     "veto": false,
     "conf": 5.0,
     "components": {
-     "efficiency": 0.21,
+     "efficiency": 0.18,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -11069,55 +11091,55 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 2.3
+    "total_gap": 3.3
    },
    {
-    "id": "401918981",
+    "id": "401913422",
     "sport": "CBB",
-    "game": "Radford Highlanders @ East Carolina Pirates",
-    "home": "East Carolina Pirates",
-    "away": "Radford Highlanders",
-    "time": "Sat 1:00 PM CT",
-    "start": "2026-12-05T19:00Z",
+    "game": "Idaho Vandals @ Portland State Vikings",
+    "home": "Portland State Vikings",
+    "away": "Idaho Vandals",
+    "time": "Sat 4:00 PM CT",
+    "start": "2026-12-05T22:00Z",
     "book": "Draft Kings",
-    "line": "ECU -2.5",
-    "home_line": -2.5,
-    "home_line_open": -3.5,
+    "line": "PRST -6.5",
+    "home_line": -6.5,
+    "home_line_open": -6.5,
     "spread_odds": [
      -110,
      -110
     ],
-    "total": 144.5,
-    "total_open": 144.5,
-    "home_ml": -148,
-    "away_ml": 124,
+    "total": 149.5,
+    "total_open": 150.5,
+    "home_ml": -270,
+    "away_ml": 220,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 1.4,
-    "model_b": 2.3,
+    "model_a": 8.5,
+    "model_b": 4.8,
     "games_played": [
-     10,
-     9
+     9,
+     10
     ],
     "neutral": false,
     "records": [
-     "5-5",
-     "4-5"
+     "4-5",
+     "6-4"
     ],
-    "venue": "Williams Arena at Minges Coliseum",
-    "tv": "ESPN+",
+    "venue": "Viking Pavilion",
+    "tv": "ESPN+, Rose City Sports Net",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Frederik Erichsen",
-      "Warren Keel Jr."
+      "Kase Wynott",
+      "Miles Klapper",
+      "Seth Joba"
      ],
      [
-      "Cian Medley",
-      "Kaden Cooper",
-      "Trevor Best"
+      "Jaquay Randolph",
+      "Yaroslav Nikonov"
      ]
     ],
     "goalies": [
@@ -11126,148 +11148,34 @@
     ],
     "rest": [
      2,
-     4
+     2
     ],
     "form5": [
-     12.6,
-     -1.2
+     1.2,
+     8.0
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Highlanders 2 day(s), Pirates 4 day(s)",
-     "Line moved 1 pts toward Radford Highlanders since open (-3.5 to -2.5 home)",
+     "Rest: Vandals 2 day(s), Vikings 2 day(s)",
      "Indoors - weather does not matter",
-     "Last 5 games agree (our side +12.6 a game, theirs -1.2)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 147.9,
-    "gap_a": -1.1,
-    "gap_b": -0.2,
-    "gap_min": 1.1,
-    "pick": "Radford Highlanders +2.5",
-    "price": -110,
-    "side": "away",
-    "fair_line": 1.9,
-    "playable_to": null,
-    "sim_cover": 0.523,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.12,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 3.4
-   },
-   {
-    "id": "401917560",
-    "sport": "CBB",
-    "game": "San Diego Toreros @ Wyoming Cowboys",
-    "home": "Wyoming Cowboys",
-    "away": "San Diego Toreros",
-    "time": "Sat 3:00 PM CT",
-    "start": "2026-12-05T21:00Z",
-    "book": "Draft Kings",
-    "line": "WYO -9.5",
-    "home_line": -9.5,
-    "home_line_open": -9.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 143.5,
-    "total_open": 143.5,
-    "home_ml": -485,
-    "away_ml": 370,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 11.8,
-    "model_b": 8.7,
-    "games_played": [
-     9,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "8-1",
-     "7-2"
-    ],
-    "venue": "Arena-Auditorium",
-    "tv": "MW+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Davion Hill",
-      "Sekou Konneh"
-     ],
-     [
-      "Nasir Meyer"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     9.4,
-     14.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Toreros 4 day(s), Cowboys 3 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +14.6 a game, theirs +9.4)"
+     "Last 5 games agree (our side +8.0 a game, theirs +1.2)"
     ],
     "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 146.3,
-    "gap_a": 2.3,
-    "gap_b": -0.8,
-    "gap_min": 2.3,
-    "pick": "Wyoming Cowboys -9.5",
-    "price": -105,
+    "total_model": 156.0,
+    "gap_a": 2.0,
+    "gap_b": -1.7,
+    "gap_min": 2.0,
+    "pick": "Portland State Vikings -6.5",
+    "price": -110,
     "side": "home",
-    "fair_line": -10.2,
+    "fair_line": -6.7,
     "playable_to": null,
-    "sim_cover": 0.526,
+    "sim_cover": 0.506,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -11286,7 +11194,7 @@
     "veto": false,
     "conf": 5.0,
     "components": {
-     "efficiency": 0.25,
+     "efficiency": 0.22,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -11296,7 +11204,8 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 2.8
+    "total_gap": 6.5,
+    "total_lean": "Over 149.5 (season scoring says 156.0) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401909508",
@@ -11314,13 +11223,13 @@
      -111,
      -109
     ],
-    "total": 146.5,
+    "total": 144.5,
     "total_open": 144.5,
     "home_ml": -310,
     "away_ml": 250,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 6.5,
+    "model_a": 6.4,
     "model_b": 7.4,
     "games_played": [
      9,
@@ -11374,15 +11283,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 149.8,
-    "gap_a": -1.0,
+    "gap_a": -1.1,
     "gap_b": -0.1,
-    "gap_min": 1.0,
+    "gap_min": 1.1,
     "pick": "SMU Mustangs +7.5",
     "price": -111,
     "side": "away",
     "fair_line": 6.9,
     "playable_to": null,
-    "sim_cover": 0.521,
+    "sim_cover": 0.522,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -11411,7 +11320,7 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 3.3
+    "total_gap": 5.3
    },
    {
     "id": "401925051",
@@ -11435,7 +11344,7 @@
     "away_ml": -166,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -3.0,
+    "model_a": -3.5,
     "model_b": -3.1,
     "games_played": [
      8,
@@ -11488,15 +11397,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 152.6,
-    "gap_a": 0.5,
+    "gap_a": -0.0,
     "gap_b": 0.4,
-    "gap_min": 0.5,
+    "gap_min": 0.4,
     "pick": "LSU New Orleans Privateers +3.5",
     "price": -110,
     "side": "home",
-    "fair_line": 3.1,
+    "fair_line": 3.3,
     "playable_to": null,
-    "sim_cover": 0.515,
+    "sim_cover": 0.506,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -11515,7 +11424,7 @@
     "veto": false,
     "conf": 5.0,
     "components": {
-     "efficiency": 0.05,
+     "efficiency": 0.04,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -11526,6 +11435,230 @@
      "our history": 0.26
     },
     "total_gap": 4.1
+   },
+   {
+    "id": "401926865",
+    "sport": "CBB",
+    "game": "Valparaiso Beacons @ UNC Wilmington Seahawks",
+    "home": "UNC Wilmington Seahawks",
+    "away": "Valparaiso Beacons",
+    "time": "Sat 6:00 PM CT",
+    "start": "2026-12-06T00:00Z",
+    "book": "Draft Kings",
+    "line": "UNCW -6.5",
+    "home_line": -6.5,
+    "home_line_open": -6.5,
+    "spread_odds": [
+     -117,
+     -104
+    ],
+    "total": 154.5,
+    "total_open": 151.5,
+    "home_ml": -258,
+    "away_ml": 210,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 4.6,
+    "model_b": 8.5,
+    "games_played": [
+     8,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "5-3",
+     "9-1"
+    ],
+    "venue": "Trask Coliseum",
+    "tv": "FloSports",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "JT Pettigrew",
+      "Rakim Chaney"
+     ],
+     [
+      "Patrick Wessler",
+      "Tahlan Pettway"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     3
+    ],
+    "form5": [
+     5.2,
+     6.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Beacons 3 day(s), Seahawks 3 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 158.1,
+    "gap_a": -1.9,
+    "gap_b": 2.0,
+    "gap_min": 2.0,
+    "pick": "UNC Wilmington Seahawks -6.5",
+    "price": -104,
+    "side": "home",
+    "fair_line": -6.5,
+    "playable_to": null,
+    "sim_cover": 0.501,
+    "history": {
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.22,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.22
+    },
+    "total_gap": 3.6
+   },
+   {
+    "id": "401919035",
+    "sport": "CBB",
+    "game": "Boise State Broncos @ Wichita State Shockers",
+    "home": "Wichita State Shockers",
+    "away": "Boise State Broncos",
+    "time": "Sat 6:00 PM CT",
+    "start": "2026-12-06T00:00Z",
+    "book": "Draft Kings",
+    "line": "WICH -4.5",
+    "home_line": -4.5,
+    "home_line_open": -5.5,
+    "spread_odds": [
+     -114,
+     -106
+    ],
+    "total": 160.5,
+    "total_open": 160.5,
+    "home_ml": -205,
+    "away_ml": 170,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 5.1,
+    "model_b": 6.4,
+    "games_played": [
+     9,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "7-2",
+     "8-1"
+    ],
+    "venue": "Charles Koch Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Damari Wheeler-Thomas",
+      "Dovydas Butka"
+     ],
+     [
+      "Jordan Frison",
+      "William Berg"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     6,
+     5
+    ],
+    "form5": [
+     11.4,
+     15.2
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Broncos 6 day(s), Shockers 5 day(s)",
+     "Line moved 1 pts toward Boise State Broncos since open (-5.5 to -4.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 163.1,
+    "gap_a": 0.6,
+    "gap_b": 1.9,
+    "gap_min": 1.9,
+    "pick": "Wichita State Shockers -4.5",
+    "price": -106,
+    "side": "home",
+    "fair_line": -5.7,
+    "playable_to": null,
+    "sim_cover": 0.545,
+    "history": {
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.21,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.22
+    },
+    "total_gap": 2.6
    },
    {
     "id": "401917970",
@@ -11540,16 +11673,16 @@
     "home_line": -2.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -108,
-     -112
+     -111,
+     -108
     ],
     "total": 146.5,
     "total_open": 147.5,
-    "home_ml": -142,
-    "away_ml": 120,
+    "home_ml": -135,
+    "away_ml": 114,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 1.5,
+    "model_a": 1.4,
     "model_b": 4.3,
     "games_played": [
      9,
@@ -11601,15 +11734,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 153.3,
-    "gap_a": -1.0,
+    "gap_a": -1.1,
     "gap_b": 1.8,
     "gap_min": 1.8,
     "pick": "Abilene Christian Wildcats -2.5",
-    "price": -112,
+    "price": -108,
     "side": "home",
     "fair_line": -2.9,
     "playable_to": null,
-    "sim_cover": 0.514,
+    "sim_cover": 0.513,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -11722,7 +11855,7 @@
     "side": "home",
     "fair_line": -6.9,
     "playable_to": null,
-    "sim_cover": 0.515,
+    "sim_cover": 0.514,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -11754,6 +11887,122 @@
     "total_gap": 2.1
    },
    {
+    "id": "401919831",
+    "sport": "CBB",
+    "game": "Mercyhurst Lakers @ Morgan State Bears",
+    "home": "Morgan State Bears",
+    "away": "Mercyhurst Lakers",
+    "time": "Sat 1:00 PM CT",
+    "start": "2026-12-05T19:00Z",
+    "book": "Draft Kings",
+    "line": "MERC -2.5",
+    "home_line": 2.5,
+    "home_line_open": 3.5,
+    "spread_odds": [
+     -107,
+     -113
+    ],
+    "total": 140.5,
+    "total_open": 139.5,
+    "home_ml": 120,
+    "away_ml": -142,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -0.9,
+    "model_b": 0.4,
+    "games_played": [
+     10,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "4-6",
+     "4-5"
+    ],
+    "venue": "Hill Field House",
+    "tv": "",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Deraje Agbaosi",
+      "Jake Lemelman"
+     ],
+     [
+      "Alfred Worrell Jr.",
+      "Ibrahima Traore",
+      "Keith Richard"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     7
+    ],
+    "form5": [
+     -0.2,
+     -11.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Lakers 4 day(s), Bears 7 day(s)",
+     "Line moved 1 pts toward Morgan State Bears since open (+3.5 to +2.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Last 5 games point the other way (our side -11.6 a game, theirs -0.2)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 141.8,
+    "gap_a": 1.6,
+    "gap_b": 2.9,
+    "gap_min": 2.9,
+    "pick": "Morgan State Bears +2.5",
+    "price": -113,
+    "side": "home",
+    "fair_line": 0.3,
+    "playable_to": null,
+    "sim_cover": 0.581,
+    "history": {
+     "adj": 0.26,
+     "key": "CBB spread dog",
+     "w": 245,
+     "l": 173,
+     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.9,
+    "components": {
+     "efficiency": 0.32,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.26
+    },
+    "total_gap": 1.3
+   },
+   {
     "id": "401919209",
     "sport": "CBB",
     "game": "Wright State Raiders @ Green Bay Phoenix",
@@ -11775,7 +12024,7 @@
     "away_ml": -225,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -5.3,
+    "model_a": -6.6,
     "model_b": -6.5,
     "games_played": [
      9,
@@ -11829,15 +12078,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 147.3,
-    "gap_a": 0.2,
+    "gap_a": -1.1,
     "gap_b": -1.0,
-    "gap_min": 1.0,
+    "gap_min": 1.1,
     "pick": "Wright State Raiders -5.5",
     "price": -102,
     "side": "away",
-    "fair_line": -5.9,
+    "fair_line": -6.5,
     "playable_to": null,
-    "sim_cover": 0.515,
+    "sim_cover": 0.538,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -11856,7 +12105,7 @@
     "veto": false,
     "conf": 4.9,
     "components": {
-     "efficiency": 0.11,
+     "efficiency": 0.12,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -11890,7 +12139,7 @@
     "away_ml": 225,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 7.8,
+    "model_a": 7.7,
     "model_b": 5.6,
     "games_played": [
      8,
@@ -11942,15 +12191,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 140.2,
-    "gap_a": 1.3,
+    "gap_a": 1.2,
     "gap_b": -0.9,
-    "gap_min": 1.3,
+    "gap_min": 1.2,
     "pick": "Marquette Golden Eagles -6.5",
     "price": -114,
     "side": "home",
-    "fair_line": -6.7,
+    "fair_line": -6.6,
     "playable_to": null,
-    "sim_cover": 0.506,
+    "sim_cover": 0.505,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -11982,120 +12231,6 @@
     "total_gap": -3.3
    },
    {
-    "id": "401917382",
-    "sport": "CBB",
-    "game": "Sacramento State Hornets @ Utah Valley Wolverines",
-    "home": "Utah Valley Wolverines",
-    "away": "Sacramento State Hornets",
-    "time": "Sat 3:00 PM CT",
-    "start": "2026-12-05T21:00Z",
-    "book": "Draft Kings",
-    "line": "UVU -7.5",
-    "home_line": -7.5,
-    "home_line_open": -7.5,
-    "spread_odds": [
-     -107,
-     -113
-    ],
-    "total": 154.5,
-    "total_open": 154.5,
-    "home_ml": -325,
-    "away_ml": 260,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 8.2,
-    "model_b": 7.6,
-    "games_played": [
-     6,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "1-5",
-     "5-3"
-    ],
-    "venue": "UCCU Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Larry Hughes II",
-      "Marcus Wilson",
-      "Osiris Grady"
-     ],
-     [
-      "Dominick Nelson",
-      "Isaac Davis",
-      "Jordy Barnes"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -10.0,
-     -3.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Hornets 2 day(s), Wolverines 2 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side -3.8 a game, theirs -10.0)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 155.1,
-    "gap_a": 0.7,
-    "gap_b": 0.1,
-    "gap_min": 0.7,
-    "pick": "Utah Valley Wolverines -7.5",
-    "price": -113,
-    "side": "home",
-    "fair_line": -7.9,
-    "playable_to": null,
-    "sim_cover": 0.515,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.08,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 0.6
-   },
-   {
     "id": "401925015",
     "sport": "CBB",
     "game": "Northwestern State Demons @ Lamar Cardinals",
@@ -12108,8 +12243,8 @@
     "home_line": -13.5,
     "home_line_open": -14.5,
     "spread_odds": [
-     -110,
-     -110
+     -106,
+     -115
     ],
     "total": 151.5,
     "total_open": 152.5,
@@ -12176,7 +12311,7 @@
     "gap_b": 0.1,
     "gap_min": 3.1,
     "pick": "Northwestern State Demons +13.5",
-    "price": -110,
+    "price": -106,
     "side": "away",
     "fair_line": 12.0,
     "playable_to": null,
@@ -12199,7 +12334,7 @@
     "veto": false,
     "conf": 4.9,
     "components": {
-     "efficiency": 0.35,
+     "efficiency": 0.34,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -12211,230 +12346,6 @@
     },
     "total_gap": 7.2,
     "total_lean": "Over 151.5 (season scoring says 158.7) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401920861",
-    "sport": "CBB",
-    "game": "Bethune-Cookman Wildcats @ Marshall Thundering Herd",
-    "home": "Marshall Thundering Herd",
-    "away": "Bethune-Cookman Wildcats",
-    "time": "Sat 6:00 PM CT",
-    "start": "2026-12-06T00:00Z",
-    "book": "Draft Kings",
-    "line": "MRSH -6.5",
-    "home_line": -6.5,
-    "home_line_open": -6.5,
-    "spread_odds": [
-     -109,
-     -111
-    ],
-    "total": 153.5,
-    "total_open": 151.5,
-    "home_ml": -265,
-    "away_ml": 215,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 5.7,
-    "model_b": 7.6,
-    "games_played": [
-     8,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "1-7",
-     "4-5"
-    ],
-    "venue": "Cam Henderson Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Daniel Perez-Rouzan",
-      "Jaylen Jones",
-      "Kevin Patton Jr."
-     ],
-     [
-      "Luke Rasmussen",
-      "Noah Otshudi"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     7,
-     3
-    ],
-    "form5": [
-     -4.0,
-     4.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Wildcats 7 day(s), Herd 3 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +4.0 a game, theirs -4.0)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 151.6,
-    "gap_a": -0.8,
-    "gap_b": 1.1,
-    "gap_min": 1.1,
-    "pick": "Marshall Thundering Herd -6.5",
-    "price": -111,
-    "side": "home",
-    "fair_line": -6.6,
-    "playable_to": null,
-    "sim_cover": 0.505,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.12,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": -1.9
-   },
-   {
-    "id": "401919035",
-    "sport": "CBB",
-    "game": "Boise State Broncos @ Wichita State Shockers",
-    "home": "Wichita State Shockers",
-    "away": "Boise State Broncos",
-    "time": "Sat 6:00 PM CT",
-    "start": "2026-12-06T00:00Z",
-    "book": "Draft Kings",
-    "line": "WICH -5.5",
-    "home_line": -5.5,
-    "home_line_open": -5.5,
-    "spread_odds": [
-     -114,
-     -106
-    ],
-    "total": 160.5,
-    "total_open": 160.5,
-    "home_ml": -250,
-    "away_ml": 205,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 5.2,
-    "model_b": 6.4,
-    "games_played": [
-     9,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "7-2",
-     "8-1"
-    ],
-    "venue": "Charles Koch Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Damari Wheeler-Thomas",
-      "Dovydas Butka"
-     ],
-     [
-      "Jordan Frison",
-      "William Berg"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     6,
-     5
-    ],
-    "form5": [
-     11.4,
-     15.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Broncos 6 day(s), Shockers 5 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 163.1,
-    "gap_a": -0.3,
-    "gap_b": 0.9,
-    "gap_min": 0.9,
-    "pick": "Wichita State Shockers -5.5",
-    "price": -106,
-    "side": "home",
-    "fair_line": -5.8,
-    "playable_to": null,
-    "sim_cover": 0.511,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.1,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 2.6
    },
    {
     "id": "401919852",
@@ -12636,7 +12547,7 @@
     "side": "away",
     "fair_line": 9.3,
     "playable_to": null,
-    "sim_cover": 0.542,
+    "sim_cover": 0.543,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -12669,6 +12580,120 @@
     "total_lean": "Over 132.5 (season scoring says 146.4) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401917382",
+    "sport": "CBB",
+    "game": "Sacramento State Hornets @ Utah Valley Wolverines",
+    "home": "Utah Valley Wolverines",
+    "away": "Sacramento State Hornets",
+    "time": "Sat 3:00 PM CT",
+    "start": "2026-12-05T21:00Z",
+    "book": "Draft Kings",
+    "line": "UVU -7.5",
+    "home_line": -7.5,
+    "home_line_open": -7.5,
+    "spread_odds": [
+     -107,
+     -113
+    ],
+    "total": 154.5,
+    "total_open": 154.5,
+    "home_ml": -325,
+    "away_ml": 260,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 7.6,
+    "model_b": 7.6,
+    "games_played": [
+     6,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "1-5",
+     "5-3"
+    ],
+    "venue": "UCCU Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Larry Hughes II",
+      "Marcus Wilson",
+      "Osiris Grady"
+     ],
+     [
+      "Dominick Nelson",
+      "Isaac Davis",
+      "Jordy Barnes"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     -10.0,
+     -3.8
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Hornets 2 day(s), Wolverines 2 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side -3.8 a game, theirs -10.0)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 155.1,
+    "gap_a": 0.1,
+    "gap_b": 0.1,
+    "gap_min": 0.1,
+    "pick": "Utah Valley Wolverines -7.5",
+    "price": -113,
+    "side": "home",
+    "fair_line": -7.6,
+    "playable_to": null,
+    "sim_cover": 0.503,
+    "history": {
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.8,
+    "components": {
+     "efficiency": 0.01,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.22
+    },
+    "total_gap": 0.6
+   },
+   {
     "id": "401917381",
     "sport": "CBB",
     "game": "Long Beach State Beach @ Cal State Fullerton Titans",
@@ -12684,13 +12709,13 @@
      -108,
      -111
     ],
-    "total": 158.5,
+    "total": 157.5,
     "total_open": 157.5,
     "home_ml": -380,
     "away_ml": 300,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 6.8,
+    "model_a": 6.3,
     "model_b": 9.6,
     "games_played": [
      8,
@@ -12745,15 +12770,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 160.9,
-    "gap_a": -1.7,
+    "gap_a": -2.2,
     "gap_b": 1.1,
-    "gap_min": 1.7,
+    "gap_min": 2.2,
     "pick": "Long Beach State Beach +8.5",
     "price": -108,
     "side": "away",
-    "fair_line": 8.2,
+    "fair_line": 8.0,
     "playable_to": null,
-    "sim_cover": 0.511,
+    "sim_cover": 0.519,
     "history": {
      "adj": 0.26,
      "key": "CBB spread dog",
@@ -12772,7 +12797,7 @@
     "veto": false,
     "conf": 4.8,
     "components": {
-     "efficiency": 0.19,
+     "efficiency": 0.24,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -12782,238 +12807,7 @@
      "situational": 0.5,
      "our history": 0.26
     },
-    "total_gap": 2.4
-   },
-   {
-    "id": "401913424",
-    "sport": "CBB",
-    "game": "Montana State Bobcats @ Northern Arizona Lumberjacks",
-    "home": "Northern Arizona Lumberjacks",
-    "away": "Montana State Bobcats",
-    "time": "Sat 7:00 PM CT",
-    "start": "2026-12-06T01:00Z",
-    "book": "Draft Kings",
-    "line": "MTST -6.5",
-    "home_line": 6.5,
-    "home_line_open": 7.5,
-    "spread_odds": [
-     -117,
-     -104
-    ],
-    "total": 140.5,
-    "total_open": 143.5,
-    "home_ml": 260,
-    "away_ml": -325,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -8.4,
-    "model_b": -4.0,
-    "games_played": [
-     8,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "4-4",
-     "2-6"
-    ],
-    "venue": "Rolle Activity Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Cavin Holden",
-      "Jaden Steppe",
-      "Jed Miller"
-     ],
-     [
-      "Chris Komin",
-      "Lucas Toukam"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     2
-    ],
-    "form5": [
-     8.8,
-     -0.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Bobcats 5 day(s), Lumberjacks 2 day(s)",
-     "Line moved 1 pts toward Northern Arizona Lumberjacks since open (+7.5 to +6.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -0.2 a game, theirs +8.8)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 150.5,
-    "gap_a": -1.9,
-    "gap_b": 2.5,
-    "gap_min": 2.5,
-    "pick": "Northern Arizona Lumberjacks +6.5",
-    "price": -104,
-    "side": "home",
-    "fair_line": 6.2,
-    "playable_to": null,
-    "sim_cover": 0.511,
-    "history": {
-     "adj": 0.26,
-     "key": "CBB spread dog",
-     "w": 245,
-     "l": 173,
-     "text": "Our record on CBB spread dog: 245-173 (last 60 days, recent counts more) -> +0.26 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.8,
-    "components": {
-     "efficiency": 0.28,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.26
-    },
-    "total_gap": 10.0,
-    "total_lean": "Over 140.5 (season scoring says 150.5) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401913423",
-    "sport": "CBB",
-    "game": "Idaho State Bengals @ Utah Tech Trailblazers",
-    "home": "Utah Tech Trailblazers",
-    "away": "Idaho State Bengals",
-    "time": "Sat 8:00 PM CT",
-    "start": "2026-12-06T02:00Z",
-    "book": "Draft Kings",
-    "line": "UTU -2.5",
-    "home_line": -2.5,
-    "home_line_open": -2.5,
-    "spread_odds": [
-     -111,
-     -109
-    ],
-    "total": 153.5,
-    "total_open": 151.5,
-    "home_ml": -142,
-    "away_ml": 120,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 5.9,
-    "model_b": -0.1,
-    "games_played": [
-     8,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "3-5",
-     "3-6"
-    ],
-    "venue": "Burns Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "MaCarhy Morris",
-      "Malachi Johnson"
-     ],
-     [
-      "Christian Gibson",
-      "Ethan Potter",
-      "Mark Brown Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     7.4,
-     -1.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Bengals 2 day(s), Trailblazers 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -1.2 a game, theirs +7.4)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 158.5,
-    "gap_a": 3.4,
-    "gap_b": -2.6,
-    "gap_min": 3.4,
-    "pick": "Utah Tech Trailblazers -2.5",
-    "price": -109,
-    "side": "home",
-    "fair_line": -2.9,
-    "playable_to": null,
-    "sim_cover": 0.514,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 23,
-     "l": 29,
-     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.8,
-    "components": {
-     "efficiency": 0.37,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 5.0
+    "total_gap": 3.4
    },
    {
     "id": "401919213",
@@ -13097,9 +12891,9 @@
     "pick": "Robert Morris Colonials -1.5",
     "price": -110,
     "side": "home",
-    "fair_line": -1.7,
+    "fair_line": -1.6,
     "playable_to": null,
-    "sim_cover": 0.506,
+    "sim_cover": 0.505,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -13143,16 +12937,16 @@
     "home_line": -2.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -105,
-     -115
+     -115,
+     -105
     ],
     "total": 152.5,
     "total_open": 150.5,
-    "home_ml": -148,
-    "away_ml": 124,
+    "home_ml": -142,
+    "away_ml": 120,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 4.5,
+    "model_a": 4.6,
     "model_b": 0.6,
     "games_played": [
      8,
@@ -13207,15 +13001,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 149.3,
-    "gap_a": 2.0,
+    "gap_a": 2.1,
     "gap_b": -1.9,
-    "gap_min": 2.0,
+    "gap_min": 2.1,
     "pick": "Toledo Rockets -2.5",
-    "price": -115,
+    "price": -105,
     "side": "home",
     "fair_line": -2.6,
     "playable_to": null,
-    "sim_cover": 0.503,
+    "sim_cover": 0.504,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -13259,8 +13053,8 @@
     "home_line": -8.5,
     "home_line_open": -9.5,
     "spread_odds": [
-     -111,
-     -109
+     -106,
+     -114
     ],
     "total": 149.5,
     "total_open": 152.5,
@@ -13328,7 +13122,7 @@
     "gap_b": -1.5,
     "gap_min": 1.5,
     "pick": "Florida Gulf Coast Eagles +8.5",
-    "price": -111,
+    "price": -106,
     "side": "away",
     "fair_line": 7.2,
     "playable_to": null,
@@ -13386,7 +13180,7 @@
     "away_ml": -440,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -9.5,
+    "model_a": -10.3,
     "model_b": -11.4,
     "games_played": [
      12,
@@ -13440,15 +13234,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 153.6,
-    "gap_a": -0.0,
+    "gap_a": -0.8,
     "gap_b": -1.9,
     "gap_min": 1.9,
     "pick": "St. Thomas Tommies -9.5",
     "price": -114,
     "side": "away",
-    "fair_line": -10.4,
+    "fair_line": -10.8,
     "playable_to": null,
-    "sim_cover": 0.534,
+    "sim_cover": 0.548,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -13496,10 +13290,10 @@
      -115,
      -105
     ],
-    "total": 139.5,
+    "total": 138.5,
     "total_open": 139.5,
-    "home_ml": -115,
-    "away_ml": -105,
+    "home_ml": -110,
+    "away_ml": -110,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -0.0,
@@ -13562,9 +13356,9 @@
     "pick": "Old Dominion Monarchs -1.5",
     "price": -105,
     "side": "home",
-    "fair_line": -1.7,
+    "fair_line": -1.6,
     "playable_to": null,
-    "sim_cover": 0.506,
+    "sim_cover": 0.505,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -13593,8 +13387,240 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 7.7,
-    "total_lean": "Over 139.5 (season scoring says 147.2) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.7,
+    "total_lean": "Over 138.5 (season scoring says 147.2) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401920985",
+    "sport": "CBB",
+    "game": "East Texas A&M Lions @ Stephen F. Austin Lumberjacks",
+    "home": "Stephen F. Austin Lumberjacks",
+    "away": "East Texas A&M Lions",
+    "time": "Sat 7:00 PM CT",
+    "start": "2026-12-06T01:00Z",
+    "book": "Draft Kings",
+    "line": "SFA -12.5",
+    "home_line": -12.5,
+    "home_line_open": -11.5,
+    "spread_odds": [
+     -107,
+     -113
+    ],
+    "total": 142.5,
+    "total_open": 144.5,
+    "home_ml": -750,
+    "away_ml": 525,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 14.4,
+    "model_b": 11.6,
+    "games_played": [
+     8,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "4-4",
+     "6-2"
+    ],
+    "venue": "William R. Johnson Coliseum",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Alonzo Dodd",
+      "Mohamed Diakite"
+     ],
+     [
+      "Erik Makke",
+      "Gediminas Alisas"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     7,
+     4
+    ],
+    "form5": [
+     -11.0,
+     1.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Lions 7 day(s), Lumberjacks 4 day(s)",
+     "Line moved 1 pts toward Stephen F. Austin Lumberjacks since open (-11.5 to -12.5 home)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +1.6 a game, theirs -11.0)"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 153.8,
+    "gap_a": 1.9,
+    "gap_b": -0.9,
+    "gap_min": 1.9,
+    "pick": "Stephen F. Austin Lumberjacks -12.5",
+    "price": -113,
+    "side": "home",
+    "fair_line": -13.0,
+    "playable_to": null,
+    "sim_cover": 0.517,
+    "history": {
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.6,
+    "components": {
+     "efficiency": 0.21,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.22
+    },
+    "total_gap": 11.3,
+    "total_lean": "Over 142.5 (season scoring says 153.8) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401918951",
+    "sport": "CBB",
+    "game": "Louisville Cardinals @ Michigan Wolverines",
+    "home": "Michigan Wolverines",
+    "away": "Louisville Cardinals",
+    "time": "Sat 11:00 AM CT",
+    "start": "2026-12-05T17:00Z",
+    "book": "Draft Kings",
+    "line": "LOU -4.5",
+    "home_line": 4.5,
+    "home_line_open": 3.5,
+    "spread_odds": [
+     -111,
+     -109
+    ],
+    "total": 163.5,
+    "total_open": 164.5,
+    "home_ml": 180,
+    "away_ml": -218,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -4.7,
+    "model_b": -5.3,
+    "games_played": [
+     9,
+     9
+    ],
+    "neutral": true,
+    "records": [
+     "7-2",
+     "5-4"
+    ],
+    "venue": "Little Caesars Arena",
+    "tv": "Peacock",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Flory Bidunga",
+      "Seth Trimble"
+     ],
+     [
+      "Elliot Cadeau",
+      "J.P. Estrella",
+      "Moustapha Thiam"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     4
+    ],
+    "form5": [
+     9.0,
+     -1.4
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Cardinals 4 day(s), Wolverines 4 day(s)",
+     "Line moved 1 pts toward Louisville Cardinals since open (+3.5 to +4.5 home)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +9.0 a game, theirs -1.4)"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 161.3,
+    "gap_a": -0.2,
+    "gap_b": -0.8,
+    "gap_min": 0.8,
+    "pick": "Louisville Cardinals -4.5",
+    "price": -111,
+    "side": "away",
+    "fair_line": -5.0,
+    "playable_to": null,
+    "sim_cover": 0.518,
+    "history": {
+     "adj": -0.22,
+     "key": "CBB spread fav",
+     "w": 23,
+     "l": 29,
+     "text": "Our record on CBB spread fav: 23-29 (last 60 days, recent counts more) -> -0.22 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.5,
+    "components": {
+     "efficiency": 0.09,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.22
+    },
+    "total_gap": -2.2
    },
    {
     "id": "401925069",
@@ -13609,8 +13635,8 @@
     "home_line": 1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -101,
-     -120
+     -105,
+     -116
     ],
     "total": 138.5,
     "total_open": 138.5,
@@ -13618,7 +13644,7 @@
     "away_ml": -120,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -1.7,
+    "model_a": -2.1,
     "model_b": -1.9,
     "games_played": [
      8,
@@ -13673,15 +13699,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 142.9,
-    "gap_a": -0.2,
+    "gap_a": -0.6,
     "gap_b": -0.4,
-    "gap_min": 0.4,
+    "gap_min": 0.6,
     "pick": "Texas A&M-Corpus Christi Islanders -1.5",
-    "price": -101,
+    "price": -105,
     "side": "away",
-    "fair_line": -1.8,
+    "fair_line": -2.0,
     "playable_to": null,
-    "sim_cover": 0.512,
+    "sim_cover": 0.519,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -13700,7 +13726,7 @@
     "veto": false,
     "conf": 4.5,
     "components": {
-     "efficiency": 0.05,
+     "efficiency": 0.07,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -13730,8 +13756,8 @@
     ],
     "total": 134.5,
     "total_open": 134.5,
-    "home_ml": -278,
-    "away_ml": 225,
+    "home_ml": -290,
+    "away_ml": 235,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 8.1,
@@ -13817,7 +13843,7 @@
     "veto": false,
     "conf": 4.5,
     "components": {
-     "efficiency": 0.07,
+     "efficiency": 0.06,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -13845,7 +13871,7 @@
      -111,
      -109
     ],
-    "total": 149.5,
+    "total": 150.5,
     "total_open": 149.5,
     "home_ml": -185,
     "away_ml": 154,
@@ -13912,7 +13938,7 @@
     "side": "home",
     "fair_line": -4.7,
     "playable_to": null,
-    "sim_cover": 0.508,
+    "sim_cover": 0.507,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -13941,7 +13967,7 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 0.1
+    "total_gap": -0.9
    },
    {
     "id": "401926797",
