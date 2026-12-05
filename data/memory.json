@@ -1,11 +1,11 @@
 {
  "buckets": {
   "CFB dog under 10": {
-   "w": 15,
+   "w": 16,
    "l": 21,
-   "units": -7.18,
-   "be": 0.5214,
-   "shrunk": 0.4651,
+   "units": -6.27,
+   "be": 0.5215,
+   "shrunk": 0.4713,
    "status": "proven loser"
   },
   "CFB conf 6-6.9": {
@@ -169,12 +169,12 @@
    "status": "learning"
   },
   "CFB conf 5.5-5.9": {
-   "w": 22,
+   "w": 23,
    "l": 24,
-   "units": -3.73,
+   "units": -2.83,
    "be": 0.5239,
-   "shrunk": 0.4896,
-   "status": "proven loser"
+   "shrunk": 0.4948,
+   "status": "learning"
   },
   "CFB conf under 5.5": {
    "w": 3,
@@ -604,6 +604,13 @@
    "from": "proven winner",
    "to": "learning",
    "text": "NHL ML dog: 19-27 (41%, -0.2 units). Counted as 45.8% after the pull toward 50/50; break-even 42.8%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "CFB conf 5.5-5.9",
+   "from": "proven loser",
+   "to": "learning",
+   "text": "CFB conf 5.5-5.9: 23-24 (49%, -2.8 units). Counted as 49.5% after the pull toward 50/50; break-even 52.4%. Now learning - back to watching."
   }
  ],
  "learned": {
@@ -1630,5 +1637,5 @@
    "strong": false
   }
  },
- "updated": "12/05 02:26 PM"
+ "updated": "12/05 02:51 PM"
 }
