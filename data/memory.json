@@ -1,19 +1,19 @@
 {
  "buckets": {
   "CFB dog under 10": {
-   "w": 14,
+   "w": 15,
    "l": 21,
-   "units": -8.13,
-   "be": 0.5217,
-   "shrunk": 0.4588,
+   "units": -7.18,
+   "be": 0.5214,
+   "shrunk": 0.4651,
    "status": "proven loser"
   },
   "CFB conf 6-6.9": {
-   "w": 18,
+   "w": 19,
    "l": 31,
-   "units": -14.77,
-   "be": 0.5243,
-   "shrunk": 0.4343,
+   "units": -13.81,
+   "be": 0.524,
+   "shrunk": 0.44,
    "status": "proven loser"
   },
   "CFB fav": {
@@ -82,10 +82,10 @@
   },
   "NHL conf 6-6.9": {
    "w": 47,
-   "l": 38,
-   "units": 0.59,
-   "be": 0.5494,
-   "shrunk": 0.5333,
+   "l": 39,
+   "units": -0.41,
+   "be": 0.5476,
+   "shrunk": 0.5294,
    "status": "learning"
   },
   "NHL conf 5.5-5.9": {
@@ -98,11 +98,11 @@
   },
   "NHL ML dog": {
    "w": 19,
-   "l": 26,
-   "units": 0.76,
-   "be": 0.4285,
-   "shrunk": 0.4632,
-   "status": "proven winner"
+   "l": 27,
+   "units": -0.24,
+   "be": 0.4277,
+   "shrunk": 0.4583,
+   "status": "learning"
   },
   "NBA fav": {
    "w": 22,
@@ -597,6 +597,13 @@
    "from": "learning",
    "to": "proven loser",
    "text": "NBA conf under 5.5: 13-17 (43%, -5.1 units). Counted as 47.5% after the pull toward 50/50; break-even 52.4%. Now proven loser - cash picks of this kind drop to $10."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "NHL ML dog",
+   "from": "proven winner",
+   "to": "learning",
+   "text": "NHL ML dog: 19-27 (41%, -0.2 units). Counted as 45.8% after the pull toward 50/50; break-even 42.8%. Now learning - back to watching."
   }
  ],
  "learned": {
@@ -1623,5 +1630,5 @@
    "strong": false
   }
  },
- "updated": "12/04 11:59 PM"
+ "updated": "12/05 12:24 AM"
 }
