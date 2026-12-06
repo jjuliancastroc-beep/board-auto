@@ -33,11 +33,11 @@
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
-   "w": 196,
+   "w": 197,
    "l": 155,
-   "units": 19.84,
-   "be": 0.5286,
-   "shrunk": 0.5511,
+   "units": 20.69,
+   "be": 0.5287,
+   "shrunk": 0.5522,
    "status": "proven winner"
   },
   "CBB dog 20+": {
@@ -49,11 +49,11 @@
    "status": "proven winner"
   },
   "CBB dog 10-20": {
-   "w": 81,
+   "w": 82,
    "l": 68,
-   "units": 4.38,
+   "units": 5.23,
    "be": 0.5275,
-   "shrunk": 0.5327,
+   "shrunk": 0.535,
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
@@ -114,10 +114,10 @@
   },
   "NBA conf 6-6.9": {
    "w": 18,
-   "l": 9,
-   "units": 7.09,
-   "be": 0.5277,
-   "shrunk": 0.5584,
+   "l": 10,
+   "units": 6.09,
+   "be": 0.5274,
+   "shrunk": 0.5513,
    "status": "learning"
   },
   "CBB conf 7-7.9": {
@@ -146,11 +146,11 @@
   },
   "NBA dog under 10": {
    "w": 20,
-   "l": 13,
-   "units": 5.16,
-   "be": 0.5246,
-   "shrunk": 0.5422,
-   "status": "proven winner"
+   "l": 14,
+   "units": 4.16,
+   "be": 0.5244,
+   "shrunk": 0.5357,
+   "status": "learning"
   },
   "CFB conf 7-7.9": {
    "w": 5,
@@ -611,6 +611,13 @@
    "from": "proven loser",
    "to": "learning",
    "text": "CFB conf 5.5-5.9: 23-24 (49%, -2.8 units). Counted as 49.5% after the pull toward 50/50; break-even 52.4%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "NBA dog under 10",
+   "from": "proven winner",
+   "to": "learning",
+   "text": "NBA dog under 10: 20-14 (59%, +4.2 units). Counted as 53.6% after the pull toward 50/50; break-even 52.4%. Now learning - back to watching."
   }
  ],
  "learned": {
@@ -669,34 +676,34 @@
    "strong": false
   },
   "CBB points higher": {
-   "n": 784,
-   "hit": 0.4158,
+   "n": 786,
+   "hit": 0.416,
    "said": 0.491,
-   "gap": -0.0666,
+   "gap": -0.0665,
    "status": "learning",
    "strong": false
   },
   "CBB points lower": {
-   "n": 784,
-   "hit": 0.5842,
+   "n": 786,
+   "hit": 0.584,
    "said": 0.509,
-   "gap": 0.0666,
+   "gap": 0.0665,
    "status": "proven winner",
    "strong": false
   },
   "CBB three_points_made higher": {
-   "n": 351,
-   "hit": 0.3846,
-   "said": 0.4698,
-   "gap": -0.0663,
+   "n": 352,
+   "hit": 0.3864,
+   "said": 0.47,
+   "gap": -0.0652,
    "status": "learning",
    "strong": false
   },
   "CBB three_points_made lower": {
-   "n": 351,
-   "hit": 0.6154,
-   "said": 0.5302,
-   "gap": 0.0663,
+   "n": 352,
+   "hit": 0.6136,
+   "said": 0.53,
+   "gap": 0.0652,
    "status": "learning",
    "strong": false
   },
@@ -1565,10 +1572,10 @@
    "strong": false
   },
   "CBB conf under 5.5 leaned side": {
-   "n": 1442,
-   "hit": 0.405,
-   "said": 0.4822,
-   "gap": -0.0722,
+   "n": 1445,
+   "hit": 0.4055,
+   "said": 0.4823,
+   "gap": -0.0718,
    "status": "learning",
    "strong": false
   },
@@ -1637,5 +1644,5 @@
    "strong": false
   }
  },
- "updated": "12/05 09:38 PM"
+ "updated": "12/05 10:03 PM"
 }
