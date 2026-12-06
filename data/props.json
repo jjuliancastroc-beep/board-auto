@@ -20674,11 +20674,12 @@
   },
   "logged_at": "12/06 08:19 AM",
   "close_line": 9.5,
-  "result": null,
-  "actual": null,
+  "result": "Lost",
+  "actual": 12.0,
   "placed": false,
   "source": "Underdog board",
-  "odds": "-107"
+  "odds": "-107",
+  "clv": 0.0
  },
  {
   "id": "2026-12-06|5142725|points",
@@ -20719,11 +20720,12 @@
   },
   "logged_at": "12/06 08:19 AM",
   "close_line": 9.5,
-  "result": null,
-  "actual": null,
+  "result": "Won",
+  "actual": 0.0,
   "placed": false,
   "source": "Underdog board",
-  "odds": "+123"
+  "odds": "+123",
+  "clv": 0.0
  },
  {
   "id": "2026-12-06|4600981|receiving_yds",
@@ -20903,11 +20905,12 @@
   },
   "logged_at": "12/06 09:35 AM",
   "close_line": 17.5,
-  "result": null,
-  "actual": null,
+  "result": "Won",
+  "actual": 15.0,
   "placed": false,
   "source": "Underdog board",
-  "odds": "+101"
+  "odds": "+101",
+  "clv": 0.0
  },
  {
   "id": "2026-12-06|2576336|receiving_rec",
@@ -22023,5 +22026,52 @@
   "placed": false,
   "source": "Underdog board",
   "odds": "-117"
+ },
+ {
+  "id": "2026-12-06|4428512|passing_comps",
+  "date": "2026-12-06",
+  "sport": "NFL",
+  "player": "Kedon Slovis",
+  "team": "Arizona Cardinals",
+  "opp": "Philadelphia Eagles",
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "event_id": "401873104",
+  "espn_id": "4428512",
+  "stat": "passing_comps",
+  "label": "Completions",
+  "side": "lower",
+  "line": 18.5,
+  "pick": "Kedon Slovis Lower 18.5 Completions",
+  "proj": 6.7,
+  "p": 0.582,
+  "mkt": 0.532,
+  "edge": 5.0,
+  "conf": 6.4,
+  "call": "LEAN",
+  "start": "2026-12-06T21:05:00Z",
+  "time": "Sun 3:05 PM CT",
+  "playable_to": 7.0,
+  "bk": 0.539,
+  "bk_books": [
+   "Pinnacle"
+  ],
+  "components": {
+   "data": 2.0,
+   "hit rates": 0.3,
+   "vs Underdog": 1.0,
+   "role": 0.5,
+   "availability": 1.0,
+   "matchup": 1.0,
+   "sample": 0.2,
+   "test record": 0.5,
+   "our history": 0.12
+  },
+  "logged_at": "12/06 03:01 PM",
+  "close_line": 18.5,
+  "result": null,
+  "actual": null,
+  "placed": false,
+  "source": "Underdog board",
+  "odds": "-127"
  }
 ]
