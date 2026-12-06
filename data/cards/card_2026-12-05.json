@@ -11,181 +11,8 @@
  },
  {
   "sport": "NBA",
-  "games": [
-   {
-    "id": "401909453",
-    "sport": "NBA",
-    "game": "Memphis Grizzlies @ Portland Trail Blazers",
-    "home": "Portland Trail Blazers",
-    "away": "Memphis Grizzlies",
-    "time": "Sat 9:00 PM CT",
-    "start": "2026-12-06T03:00Z",
-    "book": "DraftKings",
-    "line": "POR -3.5",
-    "home_line": -3.5,
-    "home_line_open": -2.5,
-    "spread_odds": [
-     -104,
-     -116
-    ],
-    "total": 222.5,
-    "total_open": 226.5,
-    "home_ml": -170,
-    "away_ml": 142,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 3.0,
-    "model_b": 2.7,
-    "games_played": [
-     23,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "15-8",
-     "15-7"
-    ],
-    "venue": "Moda Center",
-    "tv": "Prime Video",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Jrue Holiday",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Yang Hansen",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Damian Lillard",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Vit Krejci",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Shaedon Sharpe",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Scotty Pippen Jr.",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Cameron Boozer",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jerami Grant",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "GG Jackson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Richie Saunders",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Cam Spencer",
-      "Cedric Coward",
-      "Ty Jerome"
-     ],
-     [
-      "Damian Lillard",
-      "Deni Avdija",
-      "Donovan Clingan"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     2
-    ],
-    "form5": [
-     0.2,
-     6.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Star Damian Lillard (Portland Trail Blazers) Out"
-    ],
-    "factors": [
-     "Rest: Grizzlies 3 day(s), Blazers 2 day(s)",
-     "Line moved 1 pts toward Portland Trail Blazers since open (-2.5 to -3.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +0.2 a game, theirs +6.0)"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 225.7,
-    "gap_a": -0.5,
-    "gap_b": -0.8,
-    "gap_min": 0.8,
-    "pick": "Memphis Grizzlies +3.5",
-    "price": -104,
-    "side": "away",
-    "fair_line": 2.9,
-    "playable_to": null,
-    "sim_cover": 0.52,
-    "history": {
-     "adj": 0.15,
-     "key": "NBA spread dog",
-     "w": 24,
-     "l": 16,
-     "text": "Our record on NBA spread dog: 24-16 (last 60 days, recent counts more) -> +0.15 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.1,
-    "components": {
-     "efficiency": 0.09,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.15
-    },
-    "total_gap": 3.2
-   }
-  ],
-  "n_past": 327,
-  "model_note": "Opponent-adjusted ratings model and last-10-games form. Checks star players (team leaders) on the injury report, back-to-backs and rest, line movement."
+  "games": [],
+  "note": "No games today."
  },
  {
   "sport": "CBB",
@@ -274,11 +101,11 @@
     "playable_to": null,
     "sim_cover": 0.502,
     "history": {
-     "adj": 0.23,
+     "adj": 0.24,
      "key": "CBB spread dog",
-     "w": 262,
-     "l": 189,
-     "text": "Our record on CBB spread dog: 262-189 (last 60 days, recent counts more) -> +0.23 to confidence"
+     "w": 264,
+     "l": 190,
+     "text": "Our record on CBB spread dog: 264-190 (last 60 days, recent counts more) -> +0.24 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -299,7 +126,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.23
+     "our history": 0.24
     },
     "total_gap": 6.0,
     "total_lean": "Over 151.5 (season scoring says 157.5) - WATCH only, totals have no past-games test yet"
