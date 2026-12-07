@@ -15,13 +15,13 @@
     "home_line": -6.0,
     "home_line_open": -4.5,
     "spread_odds": [
-     -107,
-     -113
+     -108,
+     -111
     ],
     "total": 51.5,
     "total_open": 48.5,
-    "home_ml": -269,
-    "away_ml": 221,
+    "home_ml": -263,
+    "away_ml": 216,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 3.1,
@@ -117,7 +117,7 @@
     "factors": [
      "Rest: Cowboys 11 day(s), Seahawks 8 day(s)",
      "Line moved 1.5 pts toward Seattle Seahawks since open (-4.5 to -6 home)",
-     "Kickoff forecast: wind 12 mph (gusts 29), 48F, rain chance 20%",
+     "Kickoff forecast: wind 12 mph (gusts 29), 48F, rain chance 19%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -127,7 +127,7 @@
     "wind": {
      "wind": 11.9,
      "gust": 29.3,
-     "rain": 20,
+     "rain": 19,
      "temp": 47.8,
      "src": "Open-Meteo"
     },
@@ -140,7 +140,7 @@
     "gap_b": -0.9,
     "gap_min": 2.9,
     "pick": "Dallas Cowboys +6",
-    "price": -107,
+    "price": -108,
     "side": "away",
     "fair_line": 4.1,
     "playable_to": null,
@@ -187,6 +187,152 @@
  {
   "sport": "NBA",
   "games": [
+   {
+    "id": "401937103",
+    "sport": "NBA",
+    "game": "Miami Heat @ Indiana Pacers",
+    "home": "Indiana Pacers",
+    "away": "Miami Heat",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-08T00:00Z",
+    "book": "DraftKings",
+    "line": "IND -4.5",
+    "home_line": -4.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 233.5,
+    "total_open": 237.5,
+    "home_ml": -170,
+    "away_ml": 143,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -0.5,
+    "model_b": -8.3,
+    "games_played": [
+     21,
+     22
+    ],
+    "neutral": false,
+    "records": [
+     "14-7",
+     "8-14"
+    ],
+    "venue": "Gainbridge Fieldhouse",
+    "tv": "NBCSN, Peacock, DAZN IND",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Johnny Furphy",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Quenton Jackson",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Ben Sheppard",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Giannis Antetokounmpo",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Bam Adebayo",
+      "Davion Mitchell",
+      "Giannis Antetokounmpo"
+     ],
+     [
+      "Andrew Nembhard",
+      "Ivica Zubac",
+      "Pascal Siakam",
+      "Tyrese Haliburton"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     5
+    ],
+    "form5": [
+     2.0,
+     1.0
+    ],
+    "decision": "CASH",
+    "reason": "Learned play: graded 5.6 (under the usual bar), but NBA dog under 10 is 21-14 (+5.0 units) on the Board - 54.1% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but confidence 5.6 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "flags": [
+     "Star Giannis Antetokounmpo (Miami Heat) Out",
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Heat 4 day(s), Pacers 5 day(s)",
+     "Line moved 3 pts toward Indiana Pacers since open (-1.5 to -4.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "One model is only barely past the bar"
+    ],
+    "invalidation": [
+     "Line moves past +4",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 231.7,
+    "gap_a": -5.0,
+    "gap_b": -12.8,
+    "gap_min": 5.0,
+    "pick": "Miami Heat +4.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": -4.4,
+    "playable_to": 4.0,
+    "sim_cover": 0.762,
+    "history": {
+     "adj": 0.14,
+     "key": "NBA spread dog",
+     "w": 25,
+     "l": 17,
+     "text": "Our record on NBA spread dog: 25-17 (last 60 days, recent counts more) -> +0.14 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.6,
+    "components": {
+     "efficiency": 0.56,
+     "veto": 1.0,
+     "models": 1.5,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.14
+    },
+    "total_gap": -1.8,
+    "stake": 10,
+    "learned": true
+   },
    {
     "id": "401937106",
     "sport": "NBA",
@@ -348,150 +494,6 @@
     "total_gap": -5.7
    },
    {
-    "id": "401937103",
-    "sport": "NBA",
-    "game": "Miami Heat @ Indiana Pacers",
-    "home": "Indiana Pacers",
-    "away": "Miami Heat",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-08T00:00Z",
-    "book": "DraftKings",
-    "line": "IND -3.5",
-    "home_line": -3.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -106,
-     -114
-    ],
-    "total": 234.5,
-    "total_open": 237.5,
-    "home_ml": -158,
-    "away_ml": 133,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -0.5,
-    "model_b": -8.3,
-    "games_played": [
-     21,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "14-7",
-     "8-14"
-    ],
-    "venue": "Gainbridge Fieldhouse",
-    "tv": "NBCSN, Peacock, DAZN IND",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Johnny Furphy",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Quenton Jackson",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Ben Sheppard",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Giannis Antetokounmpo",
-      "pos": "F",
-      "status": "Day-To-Day"
-     }
-    ],
-    "stars": [
-     [
-      "Bam Adebayo",
-      "Davion Mitchell",
-      "Giannis Antetokounmpo"
-     ],
-     [
-      "Andrew Nembhard",
-      "Ivica Zubac",
-      "Pascal Siakam",
-      "Tyrese Haliburton"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     5
-    ],
-    "form5": [
-     2.0,
-     1.0
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Star Giannis Antetokounmpo (Miami Heat) Day-To-Day",
-    "flags": [
-     "Star Giannis Antetokounmpo (Miami Heat) Day-To-Day",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Heat 4 day(s), Pacers 5 day(s)",
-     "Line moved 2 pts toward Indiana Pacers since open (-1.5 to -3.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 231.7,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": -4.0,
-    "gap_b": -11.8,
-    "gap_min": 11.8,
-    "pick": "Miami Heat +3.5",
-    "price": -106,
-    "side": "away",
-    "fair_line": -4.4,
-    "playable_to": null,
-    "sim_cover": 0.737,
-    "history": {
-     "adj": 0.14,
-     "key": "NBA spread dog",
-     "w": 25,
-     "l": 17,
-     "text": "Our record on NBA spread dog: 25-17 (last 60 days, recent counts more) -> +0.14 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 4.4,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 0.0,
-     "models": 0.5,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.14
-    },
-    "total_gap": -2.8
-   },
-   {
     "id": "401937105",
     "sport": "NBA",
     "game": "Brooklyn Nets @ Chicago Bulls",
@@ -504,13 +506,13 @@
     "home_line": -2.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -104,
-     -116
+     -114,
+     -106
     ],
-    "total": 229.5,
+    "total": 227.5,
     "total_open": 233.5,
-    "home_ml": -148,
-    "away_ml": 125,
+    "home_ml": -132,
+    "away_ml": 111,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 4.5,
@@ -528,6 +530,11 @@
     "tv": "DAZN (YES)",
     "indoor": true,
     "inj_home": [
+     {
+      "player": "Josh Giddey",
+      "pos": "G",
+      "status": "Day-To-Day"
+     },
      {
       "player": "Norman Powell",
       "pos": "G",
@@ -577,8 +584,9 @@
      2.2
     ],
     "decision": "PASS",
-    "reason": "Veto: Star Norman Powell (Chicago Bulls) Out; Models 10+ points apart - automatic pass",
+    "reason": "Veto: Star Josh Giddey (Chicago Bulls) Day-To-Day; Star Norman Powell (Chicago Bulls) Out; Models 10+ points apart - automatic pass",
     "flags": [
+     "Star Josh Giddey (Chicago Bulls) Day-To-Day",
      "Star Norman Powell (Chicago Bulls) Out",
      "A model is 7+ points from the market - re-check warning, not a reason to bet",
      "Models 10+ points apart - automatic pass"
@@ -593,11 +601,14 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 232.8,
+    "veto_sides": [
+     "game"
+    ],
     "gap_a": 2.0,
     "gap_b": 13.5,
     "gap_min": 13.5,
     "pick": "Chicago Bulls -2.5",
-    "price": -116,
+    "price": -106,
     "side": "home",
     "fair_line": -10.3,
     "playable_to": null,
@@ -618,19 +629,19 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 4.1,
+    "conf": 3.3,
     "components": {
      "efficiency": 1.0,
      "veto": 0.0,
      "models": 0.5,
-     "starters": 0.75,
+     "starters": 0.0,
      "coaching": 0.5,
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
      "our history": -0.18
     },
-    "total_gap": 3.3
+    "total_gap": 5.3
    },
    {
     "id": "401937104",
@@ -641,12 +652,12 @@
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-08T00:30Z",
     "book": "DraftKings",
-    "line": "TOR -6.5",
-    "home_line": -6.5,
+    "line": "TOR -5.5",
+    "home_line": -5.5,
     "home_line_open": -6.5,
     "spread_odds": [
-     -118,
-     -102
+     -102,
+     -119
     ],
     "total": 207.5,
     "total_open": 210.5,
@@ -731,7 +742,9 @@
     ],
     "factors": [
      "Rest: Hornets 5 day(s), Raptors 5 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Charlotte Hornets since open (-6.5 to -5.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
     "invalidation": [
@@ -741,21 +754,21 @@
     "veto_sides": [
      "game"
     ],
-    "gap_a": 2.0,
-    "gap_b": -2.6,
-    "gap_min": 2.6,
-    "pick": "Charlotte Hornets +6.5",
-    "price": -118,
-    "side": "away",
-    "fair_line": 6.2,
+    "gap_a": 3.0,
+    "gap_b": -1.6,
+    "gap_min": 3.0,
+    "pick": "Toronto Raptors -5.5",
+    "price": -119,
+    "side": "home",
+    "fair_line": -6.2,
     "playable_to": null,
-    "sim_cover": 0.51,
+    "sim_cover": 0.522,
     "history": {
-     "adj": 0.14,
-     "key": "NBA spread dog",
-     "w": 25,
-     "l": 17,
-     "text": "Our record on NBA spread dog: 25-17 (last 60 days, recent counts more) -> +0.14 to confidence"
+     "adj": -0.18,
+     "key": "NBA spread fav",
+     "w": 22,
+     "l": 27,
+     "text": "Our record on NBA spread fav: 22-27 (last 60 days, recent counts more) -> -0.18 to confidence"
     },
     "test_record": {
      "w": 57,
@@ -766,9 +779,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": true,
-    "conf": 2.4,
+    "conf": 2.1,
     "components": {
-     "efficiency": 0.29,
+     "efficiency": 0.33,
      "veto": 0.0,
      "models": 0.0,
      "starters": 0.0,
@@ -776,7 +789,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.14
+     "our history": -0.18
     },
     "total_gap": 10.8,
     "total_lean": "Over 207.5 (season scoring says 218.3) - WATCH only, totals have no past-games test yet"
@@ -788,6 +801,123 @@
  {
   "sport": "CBB",
   "games": [
+   {
+    "id": "401911205",
+    "sport": "CBB",
+    "game": "Fairleigh Dickinson Knights @ Fordham Rams",
+    "home": "Fordham Rams",
+    "away": "Fairleigh Dickinson Knights",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-08T00:00Z",
+    "book": "DraftKings",
+    "line": "FOR -17.5",
+    "home_line": -17.5,
+    "home_line_open": -14.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 141.5,
+    "total_open": 140.5,
+    "home_ml": -2800,
+    "away_ml": 1300,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 13.3,
+    "model_b": 8.5,
+    "games_played": [
+     10,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "7-3",
+     "9-2"
+    ],
+    "venue": "Rose Hill Gym",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Bol Agu",
+      "JR Jacobs",
+      "Travis Torain"
+     ],
+     [
+      "Abass Bodija",
+      "Amir Lindsey",
+      "Lateef Patrick Jr."
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     11.0,
+     10.2
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Knights 3 day(s), Rams 4 day(s)",
+     "Line moved 3 pts toward Fordham Rams since open (-14.5 to -17.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 144.9,
+    "gap_a": -4.2,
+    "gap_b": -9.0,
+    "gap_min": 9.0,
+    "pick": "Fairleigh Dickinson Knights +17.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 10.9,
+    "playable_to": null,
+    "sim_cover": 0.727,
+    "history": {
+     "adj": 0.23,
+     "key": "CBB spread dog",
+     "w": 273,
+     "l": 198,
+     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.2,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 1.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.23
+    },
+    "total_gap": 3.4
+   },
    {
     "id": "401921188",
     "sport": "CBB",
@@ -900,123 +1030,6 @@
      "our history": 0.23
     },
     "total_gap": -0.4
-   },
-   {
-    "id": "401911205",
-    "sport": "CBB",
-    "game": "Fairleigh Dickinson Knights @ Fordham Rams",
-    "home": "Fordham Rams",
-    "away": "Fairleigh Dickinson Knights",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-08T00:00Z",
-    "book": "DraftKings",
-    "line": "FOR -16.5",
-    "home_line": -16.5,
-    "home_line_open": -14.5,
-    "spread_odds": [
-     -103,
-     -118
-    ],
-    "total": 140.5,
-    "total_open": 140.5,
-    "home_ml": -2800,
-    "away_ml": 1300,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 13.3,
-    "model_b": 8.5,
-    "games_played": [
-     10,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "7-3",
-     "9-2"
-    ],
-    "venue": "Rose Hill Gym",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Bol Agu",
-      "JR Jacobs",
-      "Travis Torain"
-     ],
-     [
-      "Abass Bodija",
-      "Amir Lindsey",
-      "Lateef Patrick Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     11.0,
-     10.2
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Knights 3 day(s), Rams 4 day(s)",
-     "Line moved 2 pts toward Fordham Rams since open (-14.5 to -16.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 144.9,
-    "gap_a": -3.2,
-    "gap_b": -8.0,
-    "gap_min": 8.0,
-    "pick": "Fairleigh Dickinson Knights +16.5",
-    "price": -103,
-    "side": "away",
-    "fair_line": 10.9,
-    "playable_to": null,
-    "sim_cover": 0.696,
-    "history": {
-     "adj": 0.23,
-     "key": "CBB spread dog",
-     "w": 273,
-     "l": 198,
-     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 6.1,
-    "components": {
-     "efficiency": 0.89,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.23
-    },
-    "total_gap": 4.4
    },
    {
     "id": "401920871",
@@ -1379,7 +1392,7 @@
      -112,
      -108
     ],
-    "total": 142.5,
+    "total": 141.5,
     "total_open": 143.5,
     "home_ml": null,
     "away_ml": null,
@@ -1481,7 +1494,8 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 5.6
+    "total_gap": 6.6,
+    "total_lean": "Over 141.5 (season scoring says 148.1) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401906796",
@@ -1845,10 +1859,10 @@
     "home_line": 1.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -116,
-     -104
+     -111,
+     -109
     ],
-    "total": 128.5,
+    "total": 127.5,
     "total_open": 133.5,
     "home_ml": 105,
     "away_ml": -125,
@@ -1913,7 +1927,7 @@
     "gap_b": 2.4,
     "gap_min": 3.7,
     "pick": "Coppin State Eagles +1.5",
-    "price": -104,
+    "price": -109,
     "side": "home",
     "fair_line": -1.6,
     "playable_to": null,
@@ -1946,8 +1960,8 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 7.3,
-    "total_lean": "Over 128.5 (season scoring says 135.8) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.3,
+    "total_lean": "Over 127.5 (season scoring says 135.8) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401918458",
@@ -2418,145 +2432,6 @@
     "total_gap": 1.5
    },
    {
-    "id": "401926204",
-    "sport": "CBB",
-    "game": "Christendom Crusaders @ VMI Keydets",
-    "home": "VMI Keydets",
-    "away": "Christendom Crusaders",
-    "time": "Mon 5:00 PM CT",
-    "start": "2026-12-07T23:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": 11.4,
-    "games_played": [
-     2,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "6-5"
-    ],
-    "venue": "Cameron Hall",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Daniel Schultz",
-      "John Fowler"
-     ],
-     [
-      "Alexander Daushvili",
-      "Rickey Bradley Jr.",
-      "TJ Johnson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     null,
-     1.2
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Rest: Crusaders 2 day(s), Keydets 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [],
-    "total_model": 149.3
-   },
-   {
-    "id": "401912235",
-    "sport": "CBB",
-    "game": "York (NY) Cardinals @ Army Black Knights",
-    "home": "Army Black Knights",
-    "away": "York (NY) Cardinals",
-    "time": "Mon 5:00 PM CT",
-    "start": "2026-12-07T23:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": null,
-    "games_played": [
-     0,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "5-6"
-    ],
-    "venue": "Christl Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [],
-     [
-      "Dillon Watt",
-      "Ryan Curry",
-      "Tate Laczkowski"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     null,
-     2
-    ],
-    "form5": [
-     null,
-     0.6
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": []
-   },
-   {
     "id": "401911384",
     "sport": "CBB",
     "game": "Warren Wilson Owls @ Charleston Southern Buccaneers",
@@ -2789,7 +2664,7 @@
      170,
      -205
     ],
-    "total": 6.5,
+    "total": 5.5,
     "total_open": 6.5,
     "home_ml": 124,
     "away_ml": -148,
@@ -2918,8 +2793,8 @@
     "home_line": -135.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     -218,
-     180
+     -238,
+     195
     ],
     "total": 5.5,
     "total_open": 6.5,
@@ -3050,8 +2925,8 @@
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-08T02:00Z",
     "book": "DraftKings",
-    "line": "WSH -285",
-    "home_line": 285.0,
+    "line": "WSH -298",
+    "home_line": 298.0,
     "home_line_open": 1.5,
     "spread_odds": [
      -118,
@@ -3059,8 +2934,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": 230,
-    "away_ml": -285,
+    "home_ml": 240,
+    "away_ml": -298,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -1.3,
@@ -3112,7 +2987,7 @@
     "flags": [],
     "factors": [
      "Rest: Capitals 2 day(s), Canucks 2 day(s)",
-     "Line moved 283.5 pts toward Washington Capitals since open (+1.5 to +285 home)",
+     "Line moved 296.5 pts toward Washington Capitals since open (+1.5 to +298 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Logan Thompson (Capitals), Leevi Merilainen (Canucks)"
     ],
@@ -3122,20 +2997,20 @@
      "Price moves past -309 (our fair price)"
     ],
     "total_model": 7.1,
-    "gap_a": 0.0,
-    "gap_b": -9.2,
+    "gap_a": 0.9,
+    "gap_b": -8.4,
     "win_prob": [
      0.756,
      0.244
     ],
     "market_prob": [
-     0.71,
-     0.29
+     0.718,
+     0.282
     ],
-    "pick": "Washington Capitals ML (-285)",
-    "price": -285,
+    "pick": "Washington Capitals ML (-298)",
+    "price": -298,
     "side": "away",
-    "gap_min": 9.2,
+    "gap_min": 8.4,
     "fair_line": -309,
     "models_agree": false,
     "one_model": true,
@@ -3155,9 +3030,9 @@
      "l": 80,
      "text": "Our record on NHL ml: 83-80 (last 60 days, recent counts more) -> -0.04 to confidence"
     },
-    "conf": 6.4,
+    "conf": 6.3,
     "components": {
-     "efficiency": 0.92,
+     "efficiency": 0.84,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
