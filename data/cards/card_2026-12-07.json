@@ -15,13 +15,13 @@
     "home_line": -6.0,
     "home_line_open": -4.5,
     "spread_odds": [
-     -106,
-     -113
+     -107,
+     -112
     ],
     "total": 51.5,
     "total_open": 48.5,
-    "home_ml": -274,
-    "away_ml": 225,
+    "home_ml": -273,
+    "away_ml": 224,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 3.1,
@@ -145,7 +145,7 @@
     "gap_b": -0.9,
     "gap_min": 2.9,
     "pick": "Dallas Cowboys +6",
-    "price": -106,
+    "price": -107,
     "side": "away",
     "fair_line": 4.1,
     "playable_to": null,
@@ -201,12 +201,12 @@
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-08T01:00Z",
     "book": "DraftKings",
-    "line": "GS -3.5",
-    "home_line": 3.5,
+    "line": "GS -2.5",
+    "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -103,
-     -117
+     -118,
+     -103
     ],
     "total": 232.5,
     "total_open": 228.5,
@@ -303,22 +303,25 @@
     ],
     "factors": [
      "Rest: Warriors 6 day(s), Pelicans 5 day(s)",
+     "Line moved 1 pts toward New Orleans Pelicans since open (+3.5 to +2.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 228.8,
-    "gap_a": 1.9,
-    "gap_b": 13.9,
-    "gap_min": 13.9,
-    "pick": "New Orleans Pelicans +3.5",
-    "price": -117,
+    "gap_a": 0.9,
+    "gap_b": 12.9,
+    "gap_min": 12.9,
+    "pick": "New Orleans Pelicans +2.5",
+    "price": -103,
     "side": "home",
     "fair_line": -4.4,
     "playable_to": null,
-    "sim_cover": 0.736,
+    "sim_cover": 0.71,
     "history": {
      "adj": 0.14,
      "key": "NBA spread dog",
@@ -335,14 +338,14 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 5.1,
+    "conf": 4.8,
     "components": {
      "efficiency": 1.0,
      "veto": 0.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.14
@@ -919,6 +922,119 @@
     "total_gap": 5.4
    },
    {
+    "id": "401921188",
+    "sport": "CBB",
+    "game": "Pennsylvania Quakers @ Lafayette Leopards",
+    "home": "Lafayette Leopards",
+    "away": "Pennsylvania Quakers",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-08T00:00Z",
+    "book": "DraftKings",
+    "line": "PENN -4.5",
+    "home_line": 4.5,
+    "home_line_open": 4.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 151.5,
+    "total_open": 150.5,
+    "home_ml": 154,
+    "away_ml": -185,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -3.5,
+    "model_b": 1.7,
+    "games_played": [
+     11,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "7-4",
+     "5-6"
+    ],
+    "venue": "Kirby Sports Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Michael Zanoni",
+      "TJ Power"
+     ],
+     [
+      "Cooper Kesler",
+      "Jasraj Gill"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     3
+    ],
+    "form5": [
+     11.0,
+     4.6
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Quakers 2 day(s), Leopards 3 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +4.6 a game, theirs +11.0)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 152.1,
+    "gap_a": 1.0,
+    "gap_b": 6.2,
+    "gap_min": 6.2,
+    "pick": "Lafayette Leopards +4.5",
+    "price": -116,
+    "side": "home",
+    "fair_line": 0.9,
+    "playable_to": null,
+    "sim_cover": 0.63,
+    "history": {
+     "adj": 0.23,
+     "key": "CBB spread dog",
+     "w": 273,
+     "l": 198,
+     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.1,
+    "components": {
+     "efficiency": 0.69,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.23
+    },
+    "total_gap": 0.6
+   },
+   {
     "id": "401920871",
     "sport": "CBB",
     "game": "NJIT Highlanders @ Seton Hall Pirates",
@@ -1030,121 +1146,6 @@
      "our history": 0.23
     },
     "total_gap": 4.2
-   },
-   {
-    "id": "401921188",
-    "sport": "CBB",
-    "game": "Pennsylvania Quakers @ Lafayette Leopards",
-    "home": "Lafayette Leopards",
-    "away": "Pennsylvania Quakers",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-08T00:00Z",
-    "book": "DraftKings",
-    "line": "PENN -3.5",
-    "home_line": 3.5,
-    "home_line_open": 4.5,
-    "spread_odds": [
-     -116,
-     -104
-    ],
-    "total": 151.5,
-    "total_open": 150.5,
-    "home_ml": 145,
-    "away_ml": -175,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -3.5,
-    "model_b": 1.7,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "7-4",
-     "5-6"
-    ],
-    "venue": "Kirby Sports Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Michael Zanoni",
-      "TJ Power"
-     ],
-     [
-      "Cooper Kesler",
-      "Jasraj Gill"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     3
-    ],
-    "form5": [
-     11.0,
-     4.6
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Quakers 2 day(s), Leopards 3 day(s)",
-     "Line moved 1 pts toward Lafayette Leopards since open (+4.5 to +3.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side +4.6 a game, theirs +11.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 152.1,
-    "gap_a": 0.0,
-    "gap_b": 5.2,
-    "gap_min": 5.2,
-    "pick": "Lafayette Leopards +3.5",
-    "price": -104,
-    "side": "home",
-    "fair_line": 0.9,
-    "playable_to": null,
-    "sim_cover": 0.595,
-    "history": {
-     "adj": 0.23,
-     "key": "CBB spread dog",
-     "w": 273,
-     "l": 198,
-     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.6,
-    "components": {
-     "efficiency": 0.58,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.23
-    },
-    "total_gap": 0.6
    },
    {
     "id": "401917562",
@@ -1393,13 +1394,13 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -109,
-     -111
+     -103,
+     -117
     ],
     "total": 140.5,
     "total_open": 138.5,
-    "home_ml": 105,
-    "away_ml": -125,
+    "home_ml": 100,
+    "away_ml": -120,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -0.0,
@@ -1457,7 +1458,7 @@
     "gap_b": -4.3,
     "gap_min": 4.3,
     "pick": "Houston Christian Huskies -1.5",
-    "price": -109,
+    "price": -103,
     "side": "away",
     "fair_line": -2.9,
     "playable_to": null,
@@ -1492,6 +1493,127 @@
     },
     "total_gap": 10.1,
     "total_lean": "Over 140.5 (season scoring says 150.6) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401920204",
+    "sport": "CBB",
+    "game": "North Carolina Central Eagles @ VCU Rams",
+    "home": "VCU Rams",
+    "away": "North Carolina Central Eagles",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-08T00:00Z",
+    "book": "DraftKings",
+    "line": "VCU -30.5",
+    "home_line": -30.5,
+    "home_line_open": -32.5,
+    "spread_odds": [
+     -116,
+     -104
+    ],
+    "total": 140.5,
+    "total_open": 143.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 24.4,
+    "model_b": 10.7,
+    "games_played": [
+     10,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "3-7",
+     "6-2"
+    ],
+    "venue": "Siegel Center",
+    "tv": "ESPN+, MASN",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Cristian Sanon",
+      "Darius Kane",
+      "Tyler Mason"
+     ],
+     [
+      "Blake Harper",
+      "Torey Alston"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     4
+    ],
+    "form5": [
+     4.2,
+     7.0
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
+    "factors": [
+     "Rest: Eagles 2 day(s), Rams 4 day(s)",
+     "Line moved 2 pts toward North Carolina Central Eagles since open (-32.5 to -30.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "One model is only barely past the bar"
+    ],
+    "invalidation": [
+     "Line moves past +28.9",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 148.1,
+    "gap_a": -6.1,
+    "gap_b": -19.8,
+    "gap_min": 6.1,
+    "pick": "North Carolina Central Eagles +30.5",
+    "price": -116,
+    "side": "away",
+    "fair_line": 17.5,
+    "playable_to": 28.9,
+    "sim_cover": 0.88,
+    "history": {
+     "adj": 0.23,
+     "key": "CBB spread dog",
+     "w": 273,
+     "l": 198,
+     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 5.2,
+    "components": {
+     "efficiency": 0.68,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.23
+    },
+    "total_gap": 7.6,
+    "total_lean": "Over 140.5 (season scoring says 148.1) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401906796",
@@ -1622,13 +1744,13 @@
     "home_line": -10.5,
     "home_line_open": -12.5,
     "spread_odds": [
-     -107,
-     -113
+     -111,
+     -108
     ],
     "total": 151.5,
     "total_open": 152.5,
-    "home_ml": -650,
-    "away_ml": 470,
+    "home_ml": -600,
+    "away_ml": 440,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 10.5,
@@ -1689,7 +1811,7 @@
     "gap_b": 2.9,
     "gap_min": 2.9,
     "pick": "Lamar Cardinals -10.5",
-    "price": -113,
+    "price": -108,
     "side": "home",
     "fair_line": -12.0,
     "playable_to": null,
@@ -1726,127 +1848,6 @@
     "total_lean": "Over 151.5 (season scoring says 158.3) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401920204",
-    "sport": "CBB",
-    "game": "North Carolina Central Eagles @ VCU Rams",
-    "home": "VCU Rams",
-    "away": "North Carolina Central Eagles",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-08T00:00Z",
-    "book": "DraftKings",
-    "line": "VCU -29.5",
-    "home_line": -29.5,
-    "home_line_open": -32.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 140.5,
-    "total_open": 143.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 24.4,
-    "model_b": 10.7,
-    "games_played": [
-     10,
-     8
-    ],
-    "neutral": false,
-    "records": [
-     "3-7",
-     "6-2"
-    ],
-    "venue": "Siegel Center",
-    "tv": "ESPN+, MASN",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Cristian Sanon",
-      "Darius Kane",
-      "Tyler Mason"
-     ],
-     [
-      "Blake Harper",
-      "Torey Alston"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     4
-    ],
-    "form5": [
-     4.2,
-     7.0
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Eagles 2 day(s), Rams 4 day(s)",
-     "Line moved 3 pts toward North Carolina Central Eagles since open (-32.5 to -29.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "One model is only barely past the bar"
-    ],
-    "invalidation": [
-     "Line moves past +28.9",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 148.1,
-    "gap_a": -5.1,
-    "gap_b": -18.8,
-    "gap_min": 5.1,
-    "pick": "North Carolina Central Eagles +29.5",
-    "price": -108,
-    "side": "away",
-    "fair_line": 17.5,
-    "playable_to": 28.9,
-    "sim_cover": 0.861,
-    "history": {
-     "adj": 0.23,
-     "key": "CBB spread dog",
-     "w": 273,
-     "l": 198,
-     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": true,
-    "conf": 5.1,
-    "components": {
-     "efficiency": 0.57,
-     "veto": 0.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.23
-    },
-    "total_gap": 7.6,
-    "total_lean": "Over 140.5 (season scoring says 148.1) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401924994",
     "sport": "CBB",
     "game": "Incarnate Word Cardinals @ McNeese Cowboys",
@@ -1859,13 +1860,13 @@
     "home_line": -17.5,
     "home_line_open": -19.5,
     "spread_odds": [
-     -110,
-     -110
+     -106,
+     -114
     ],
-    "total": 144.5,
+    "total": 143.5,
     "total_open": 141.5,
-    "home_ml": -2800,
-    "away_ml": 1300,
+    "home_ml": -3200,
+    "away_ml": 1400,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 15.1,
@@ -1927,7 +1928,7 @@
     "gap_b": -4.0,
     "gap_min": 4.0,
     "pick": "Incarnate Word Cardinals +17.5",
-    "price": -110,
+    "price": -106,
     "side": "away",
     "fair_line": 14.3,
     "playable_to": null,
@@ -1960,8 +1961,8 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 10.4,
-    "total_lean": "Over 144.5 (season scoring says 154.9) - WATCH only, totals have no past-games test yet"
+    "total_gap": 11.4,
+    "total_lean": "Over 143.5 (season scoring says 154.9) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401918458",
@@ -1979,10 +1980,10 @@
      -110,
      -110
     ],
-    "total": 155.5,
+    "total": 156.5,
     "total_open": 156.5,
-    "home_ml": -4500,
-    "away_ml": 1700,
+    "home_ml": -6500,
+    "away_ml": 2000,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 24.0,
@@ -2078,7 +2079,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": -2.7
+    "total_gap": -3.7
    },
    {
     "id": "401921882",
@@ -2430,79 +2431,6 @@
      "our history": 0.23
     },
     "total_gap": 1.5
-   },
-   {
-    "id": "401926209",
-    "sport": "CBB",
-    "game": "Southern Virginia Knights @ Western Carolina Catamounts",
-    "home": "Western Carolina Catamounts",
-    "away": "Southern Virginia Knights",
-    "time": "Mon 10:00 AM CT",
-    "start": "2026-12-07T16:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": 11.2,
-    "games_played": [
-     1,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "5-5"
-    ],
-    "venue": "Ramsey Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Hyrum McConkie",
-      "Landon Catlett",
-      "Talmage Stucki"
-     ],
-     [
-      "Jacob Zhu",
-      "Jaeden Roberts",
-      "Samuel Dada"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     32,
-     2
-    ],
-    "form5": [
-     null,
-     9.4
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Rest: Knights 32 day(s), Catamounts 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [],
-    "total_model": 153.9
    },
    {
     "id": "401926204",
@@ -2873,8 +2801,8 @@
     "home_line": 148.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     164,
-     -198
+     170,
+     -205
     ],
     "total": 6.5,
     "total_open": 6.5,
@@ -3035,11 +2963,6 @@
     "tv": "ESPN+, CBJNHL, WWHO, The Spot - MTN",
     "indoor": true,
     "inj_home": [
-     {
-      "player": "Emil Lilleberg",
-      "pos": "D",
-      "status": "Out"
-     },
      {
       "player": "Nikita Kucherov",
       "pos": "RW",
