@@ -10,7 +10,7 @@
     "away": "Dallas Cowboys",
     "time": "Mon 7:15 PM CT",
     "start": "2026-12-08T01:15Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "SEA -6.5",
     "home_line": -6.5,
     "home_line_open": -4.5,
@@ -122,7 +122,7 @@
     "factors": [
      "Rest: Cowboys 11 day(s), Seahawks 8 day(s)",
      "Line moved 2 pts toward Seattle Seahawks since open (-4.5 to -6.5 home)",
-     "Kickoff forecast: wind 13 mph (gusts 32), 48F, rain chance 36%",
+     "Kickoff forecast: wind 13 mph (gusts 32), 48F, rain chance 31%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -132,7 +132,7 @@
     "wind": {
      "wind": 13.3,
      "gust": 32.0,
-     "rain": 36,
+     "rain": 31,
      "temp": 47.8,
      "src": "Open-Meteo"
     },
@@ -200,13 +200,13 @@
     "away": "Golden State Warriors",
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-08T01:00Z",
-    "book": "Draft Kings",
-    "line": "GS -3.5",
-    "home_line": 3.5,
+    "book": "DraftKings",
+    "line": "GS -2.5",
+    "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -103,
-     -118
+     -117,
+     -103
     ],
     "total": 231.5,
     "total_open": 228.5,
@@ -298,22 +298,25 @@
     ],
     "factors": [
      "Rest: Warriors 6 day(s), Pelicans 5 day(s)",
+     "Line moved 1 pts toward New Orleans Pelicans since open (+3.5 to +2.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 228.8,
-    "gap_a": 1.9,
-    "gap_b": 13.9,
-    "gap_min": 13.9,
-    "pick": "New Orleans Pelicans +3.5",
-    "price": -118,
+    "gap_a": 0.9,
+    "gap_b": 12.9,
+    "gap_min": 12.9,
+    "pick": "New Orleans Pelicans +2.5",
+    "price": -103,
     "side": "home",
     "fair_line": -4.4,
     "playable_to": null,
-    "sim_cover": 0.736,
+    "sim_cover": 0.71,
     "history": {
      "adj": 0.14,
      "key": "NBA spread dog",
@@ -330,14 +333,14 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 5.1,
+    "conf": 4.8,
     "components": {
      "efficiency": 1.0,
      "veto": 0.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.14
@@ -352,7 +355,7 @@
     "away": "Miami Heat",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "IND -1.5",
     "home_line": -1.5,
     "home_line_open": -1.5,
@@ -499,7 +502,7 @@
     "away": "Brooklyn Nets",
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-08T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "CHI -3.5",
     "home_line": -3.5,
     "home_line_open": -2.5,
@@ -507,7 +510,7 @@
      -112,
      -108
     ],
-    "total": 231.5,
+    "total": 230.5,
     "total_open": 233.5,
     "home_ml": -161,
     "away_ml": 136,
@@ -638,7 +641,7 @@
      "situational": 0.5,
      "our history": -0.18
     },
-    "total_gap": 1.3
+    "total_gap": 2.3
    },
    {
     "id": "401937104",
@@ -648,7 +651,7 @@
     "away": "Charlotte Hornets",
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-08T00:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "TOR -6.5",
     "home_line": -6.5,
     "home_line_open": -6.5,
@@ -804,7 +807,7 @@
     "away": "Pennsylvania Quakers",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "PENN -4.5",
     "home_line": 4.5,
     "home_line_open": 4.5,
@@ -917,13 +920,13 @@
     "away": "NJIT Highlanders",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "HALL -25.5",
     "home_line": -25.5,
     "home_line_open": -25.5,
     "spread_odds": [
-     -111,
-     -108
+     -114,
+     -106
     ],
     "total": 136.5,
     "total_open": 136.5,
@@ -987,7 +990,7 @@
     "gap_b": -6.7,
     "gap_min": 6.7,
     "pick": "NJIT Highlanders +25.5",
-    "price": -111,
+    "price": -114,
     "side": "away",
     "fair_line": 22.1,
     "playable_to": null,
@@ -1030,18 +1033,18 @@
     "away": "Fairleigh Dickinson Knights",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "FOR -16.5",
     "home_line": -16.5,
     "home_line_open": -14.5,
     "spread_odds": [
-     -115,
-     -105
+     -108,
+     -112
     ],
     "total": 139.5,
     "total_open": 140.5,
-    "home_ml": -2400,
-    "away_ml": 1200,
+    "home_ml": -2800,
+    "away_ml": 1300,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 13.3,
@@ -1104,7 +1107,7 @@
     "gap_b": -8.0,
     "gap_min": 8.0,
     "pick": "Fairleigh Dickinson Knights +16.5",
-    "price": -115,
+    "price": -108,
     "side": "away",
     "fair_line": 10.9,
     "playable_to": null,
@@ -1147,18 +1150,18 @@
     "away": "Florida Gulf Coast Eagles",
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-08T00:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "LMU -7.5",
     "home_line": -7.5,
     "home_line_open": -9.5,
     "spread_odds": [
-     -108,
-     -112
+     -115,
+     -105
     ],
     "total": 145.5,
     "total_open": 143.5,
-    "home_ml": -355,
-    "away_ml": 280,
+    "home_ml": -310,
+    "away_ml": 250,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 6.9,
@@ -1220,7 +1223,7 @@
     "gap_b": -5.4,
     "gap_min": 5.4,
     "pick": "Florida Gulf Coast Eagles +7.5",
-    "price": -108,
+    "price": -115,
     "side": "away",
     "fair_line": 4.5,
     "playable_to": null,
@@ -1264,18 +1267,18 @@
     "away": "Mercyhurst Lakers",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MERC -2.5",
     "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -115,
-     -105
+     -106,
+     -114
     ],
     "total": 129.5,
     "total_open": 133.5,
-    "home_ml": 124,
-    "away_ml": -148,
+    "home_ml": 114,
+    "away_ml": -135,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 2.2,
@@ -1337,7 +1340,7 @@
     "gap_b": 3.4,
     "gap_min": 4.7,
     "pick": "Coppin State Eagles +2.5",
-    "price": -105,
+    "price": -114,
     "side": "home",
     "fair_line": -1.6,
     "playable_to": null,
@@ -1381,13 +1384,13 @@
     "away": "Alabama A&M Bulldogs",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MSST -26.5",
     "home_line": -26.5,
     "home_line_open": -25.5,
     "spread_odds": [
-     -104,
-     -116
+     -114,
+     -106
     ],
     "total": 145.5,
     "total_open": 145.5,
@@ -1458,7 +1461,7 @@
     "gap_b": -19.1,
     "gap_min": 5.4,
     "pick": "Alabama A&M Bulldogs +26.5",
-    "price": -104,
+    "price": -114,
     "side": "away",
     "fair_line": 14.3,
     "playable_to": 25.6,
@@ -1495,52 +1498,51 @@
     "total_lean": "Over 145.5 (season scoring says 151.6) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401920986",
+    "id": "401920821",
     "sport": "CBB",
-    "game": "East Texas A&M Lions @ Lamar Cardinals",
-    "home": "Lamar Cardinals",
-    "away": "East Texas A&M Lions",
+    "game": "Houston Christian Huskies @ SE Louisiana Lions",
+    "home": "SE Louisiana Lions",
+    "away": "Houston Christian Huskies",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
-    "line": "LAM -10.5",
-    "home_line": -10.5,
-    "home_line_open": -12.5,
+    "book": "DraftKings",
+    "line": "HCU -1.5",
+    "home_line": 1.5,
+    "home_line_open": 1.5,
     "spread_odds": [
-     -103,
-     -118
+     -109,
+     -111
     ],
-    "total": 152.5,
-    "total_open": 152.5,
-    "home_ml": -650,
-    "away_ml": 470,
+    "total": 140.5,
+    "total_open": 138.5,
+    "home_ml": 105,
+    "away_ml": -125,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 10.5,
-    "model_b": 13.4,
+    "model_a": -0.0,
+    "model_b": -5.8,
     "games_played": [
      9,
-     8
+     9
     ],
     "neutral": false,
     "records": [
-     "4-5",
-     "5-3"
+     "7-2",
+     "4-5"
     ],
-    "venue": "Montagne Center",
+    "venue": "University Center",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Alonzo Dodd",
-      "Mohamed Diakite"
+      "Mambourou Mara",
+      "Max Alexander"
      ],
      [
-      "Jeremiah Jones",
-      "Niccolo Moretti",
-      "Quante Berry"
+      "Tyler Rolison",
+      "Yanis Ndjonga"
      ]
     ],
     "goalies": [
@@ -1552,33 +1554,31 @@
      2
     ],
     "form5": [
-     -13.6,
-     13.4
+     3.8,
+     -6.2
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Lions 2 day(s), Cardinals 2 day(s)",
-     "Line moved 2 pts toward East Texas A&M Lions since open (-12.5 to -10.5 home)",
+     "Rest: Huskies 2 day(s), Lions 2 day(s)",
      "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +13.4 a game, theirs -13.6)"
+     "Last 5 games agree (our side +3.8 a game, theirs -6.2)"
     ],
     "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 158.3,
-    "gap_a": -0.0,
-    "gap_b": 2.9,
-    "gap_min": 2.9,
-    "pick": "Lamar Cardinals -10.5",
-    "price": -118,
-    "side": "home",
-    "fair_line": -12.0,
+    "total_model": 150.6,
+    "gap_a": 1.5,
+    "gap_b": -4.3,
+    "gap_min": 4.3,
+    "pick": "Houston Christian Huskies -1.5",
+    "price": -109,
+    "side": "away",
+    "fair_line": -2.9,
     "playable_to": null,
-    "sim_cover": 0.553,
+    "sim_cover": 0.55,
     "history": {
      "adj": -0.23,
      "key": "CBB spread fav",
@@ -1595,9 +1595,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 5.1,
+    "conf": 5.2,
     "components": {
-     "efficiency": 0.33,
+     "efficiency": 0.47,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -1607,7 +1607,8 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 5.8
+    "total_gap": 10.1,
+    "total_lean": "Over 140.5 (season scoring says 150.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920204",
@@ -1617,7 +1618,7 @@
     "away": "North Carolina Central Eagles",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "VCU -29.5",
     "home_line": -29.5,
     "home_line_open": -32.5,
@@ -1731,6 +1732,122 @@
     "total_lean": "Over 140.5 (season scoring says 148.1) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401920986",
+    "sport": "CBB",
+    "game": "East Texas A&M Lions @ Lamar Cardinals",
+    "home": "Lamar Cardinals",
+    "away": "East Texas A&M Lions",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-08T00:00Z",
+    "book": "DraftKings",
+    "line": "LAM -11.5",
+    "home_line": -11.5,
+    "home_line_open": -12.5,
+    "spread_odds": [
+     -113,
+     -107
+    ],
+    "total": 151.5,
+    "total_open": 152.5,
+    "home_ml": -650,
+    "away_ml": 470,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 10.5,
+    "model_b": 13.4,
+    "games_played": [
+     9,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "4-5",
+     "5-3"
+    ],
+    "venue": "Montagne Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Alonzo Dodd",
+      "Mohamed Diakite"
+     ],
+     [
+      "Jeremiah Jones",
+      "Niccolo Moretti",
+      "Quante Berry"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     -13.6,
+     13.4
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Lions 2 day(s), Cardinals 2 day(s)",
+     "Line moved 1 pts toward East Texas A&M Lions since open (-12.5 to -11.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +13.4 a game, theirs -13.6)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 158.3,
+    "gap_a": -1.0,
+    "gap_b": 1.9,
+    "gap_min": 1.9,
+    "pick": "Lamar Cardinals -11.5",
+    "price": -107,
+    "side": "home",
+    "fair_line": -12.0,
+    "playable_to": null,
+    "sim_cover": 0.517,
+    "history": {
+     "adj": -0.23,
+     "key": "CBB spread fav",
+     "w": 27,
+     "l": 34,
+     "text": "Our record on CBB spread fav: 27-34 (last 60 days, recent counts more) -> -0.23 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.22,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.23
+    },
+    "total_gap": 6.8,
+    "total_lean": "Over 151.5 (season scoring says 158.3) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401924994",
     "sport": "CBB",
     "game": "Incarnate Word Cardinals @ McNeese Cowboys",
@@ -1738,7 +1855,7 @@
     "away": "Incarnate Word Cardinals",
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-08T00:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MCN -17.5",
     "home_line": -17.5,
     "home_line_open": -19.5,
@@ -1855,7 +1972,7 @@
     "away": "William & Mary Tribe",
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-08T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MISS -21.5",
     "home_line": -21.5,
     "home_line_open": -24.5,
@@ -1965,123 +2082,6 @@
     "total_gap": -2.7
    },
    {
-    "id": "401906810",
-    "sport": "CBB",
-    "game": "Alabama State Hornets @ Oklahoma Sooners",
-    "home": "Oklahoma Sooners",
-    "away": "Alabama State Hornets",
-    "time": "Mon 8:00 PM CT",
-    "start": "2026-12-08T02:00Z",
-    "book": "Draft Kings",
-    "line": "OU -25.5",
-    "home_line": -25.5,
-    "home_line_open": -25.5,
-    "spread_odds": [
-     -111,
-     -108
-    ],
-    "total": 141.5,
-    "total_open": 139.5,
-    "home_ml": -9000,
-    "away_ml": 2500,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 27.3,
-    "model_b": 10.4,
-    "games_played": [
-     8,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "3-5",
-     "5-4"
-    ],
-    "venue": "Lloyd Noble Center",
-    "tv": "SEC Network",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Damarion Bonds",
-      "Mike James",
-      "Paul McMillan IV"
-     ],
-     [
-      "Derrion Reid",
-      "Xzayvier Brown"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     8,
-     2
-    ],
-    "form5": [
-     -7.0,
-     -0.8
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Hornets 8 day(s), Sooners 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -7.0 a game, theirs -0.8)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 142.0,
-    "gap_a": 1.8,
-    "gap_b": -15.1,
-    "gap_min": 15.1,
-    "pick": "Alabama State Hornets +25.5",
-    "price": -111,
-    "side": "away",
-    "fair_line": 18.9,
-    "playable_to": null,
-    "sim_cover": 0.727,
-    "history": {
-     "adj": 0.23,
-     "key": "CBB spread dog",
-     "w": 273,
-     "l": 198,
-     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 0.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.23
-    },
-    "total_gap": 0.5
-   },
-   {
     "id": "401921882",
     "sport": "CBB",
     "game": "Indiana Hoosiers @ Iowa Hawkeyes",
@@ -2089,7 +2089,7 @@
     "away": "Indiana Hoosiers",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "IOWA -1.5",
     "home_line": -1.5,
     "home_line_open": -2.5,
@@ -2097,7 +2097,7 @@
      -108,
      -112
     ],
-    "total": 138.5,
+    "total": 137.5,
     "total_open": 139.5,
     "home_ml": -122,
     "away_ml": 102,
@@ -2194,124 +2194,8 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 9.2,
-    "total_lean": "Over 138.5 (season scoring says 147.7) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401920821",
-    "sport": "CBB",
-    "game": "Houston Christian Huskies @ SE Louisiana Lions",
-    "home": "SE Louisiana Lions",
-    "away": "Houston Christian Huskies",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
-    "line": "HCU -2.5",
-    "home_line": 2.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -101,
-     -119
-    ],
-    "total": 140.5,
-    "total_open": 138.5,
-    "home_ml": 114,
-    "away_ml": -135,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -0.0,
-    "model_b": -5.8,
-    "games_played": [
-     9,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "7-2",
-     "4-5"
-    ],
-    "venue": "University Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Mambourou Mara",
-      "Max Alexander"
-     ],
-     [
-      "Tyler Rolison",
-      "Yanis Ndjonga"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     3.8,
-     -6.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Huskies 2 day(s), Lions 2 day(s)",
-     "Line moved 1 pts toward Houston Christian Huskies since open (+1.5 to +2.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +3.8 a game, theirs -6.2)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 150.6,
-    "gap_a": 2.5,
-    "gap_b": -3.3,
-    "gap_min": 3.3,
-    "pick": "Houston Christian Huskies -2.5",
-    "price": -101,
-    "side": "away",
-    "fair_line": -2.9,
-    "playable_to": null,
-    "sim_cover": 0.514,
-    "history": {
-     "adj": -0.23,
-     "key": "CBB spread fav",
-     "w": 27,
-     "l": 34,
-     "text": "Our record on CBB spread fav: 27-34 (last 60 days, recent counts more) -> -0.23 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.8,
-    "components": {
-     "efficiency": 0.36,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.23
-    },
-    "total_gap": 10.1,
-    "total_lean": "Over 140.5 (season scoring says 150.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 10.2,
+    "total_lean": "Over 137.5 (season scoring says 147.7) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401925052",
@@ -2321,18 +2205,18 @@
     "away": "Texas A&M-Corpus Christi Islanders",
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-08T00:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "AMCC -3.5",
     "home_line": 3.5,
     "home_line_open": 2.5,
     "spread_odds": [
-     -114,
-     -106
+     -111,
+     -109
     ],
     "total": 146.5,
     "total_open": 147.5,
-    "home_ml": 142,
-    "away_ml": -170,
+    "home_ml": 136,
+    "away_ml": -162,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -7.1,
@@ -2394,7 +2278,7 @@
     "gap_b": -0.9,
     "gap_min": 3.6,
     "pick": "Texas A&M-Corpus Christi Islanders -3.5",
-    "price": -114,
+    "price": -111,
     "side": "away",
     "fair_line": -5.8,
     "playable_to": null,
@@ -2428,6 +2312,125 @@
      "our history": -0.23
     },
     "total_gap": 3.9
+   },
+   {
+    "id": "401906810",
+    "sport": "CBB",
+    "game": "Alabama State Hornets @ Oklahoma Sooners",
+    "home": "Oklahoma Sooners",
+    "away": "Alabama State Hornets",
+    "time": "Mon 8:00 PM CT",
+    "start": "2026-12-08T02:00Z",
+    "book": "DraftKings",
+    "line": "OU -24.5",
+    "home_line": -24.5,
+    "home_line_open": -25.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 141.5,
+    "total_open": 139.5,
+    "home_ml": -9000,
+    "away_ml": 2500,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 27.3,
+    "model_b": 10.4,
+    "games_played": [
+     8,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "3-5",
+     "5-4"
+    ],
+    "venue": "Lloyd Noble Center",
+    "tv": "SEC Network",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Damarion Bonds",
+      "Mike James",
+      "Paul McMillan IV"
+     ],
+     [
+      "Derrion Reid",
+      "Xzayvier Brown"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     8,
+     2
+    ],
+    "form5": [
+     -7.0,
+     -0.8
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
+    "factors": [
+     "Rest: Hornets 8 day(s), Sooners 2 day(s)",
+     "Line moved 1 pts toward Alabama State Hornets since open (-25.5 to -24.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Last 5 games point the other way (our side -7.0 a game, theirs -0.8)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 142.0,
+    "gap_a": 2.8,
+    "gap_b": -14.1,
+    "gap_min": 14.1,
+    "pick": "Alabama State Hornets +24.5",
+    "price": -104,
+    "side": "away",
+    "fair_line": 18.9,
+    "playable_to": null,
+    "sim_cover": 0.696,
+    "history": {
+     "adj": 0.23,
+     "key": "CBB spread dog",
+     "w": 273,
+     "l": 198,
+     "text": "Our record on CBB spread dog: 273-198 (last 60 days, recent counts more) -> +0.23 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": true,
+    "conf": 4.5,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 0.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.23
+    },
+    "total_gap": 0.5
    },
    {
     "id": "401926209",
@@ -2866,7 +2869,7 @@
     "away": "Columbus Blue Jackets",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "TB -148",
     "home_line": -148.0,
     "home_line_open": -1.5,
@@ -3008,7 +3011,7 @@
     "away": "New Jersey Devils",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-08T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "NJ -155",
     "home_line": 155.0,
     "home_line_open": 1.5,
@@ -3145,13 +3148,13 @@
     "away": "Washington Capitals",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-08T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "WSH -285",
     "home_line": 285.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     -115,
-     -105
+     -118,
+     -102
     ],
     "total": 6.5,
     "total_open": 6.5,
@@ -3277,7 +3280,7 @@
     "away": "Colorado Avalanche",
     "time": "Mon 12:00 PM CT",
     "start": "2026-12-07T18:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "COL -155",
     "home_line": 155.0,
     "home_line_open": 1.5,
