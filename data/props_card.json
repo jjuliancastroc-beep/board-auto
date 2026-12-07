@@ -1657,6 +1657,65 @@
  },
  "2026-12-07": {
   "singles": [],
-  "parlays": []
+  "parlays": [
+   {
+    "name": "Prop parlay 1",
+    "legs": [
+     {
+      "id": "2026-12-07|4430878|receiving_yds",
+      "pick": "Jaxon Smith-Njigba Higher 113.5 Receiving yards",
+      "player": "Jaxon Smith-Njigba",
+      "sport": "NFL",
+      "game": "Dallas Cowboys @ Seattle Seahawks",
+      "event_id": "401873108",
+      "stat": "receiving_yds",
+      "side": "higher",
+      "line": 113.5,
+      "p": 0.53,
+      "mkt": 0.5,
+      "edge": 3.0,
+      "conf": 8.2,
+      "playable_to": 128.5,
+      "start": "2026-12-08T01:15:00Z",
+      "time": "Mon 7:15 PM CT",
+      "added_at": "08:34",
+      "status": "OPEN",
+      "odds": "-112",
+      "mult": 1.0
+     },
+     {
+      "id": "2026-12-07|5241366|points",
+      "pick": "Isaia Howard Lower 9.5 Points",
+      "player": "Isaia Howard",
+      "sport": "CBB",
+      "game": "Indiana Hoosiers @ Iowa Hawkeyes",
+      "event_id": "401921882",
+      "stat": "points",
+      "side": "lower",
+      "line": 9.5,
+      "p": 0.675,
+      "mkt": 0.61,
+      "edge": 6.5,
+      "conf": 6.4,
+      "playable_to": 7.0,
+      "start": "2026-12-08T00:00:00Z",
+      "time": "Mon 6:00 PM CT",
+      "added_at": "08:34",
+      "status": "OPEN",
+      "odds": "-179",
+      "mult": 0.79
+     }
+    ],
+    "stake": 15,
+    "lean_only": true,
+    "chance": 0.358,
+    "pays": 2.37,
+    "need": 0.422,
+    "status": "OPEN",
+    "added_at": "08:34",
+    "placed": false,
+    "why": "Two leans, no PLAY anchor (your parlay rule): Jaxon Smith-Njigba Higher 113.5 Receiving yards (8.2) + Isaia Howard Lower 9.5 Points (6.4). Different games. Pays 2.37x on Underdog."
+   }
+  ]
  }
 }
