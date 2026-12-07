@@ -20,8 +20,8 @@
     ],
     "total": 51.5,
     "total_open": 48.5,
-    "home_ml": -273,
-    "away_ml": 224,
+    "home_ml": -274,
+    "away_ml": 225,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 3.1,
@@ -122,7 +122,7 @@
     "factors": [
      "Rest: Cowboys 11 day(s), Seahawks 8 day(s)",
      "Line moved 1.5 pts toward Seattle Seahawks since open (-4.5 to -6 home)",
-     "Kickoff forecast: wind 13 mph (gusts 31), 48F, rain chance 31%",
+     "Kickoff forecast: wind 13 mph (gusts 31), 48F, rain chance 26%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -132,7 +132,7 @@
     "wind": {
      "wind": 13.0,
      "gust": 30.9,
-     "rain": 31,
+     "rain": 26,
      "temp": 47.5,
      "src": "Open-Meteo"
     },
@@ -201,12 +201,12 @@
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-08T01:00Z",
     "book": "Draft Kings",
-    "line": "GS -3.5",
-    "home_line": 3.5,
+    "line": "GS -2.5",
+    "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -103,
-     -117
+     -118,
+     -103
     ],
     "total": 232.5,
     "total_open": 228.5,
@@ -303,22 +303,25 @@
     ],
     "factors": [
      "Rest: Warriors 6 day(s), Pelicans 5 day(s)",
+     "Line moved 1 pts toward New Orleans Pelicans since open (+3.5 to +2.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 228.8,
-    "gap_a": 1.9,
-    "gap_b": 13.9,
-    "gap_min": 13.9,
-    "pick": "New Orleans Pelicans +3.5",
-    "price": -117,
+    "gap_a": 0.9,
+    "gap_b": 12.9,
+    "gap_min": 12.9,
+    "pick": "New Orleans Pelicans +2.5",
+    "price": -103,
     "side": "home",
     "fair_line": -4.4,
     "playable_to": null,
-    "sim_cover": 0.736,
+    "sim_cover": 0.71,
     "history": {
      "adj": 0.14,
      "key": "NBA spread dog",
@@ -335,14 +338,14 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 5.1,
+    "conf": 4.8,
     "components": {
      "efficiency": 1.0,
      "veto": 0.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.14
@@ -1274,10 +1277,10 @@
     "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -106,
-     -114
+     -102,
+     -118
     ],
-    "total": 128.5,
+    "total": 129.5,
     "total_open": 133.5,
     "home_ml": 114,
     "away_ml": -135,
@@ -1342,7 +1345,7 @@
     "gap_b": 3.4,
     "gap_min": 4.7,
     "pick": "Coppin State Eagles +2.5",
-    "price": -114,
+    "price": -118,
     "side": "home",
     "fair_line": -1.6,
     "playable_to": null,
@@ -1375,8 +1378,8 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 7.3,
-    "total_lean": "Over 128.5 (season scoring says 135.8) - WATCH only, totals have no past-games test yet"
+    "total_gap": 6.3,
+    "total_lean": "Over 129.5 (season scoring says 135.8) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920821",
@@ -1625,8 +1628,8 @@
     "home_line": -25.5,
     "home_line_open": -25.5,
     "spread_odds": [
-     -106,
-     -114
+     -109,
+     -111
     ],
     "total": 145.5,
     "total_open": 145.5,
@@ -1692,7 +1695,7 @@
     "gap_b": -18.1,
     "gap_min": 18.1,
     "pick": "Alabama A&M Bulldogs +25.5",
-    "price": -106,
+    "price": -109,
     "side": "away",
     "fair_line": 14.3,
     "playable_to": null,
@@ -2094,7 +2097,7 @@
      -108,
      -112
     ],
-    "total": 138.5,
+    "total": 139.5,
     "total_open": 139.5,
     "home_ml": -122,
     "away_ml": 102,
@@ -2191,8 +2194,8 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 9.2,
-    "total_lean": "Over 138.5 (season scoring says 147.7) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.2,
+    "total_lean": "Over 139.5 (season scoring says 147.7) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401925052",
@@ -2323,10 +2326,10 @@
     "home_line": -24.5,
     "home_line_open": -25.5,
     "spread_odds": [
-     -108,
-     -112
+     -112,
+     -108
     ],
-    "total": 140.5,
+    "total": 139.5,
     "total_open": 139.5,
     "home_ml": -9000,
     "away_ml": 2500,
@@ -2394,7 +2397,7 @@
     "gap_b": -14.1,
     "gap_min": 14.1,
     "pick": "Alabama State Hornets +24.5",
-    "price": -108,
+    "price": -112,
     "side": "away",
     "fair_line": 18.9,
     "playable_to": null,
@@ -2427,7 +2430,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 1.5
+    "total_gap": 2.5
    },
    {
     "id": "401926204",
