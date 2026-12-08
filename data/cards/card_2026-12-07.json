@@ -149,7 +149,7 @@
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Cloudy",
+     "text": "Showers",
      "temp": 50
     },
     "total_model": 50.9,
@@ -220,13 +220,13 @@
     "home_line": 2.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -110,
-     -110
+     -115,
+     -106
     ],
     "total": 234.5,
     "total_open": 228.5,
-    "home_ml": 121,
-    "away_ml": -143,
+    "home_ml": 124,
+    "away_ml": -148,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -1.6,
@@ -328,7 +328,7 @@
     "gap_b": 12.9,
     "gap_min": 12.9,
     "pick": "New Orleans Pelicans +2.5",
-    "price": -110,
+    "price": -106,
     "side": "home",
     "fair_line": -4.4,
     "playable_to": null,
@@ -364,148 +364,6 @@
     "total_gap": -5.7
    },
    {
-    "id": "401937104",
-    "sport": "NBA",
-    "game": "Charlotte Hornets @ Toronto Raptors",
-    "home": "Toronto Raptors",
-    "away": "Charlotte Hornets",
-    "time": "Mon 6:30 PM CT",
-    "start": "2026-12-08T00:30Z",
-    "book": "Draft Kings",
-    "line": "TOR -5.5",
-    "home_line": -5.5,
-    "home_line_open": -6.5,
-    "spread_odds": [
-     -112,
-     -108
-    ],
-    "total": 207.5,
-    "total_open": 210.5,
-    "home_ml": -224,
-    "away_ml": 186,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 8.5,
-    "model_b": 3.9,
-    "games_played": [
-     20,
-     21
-    ],
-    "neutral": false,
-    "records": [
-     "5-15",
-     "8-13"
-    ],
-    "venue": "Scotiabank Arena",
-    "tv": "NBA League Pass",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "RJ Barrett",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Trayce Jackson-Davis",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Kawhi Leonard",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Kon Knueppel",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Brandon Miller",
-      "Coby White",
-      "Moussa Diabate",
-      "Naz Reid"
-     ],
-     [
-      "Immanuel Quickley",
-      "Jakob Poeltl",
-      "RJ Barrett",
-      "Scottie Barnes"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     5
-    ],
-    "form5": [
-     -0.8,
-     3.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Star RJ Barrett (Toronto Raptors) Out"
-    ],
-    "factors": [
-     "Rest: Hornets 5 day(s), Raptors 5 day(s)",
-     "Line moved 1 pts toward Charlotte Hornets since open (-6.5 to -5.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 218.3,
-    "gap_a": 3.0,
-    "gap_b": -1.6,
-    "gap_min": 3.0,
-    "pick": "Toronto Raptors -5.5",
-    "price": -108,
-    "side": "home",
-    "fair_line": -6.2,
-    "playable_to": null,
-    "sim_cover": 0.522,
-    "history": {
-     "adj": -0.18,
-     "key": "NBA spread fav",
-     "w": 22,
-     "l": 27,
-     "text": "Our record on NBA spread fav: 22-27 (last 60 days, recent counts more) -> -0.18 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.4,
-    "components": {
-     "efficiency": 0.33,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.18
-    },
-    "total_gap": 10.8,
-    "total_lean": "Over 207.5 (season scoring says 218.3) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401937105",
     "sport": "NBA",
     "game": "Brooklyn Nets @ Chicago Bulls",
@@ -518,13 +376,13 @@
     "home_line": -1.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -105,
-     -115
+     -111,
+     -109
     ],
     "total": 226.5,
     "total_open": 233.5,
-    "home_ml": -125,
-    "away_ml": 106,
+    "home_ml": -121,
+    "away_ml": 102,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 4.5,
@@ -618,7 +476,7 @@
     "gap_b": 14.5,
     "gap_min": 14.5,
     "pick": "Chicago Bulls -1.5",
-    "price": -115,
+    "price": -109,
     "side": "home",
     "fair_line": -10.3,
     "playable_to": null,
@@ -674,13 +532,13 @@
     "home_line": -21.5,
     "home_line_open": -24.5,
     "spread_odds": [
-     -110,
-     -110
+     -111,
+     -108
     ],
     "total": 158.5,
     "total_open": 156.5,
-    "home_ml": -6500,
-    "away_ml": 2000,
+    "home_ml": -5000,
+    "away_ml": 1800,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 24.0,
@@ -743,7 +601,7 @@
     "gap_b": -10.6,
     "gap_min": 10.6,
     "pick": "William & Mary Tribe +21.5",
-    "price": -110,
+    "price": -111,
     "side": "away",
     "fair_line": 17.5,
     "playable_to": null,
@@ -787,14 +645,14 @@
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-08T02:00Z",
     "book": "Draft Kings",
-    "line": "OU -24.5",
-    "home_line": -24.5,
+    "line": "OU -23.5",
+    "home_line": -23.5,
     "home_line_open": -25.5,
     "spread_odds": [
-     -112,
-     -108
+     -106,
+     -114
     ],
-    "total": 139.5,
+    "total": 137.5,
     "total_open": 139.5,
     "home_ml": -9000,
     "away_ml": 2500,
@@ -847,7 +705,7 @@
     ],
     "factors": [
      "Rest: Hornets 8 day(s), Sooners 2 day(s)",
-     "Line moved 1 pts toward Alabama State Hornets since open (-25.5 to -24.5 home)",
+     "Line moved 2 pts toward Alabama State Hornets since open (-25.5 to -23.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
@@ -858,15 +716,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 142.0,
-    "gap_a": 2.8,
-    "gap_b": -14.1,
-    "gap_min": 14.1,
-    "pick": "Alabama State Hornets +24.5",
-    "price": -112,
+    "gap_a": 3.8,
+    "gap_b": -13.1,
+    "gap_min": 13.1,
+    "pick": "Alabama State Hornets +23.5",
+    "price": -106,
     "side": "away",
     "fair_line": 18.9,
     "playable_to": null,
-    "sim_cover": 0.696,
+    "sim_cover": 0.663,
     "history": {
      "adj": 0.23,
      "key": "CBB spread dog",
@@ -895,7 +753,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 2.5
+    "total_gap": 4.5
    },
    {
     "id": "401925882",
