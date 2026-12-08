@@ -21,12 +21,12 @@
     "time": "Tue 6:00 PM CT",
     "start": "2026-12-09T00:00Z",
     "book": "DraftKings",
-    "line": "BOS -4.5",
-    "home_line": 4.5,
+    "line": "BOS -5.5",
+    "home_line": 5.5,
     "home_line_open": 4.5,
     "spread_odds": [
-     -117,
-     -103
+     -103,
+     -117
     ],
     "total": 217.5,
     "total_open": 207.5,
@@ -106,22 +106,24 @@
     ],
     "factors": [
      "Rest: Celtics 3 day(s), Hawks 4 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Boston Celtics since open (+4.5 to +5.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 220.4,
-    "gap_a": 3.3,
-    "gap_b": 9.8,
-    "gap_min": 9.8,
-    "pick": "Atlanta Hawks +4.5",
-    "price": -103,
+    "gap_a": 4.3,
+    "gap_b": 10.8,
+    "gap_min": 10.8,
+    "pick": "Atlanta Hawks +5.5",
+    "price": -117,
     "side": "home",
     "fair_line": -2.0,
     "playable_to": null,
-    "sim_cover": 0.7,
+    "sim_cover": 0.727,
     "history": {
      "adj": 0.1,
      "key": "NBA spread dog",
@@ -168,7 +170,7 @@
      -108,
      -112
     ],
-    "total": 219.5,
+    "total": 218.5,
     "total_open": 215.5,
     "home_ml": 283,
     "away_ml": -354,
@@ -323,7 +325,8 @@
      "situational": 0.5,
      "our history": 0.1
     },
-    "total_gap": 5.2
+    "total_gap": 6.2,
+    "total_lean": "Over 218.5 (season scoring says 224.7) - WATCH only, totals have no past-games test yet"
    }
   ],
   "n_past": 340,
@@ -1079,7 +1082,7 @@
      -117,
      -103
     ],
-    "total": 152.5,
+    "total": 153.5,
     "total_open": 151.5,
     "home_ml": 295,
     "away_ml": -375,
@@ -1173,7 +1176,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 0.2
+    "total_gap": -0.8
    },
    {
     "id": "401909721",
@@ -1765,7 +1768,7 @@
      -107,
      -113
     ],
-    "total": 161.5,
+    "total": 162.5,
     "total_open": 156.5,
     "home_ml": 490,
     "away_ml": -675,
@@ -1862,7 +1865,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": -1.2
+    "total_gap": -2.2
    },
    {
     "id": "401926870",
@@ -3494,7 +3497,7 @@
      -116,
      -104
     ],
-    "total": 138.5,
+    "total": 137.5,
     "total_open": 140.5,
     "home_ml": -1000,
     "away_ml": 650,
@@ -3588,8 +3591,8 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 9.4,
-    "total_lean": "Over 138.5 (season scoring says 147.9) - WATCH only, totals have no past-games test yet"
+    "total_gap": 10.4,
+    "total_lean": "Over 137.5 (season scoring says 147.9) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401917563",
@@ -4188,7 +4191,7 @@
      -112,
      -108
     ],
-    "total": 143.5,
+    "total": 142.5,
     "total_open": 142.5,
     "home_ml": null,
     "away_ml": null,
@@ -4287,7 +4290,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": -2.0
+    "total_gap": -1.0
    },
    {
     "id": "401921806",
@@ -5235,8 +5238,8 @@
     "home_line": -1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -116,
-     -104
+     -131,
+     108
     ],
     "total": 147.5,
     "total_open": 147.5,
@@ -5301,7 +5304,7 @@
     "gap_b": -1.3,
     "gap_min": 1.8,
     "pick": "Monmouth Hawks -1.5",
-    "price": -104,
+    "price": 108,
     "side": "home",
     "fair_line": -1.7,
     "playable_to": null,
@@ -6961,7 +6964,7 @@
      -205,
      170
     ],
-    "total": 6.5,
+    "total": 5.5,
     "total_open": 5.5,
     "home_ml": -155,
     "away_ml": 130,
@@ -7210,8 +7213,8 @@
     "time": "Tue 6:00 PM CT",
     "start": "2026-12-09T00:00Z",
     "book": "DraftKings",
-    "line": "CAR -355",
-    "home_line": -355.0,
+    "line": "CAR -380",
+    "home_line": -380.0,
     "home_line_open": -1.5,
     "spread_odds": [
      114,
@@ -7219,8 +7222,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": -355,
-    "away_ml": 280,
+    "home_ml": -380,
+    "away_ml": 300,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 1.9,
@@ -7285,7 +7288,7 @@
     ],
     "factors": [
      "Rest: Rangers 1 day(s), Hurricanes 3 day(s)",
-     "Line moved 353.5 pts toward Carolina Hurricanes since open (-1.5 to -355 home)",
+     "Line moved 378.5 pts toward Carolina Hurricanes since open (-1.5 to -380 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Dylan Garand (Rangers), Pyotr Kochetkov (Hurricanes)"
     ],
@@ -7295,20 +7298,20 @@
      "Price moves past -560 (our fair price)"
     ],
     "total_model": 6.3,
-    "gap_a": 4.9,
-    "gap_b": 15.2,
+    "gap_a": 3.7,
+    "gap_b": 14.0,
     "win_prob": [
      0.152,
      0.848
     ],
     "market_prob": [
-     0.252,
-     0.748
+     0.24,
+     0.76
     ],
-    "pick": "Carolina Hurricanes ML (-355)",
-    "price": -355,
+    "pick": "Carolina Hurricanes ML (-380)",
+    "price": -380,
     "side": "home",
-    "gap_min": 15.2,
+    "gap_min": 14.0,
     "fair_line": -560,
     "models_agree": false,
     "one_model": true,
@@ -7377,7 +7380,13 @@
     "venue": "Canadian Tire Centre",
     "tv": "ESPN+, Prime Video (Local)",
     "indoor": true,
-    "inj_home": [],
+    "inj_home": [
+     {
+      "player": "Artem Zub",
+      "pos": "D",
+      "status": "Out"
+     }
+    ],
     "inj_away": [
      {
       "player": "Tim Washe",
