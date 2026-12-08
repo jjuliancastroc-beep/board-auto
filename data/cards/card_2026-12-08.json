@@ -163,17 +163,17 @@
     "time": "Tue 8:30 PM CT",
     "start": "2026-12-09T02:30Z",
     "book": "DraftKings",
-    "line": "SA -8.5",
-    "home_line": 8.5,
+    "line": "SA -9.5",
+    "home_line": 9.5,
     "home_line_open": 7.5,
     "spread_odds": [
-     -108,
-     -112
+     -110,
+     -110
     ],
-    "total": 219.5,
+    "total": 217.5,
     "total_open": 215.5,
-    "home_ml": 283,
-    "away_ml": -354,
+    "home_ml": 322,
+    "away_ml": -410,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.6,
@@ -192,6 +192,11 @@
     "indoor": true,
     "inj_home": [
      {
+      "player": "Ty Jerome",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
       "player": "Cedric Coward",
       "pos": "F",
       "status": "Day-To-Day"
@@ -205,11 +210,6 @@
       "player": "Scotty Pippen Jr.",
       "pos": "G",
       "status": "Out"
-     },
-     {
-      "player": "Ty Jerome",
-      "pos": "G",
-      "status": "Day-To-Day"
      },
      {
       "player": "Cameron Boozer",
@@ -264,15 +264,15 @@
      -0.6
     ],
     "decision": "PASS",
-    "reason": "Veto: Star Cedric Coward (Memphis Grizzlies) Day-To-Day; Star Ty Jerome (Memphis Grizzlies) Day-To-Day",
+    "reason": "Veto: Star Ty Jerome (Memphis Grizzlies) Out; Star Cedric Coward (Memphis Grizzlies) Day-To-Day",
     "flags": [
+     "Star Ty Jerome (Memphis Grizzlies) Out",
      "Star Cedric Coward (Memphis Grizzlies) Day-To-Day",
-     "Star Ty Jerome (Memphis Grizzlies) Day-To-Day",
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
      "Rest: Spurs 4 day(s), Grizzlies 3 day(s)",
-     "Line moved 1 pts toward San Antonio Spurs since open (+7.5 to +8.5 home)",
+     "Line moved 2 pts toward San Antonio Spurs since open (+7.5 to +9.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -285,18 +285,17 @@
     ],
     "total_model": 224.7,
     "veto_sides": [
-     "game",
      "game"
     ],
-    "gap_a": 9.1,
-    "gap_b": 8.4,
-    "gap_min": 8.4,
-    "pick": "Memphis Grizzlies +8.5",
-    "price": -112,
+    "gap_a": 10.1,
+    "gap_b": 9.4,
+    "gap_min": 9.4,
+    "pick": "Memphis Grizzlies +9.5",
+    "price": -110,
     "side": "home",
     "fair_line": -0.3,
     "playable_to": 4.6,
-    "sim_cover": 0.759,
+    "sim_cover": 0.783,
     "history": {
      "adj": 0.1,
      "key": "NBA spread dog",
@@ -315,7 +314,7 @@
     "veto": true,
     "conf": 4.2,
     "components": {
-     "efficiency": 0.93,
+     "efficiency": 1.0,
      "veto": 0.0,
      "models": 1.5,
      "starters": 0.0,
@@ -325,7 +324,8 @@
      "situational": 0.5,
      "our history": 0.1
     },
-    "total_gap": 5.2
+    "total_gap": 7.2,
+    "total_lean": "Over 217.5 (season scoring says 224.7) - WATCH only, totals have no past-games test yet"
    }
   ],
   "n_past": 340,
@@ -470,7 +470,7 @@
      -106,
      -114
     ],
-    "total": 139.5,
+    "total": 138.5,
     "total_open": 138.5,
     "home_ml": -6500,
     "away_ml": 2000,
@@ -572,7 +572,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": -2.5,
+    "total_gap": -1.5,
     "stake": 10,
     "now_says": "PAPER Fairfield Stags +23.5 6.6",
     "learned": true,
@@ -2579,13 +2579,13 @@
     "home_line": -1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -123,
-     101
+     -113,
+     -107
     ],
     "total": 134.5,
     "total_open": 135.5,
-    "home_ml": -115,
-    "away_ml": -105,
+    "home_ml": -118,
+    "away_ml": -102,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -0.2,
@@ -2646,7 +2646,7 @@
     "gap_b": -0.8,
     "gap_min": 1.7,
     "pick": "Binghamton Bearcats +1.5",
-    "price": -123,
+    "price": -113,
     "side": "away",
     "fair_line": 0.3,
     "playable_to": null,
@@ -3276,7 +3276,7 @@
      -113,
      -107
     ],
-    "total": 156.5,
+    "total": 157.5,
     "total_open": 155.5,
     "home_ml": -675,
     "away_ml": 490,
@@ -3373,7 +3373,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 2.5
+    "total_gap": 1.5
    },
    {
     "id": "401927359",
@@ -3391,7 +3391,7 @@
      -107,
      -113
     ],
-    "total": 133.5,
+    "total": 132.5,
     "total_open": 134.5,
     "home_ml": -125,
     "away_ml": 105,
@@ -3485,7 +3485,7 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 0.6
+    "total_gap": 1.6
    },
    {
     "id": "401925110",
@@ -4662,7 +4662,7 @@
      -104,
      -116
     ],
-    "total": 162.5,
+    "total": 163.5,
     "total_open": 163.5,
     "home_ml": -1450,
     "away_ml": 850,
@@ -4762,7 +4762,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": -4.1
+    "total_gap": -5.1
    },
    {
     "id": "401920198",
@@ -4780,7 +4780,7 @@
      -108,
      -112
     ],
-    "total": 144.5,
+    "total": 145.5,
     "total_open": 145.5,
     "home_ml": -470,
     "away_ml": 360,
@@ -4878,7 +4878,7 @@
      "situational": 0.5,
      "our history": 0.23
     },
-    "total_gap": 3.9
+    "total_gap": 2.9
    },
    {
     "id": "401906871",
@@ -6831,13 +6831,13 @@
     "indoor": true,
     "inj_home": [
      {
-      "player": "Ivan Demidov",
-      "pos": "RW",
+      "player": "Kaiden Guhle",
+      "pos": "D",
       "status": "Day-To-Day"
      },
      {
-      "player": "Kaiden Guhle",
-      "pos": "D",
+      "player": "Ivan Demidov",
+      "pos": "RW",
       "status": "Day-To-Day"
      },
      {
@@ -6956,8 +6956,8 @@
     "home_line": -142.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     -205,
-     170
+     -218,
+     180
     ],
     "total": 6.5,
     "total_open": 5.5,
