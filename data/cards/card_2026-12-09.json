@@ -30,8 +30,8 @@
     "home_line": 1.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     102,
-     -124
+     -101,
+     -120
     ],
     "total": 131.5,
     "total_open": 132.5,
@@ -100,7 +100,7 @@
     "gap_b": 14.3,
     "gap_min": 8.4,
     "pick": "New Haven Chargers +1.5",
-    "price": -124,
+    "price": -120,
     "side": "home",
     "fair_line": -9.8,
     "playable_to": -2.4,
@@ -395,7 +395,7 @@
      -107,
      -113
     ],
-    "total": 163.5,
+    "total": 164.5,
     "total_open": 161.5,
     "home_ml": 218,
     "away_ml": -268,
@@ -496,7 +496,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": -1.8,
+    "total_gap": -2.8,
     "stake": 10,
     "now_says": "PAPER Rutgers Scarlet Knights +6.5 6.5",
     "learned": true,
@@ -518,7 +518,7 @@
      -105,
      -116
     ],
-    "total": 147.5,
+    "total": 146.5,
     "total_open": 148.5,
     "home_ml": null,
     "away_ml": null,
@@ -617,7 +617,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": -0.4,
+    "total_gap": 0.6,
     "stake": 0
    },
    {
@@ -751,10 +751,10 @@
      -115,
      -105
     ],
-    "total": 138.5,
+    "total": 137.5,
     "total_open": 137.5,
-    "home_ml": 128,
-    "away_ml": -155,
+    "home_ml": 129,
+    "away_ml": -156,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -2.7,
@@ -847,7 +847,122 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 5.1
+    "total_gap": 6.1,
+    "total_lean": "Over 137.5 (season scoring says 143.6) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401911044",
+    "sport": "CBB",
+    "game": "Western Michigan Broncos @ Massachusetts Minutemen",
+    "home": "Massachusetts Minutemen",
+    "away": "Western Michigan Broncos",
+    "time": "Wed 6:00 PM CT",
+    "start": "2026-12-10T00:00Z",
+    "book": "DraftKings",
+    "line": "MASS -2.5",
+    "home_line": -2.5,
+    "home_line_open": -2.5,
+    "spread_odds": [
+     -113,
+     -107
+    ],
+    "total": 143.5,
+    "total_open": 143.5,
+    "home_ml": -140,
+    "away_ml": 116,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.4,
+    "model_b": -3.2,
+    "games_played": [
+     9,
+     8
+    ],
+    "neutral": false,
+    "records": [
+     "7-2",
+     "4-4"
+    ],
+    "venue": "Mullins Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Augustinas Kiudulas",
+      "Jaylen Washington",
+      "Rob Lee Jr."
+     ],
+     [
+      "Danny Carbuccia",
+      "Dwayne Wimbley Jr.",
+      "Jordan Clayton"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     3
+    ],
+    "form5": [
+     9.6,
+     -0.6
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Broncos 4 day(s), Minutemen 3 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +9.6 a game, theirs -0.6)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 138.7,
+    "gap_a": -2.1,
+    "gap_b": -5.7,
+    "gap_min": 5.7,
+    "pick": "Western Michigan Broncos +2.5",
+    "price": -113,
+    "side": "away",
+    "fair_line": -1.4,
+    "playable_to": null,
+    "sim_cover": 0.639,
+    "history": {
+     "adj": 0.18,
+     "key": "CBB spread dog",
+     "w": 283,
+     "l": 211,
+     "text": "Our record on CBB spread dog: 283-211 (last 60 days, recent counts more) -> +0.18 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.3,
+    "components": {
+     "efficiency": 0.64,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.18
+    },
+    "total_gap": -4.8
    },
    {
     "id": "401920312",
@@ -867,8 +982,8 @@
     ],
     "total": 154.5,
     "total_open": 156.5,
-    "home_ml": -1380,
-    "away_ml": 900,
+    "home_ml": -1320,
+    "away_ml": 870,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 10.2,
@@ -1564,13 +1679,13 @@
     "home_line": 2.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -113,
-     -107
+     -105,
+     -115
     ],
     "total": 163.5,
     "total_open": 162.5,
-    "home_ml": 123,
-    "away_ml": -149,
+    "home_ml": 114,
+    "away_ml": -138,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -0.9,
@@ -1629,7 +1744,7 @@
     "gap_b": 1.7,
     "gap_min": 1.7,
     "pick": "Siena Saints +2.5",
-    "price": -107,
+    "price": -115,
     "side": "home",
     "fair_line": 0.9,
     "playable_to": null,
@@ -1678,8 +1793,8 @@
     "home_line": -36.5,
     "home_line_open": -35.5,
     "spread_odds": [
-     -115,
-     -106
+     -110,
+     -110
     ],
     "total": 150.5,
     "total_open": 145.5,
@@ -1751,7 +1866,7 @@
     "gap_b": -19.2,
     "gap_min": 7.8,
     "pick": "Incarnate Word Cardinals +36.5",
-    "price": -115,
+    "price": -110,
     "side": "away",
     "fair_line": 23.0,
     "playable_to": 33.2,
@@ -1785,123 +1900,6 @@
      "our history": 0.18
     },
     "total_gap": 4.5
-   },
-   {
-    "id": "401909558",
-    "sport": "CBB",
-    "game": "Northeastern Huskies @ Boston College Eagles",
-    "home": "Boston College Eagles",
-    "away": "Northeastern Huskies",
-    "time": "Wed 8:00 PM CT",
-    "start": "2026-12-10T02:00Z",
-    "book": "DraftKings",
-    "line": "BC -15.5",
-    "home_line": -15.5,
-    "home_line_open": -13.5,
-    "spread_odds": [
-     -113,
-     -107
-    ],
-    "total": 141.5,
-    "total_open": 142.5,
-    "home_ml": -1600,
-    "away_ml": 1020,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 13.7,
-    "model_b": 11.6,
-    "games_played": [
-     10,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "4-6",
-     "8-2"
-    ],
-    "venue": "Conte Forum",
-    "tv": "ACC Network",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Dorian Grosber",
-      "Mike Loughnane",
-      "Rashad King"
-     ],
-     [
-      "Armoni Zeigler",
-      "Brandon Benjamin",
-      "Zak Smrekar"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     -2.4,
-     4.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Huskies 3 day(s), Eagles 4 day(s)",
-     "Line moved 2 pts toward Boston College Eagles since open (-13.5 to -15.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -2.4 a game, theirs +4.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 144.0,
-    "gap_a": -1.8,
-    "gap_b": -3.9,
-    "gap_min": 3.9,
-    "pick": "Northeastern Huskies +15.5",
-    "price": -113,
-    "side": "away",
-    "fair_line": 12.6,
-    "playable_to": null,
-    "sim_cover": 0.603,
-    "history": {
-     "adj": 0.18,
-     "key": "CBB spread dog",
-     "w": 283,
-     "l": 211,
-     "text": "Our record on CBB spread dog: 283-211 (last 60 days, recent counts more) -> +0.18 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.3,
-    "components": {
-     "efficiency": 0.44,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.18
-    },
-    "total_gap": 2.5
    },
    {
     "id": "401926790",
@@ -2150,7 +2148,7 @@
      -108,
      -112
     ],
-    "total": 148.5,
+    "total": 149.5,
     "total_open": 152.5,
     "home_ml": 155,
     "away_ml": -188,
@@ -2247,7 +2245,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 3.7
+    "total_gap": 2.7
    },
    {
     "id": "401909530",
@@ -2370,6 +2368,123 @@
      "our history": 0.18
     },
     "total_gap": -1.8
+   },
+   {
+    "id": "401909558",
+    "sport": "CBB",
+    "game": "Northeastern Huskies @ Boston College Eagles",
+    "home": "Boston College Eagles",
+    "away": "Northeastern Huskies",
+    "time": "Wed 8:00 PM CT",
+    "start": "2026-12-10T02:00Z",
+    "book": "DraftKings",
+    "line": "BC -14.5",
+    "home_line": -14.5,
+    "home_line_open": -13.5,
+    "spread_odds": [
+     -103,
+     -118
+    ],
+    "total": 141.5,
+    "total_open": 142.5,
+    "home_ml": -1420,
+    "away_ml": 930,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 13.7,
+    "model_b": 11.6,
+    "games_played": [
+     10,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "4-6",
+     "8-2"
+    ],
+    "venue": "Conte Forum",
+    "tv": "ACC Network",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Dorian Grosber",
+      "Mike Loughnane",
+      "Rashad King"
+     ],
+     [
+      "Armoni Zeigler",
+      "Brandon Benjamin",
+      "Zak Smrekar"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     -2.4,
+     4.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Huskies 3 day(s), Eagles 4 day(s)",
+     "Line moved 1 pts toward Boston College Eagles since open (-13.5 to -14.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -2.4 a game, theirs +4.0)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 144.0,
+    "gap_a": -0.8,
+    "gap_b": -2.9,
+    "gap_min": 2.9,
+    "pick": "Northeastern Huskies +14.5",
+    "price": -103,
+    "side": "away",
+    "fair_line": 12.6,
+    "playable_to": null,
+    "sim_cover": 0.568,
+    "history": {
+     "adj": 0.18,
+     "key": "CBB spread dog",
+     "w": 283,
+     "l": 211,
+     "text": "Our record on CBB spread dog: 283-211 (last 60 days, recent counts more) -> +0.18 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.2,
+    "components": {
+     "efficiency": 0.32,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.18
+    },
+    "total_gap": 2.5
    },
    {
     "id": "401921013",
@@ -2955,7 +3070,7 @@
     "home_line": -2.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -102,
+     -103,
      -118
     ],
     "total": 144.5,
@@ -3301,7 +3416,7 @@
      -106,
      -114
     ],
-    "total": 164.5,
+    "total": 165.5,
     "total_open": 163.5,
     "home_ml": -130,
     "away_ml": 108,
@@ -3398,7 +3513,7 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 2.1
+    "total_gap": 1.1
    },
    {
     "id": "401921886",
@@ -3523,12 +3638,12 @@
     "time": "Wed 6:00 PM CT",
     "start": "2026-12-10T00:00Z",
     "book": "DraftKings",
-    "line": "USF -18.5",
-    "home_line": -18.5,
+    "line": "USF -17.5",
+    "home_line": -17.5,
     "home_line_open": -20.5,
     "spread_odds": [
-     null,
-     -105
+     -105,
+     -115
     ],
     "total": 154.5,
     "total_open": 155.5,
@@ -3579,7 +3694,7 @@
     "flags": [],
     "factors": [
      "Rest: Dolphins 4 day(s), Bulls 7 day(s)",
-     "Line moved 2 pts toward Jacksonville Dolphins since open (-20.5 to -18.5 home)",
+     "Line moved 3 pts toward Jacksonville Dolphins since open (-20.5 to -17.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
@@ -3590,15 +3705,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 156.5,
-    "gap_a": -0.7,
-    "gap_b": -2.6,
-    "gap_min": 2.6,
-    "pick": "Jacksonville Dolphins +18.5",
-    "price": -110,
+    "gap_a": 0.3,
+    "gap_b": -1.6,
+    "gap_min": 1.6,
+    "pick": "Jacksonville Dolphins +17.5",
+    "price": -105,
     "side": "away",
     "fair_line": 16.9,
     "playable_to": null,
-    "sim_cover": 0.559,
+    "sim_cover": 0.523,
     "history": {
      "adj": 0.18,
      "key": "CBB spread dog",
@@ -3615,9 +3730,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 4.8,
+    "conf": 4.7,
     "components": {
-     "efficiency": 0.28,
+     "efficiency": 0.17,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -3642,10 +3757,10 @@
     "home_line": -17.5,
     "home_line_open": -19.5,
     "spread_odds": [
-     -116,
-     -105
+     -109,
+     -111
     ],
-    "total": 144.5,
+    "total": 145.5,
     "total_open": 144.5,
     "home_ml": -2100,
     "away_ml": 1220,
@@ -3710,7 +3825,7 @@
     "gap_b": -1.8,
     "gap_min": 1.8,
     "pick": "New Mexico State Aggies +17.5",
-    "price": -116,
+    "price": -109,
     "side": "away",
     "fair_line": 16.7,
     "playable_to": null,
@@ -3743,8 +3858,8 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 8.4,
-    "total_lean": "Over 144.5 (season scoring says 152.9) - WATCH only, totals have no past-games test yet"
+    "total_gap": 7.4,
+    "total_lean": "Over 145.5 (season scoring says 152.9) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920956",
