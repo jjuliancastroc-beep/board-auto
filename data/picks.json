@@ -77707,5 +77707,87 @@
   "review_log": [
    "12/08 03:10 PM: checked line and injuries - no change"
   ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401937080",
+  "sport": "NBA",
+  "game": "San Antonio Spurs @ Memphis Grizzlies",
+  "home": "Memphis Grizzlies",
+  "away": "San Antonio Spurs",
+  "start": "2026-12-09T02:30Z",
+  "pick": "Memphis Grizzlies +9.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 1.0,
+   "veto": 1.0,
+   "models": 1.5,
+   "starters": 0.75,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.1
+  },
+  "gap_a": 10.1,
+  "gap_b": 9.4,
+  "gap_min": 9.4,
+  "price": -110,
+  "fair_line": -0.3,
+  "playable_to": 4.6,
+  "side": "home",
+  "home_line": 9.5,
+  "home_ml": 312,
+  "away_ml": -395,
+  "flags": [
+   "Star Ty Jerome (Memphis Grizzlies) Out",
+   "A model is 7+ points from the market - re-check warning, not a reason to bet"
+  ],
+  "against": [
+   "Last 5 games point the other way (our side -0.6 a game, theirs +7.0)"
+  ],
+  "invalidation": [
+   "Line moves past +4.6",
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Both models agree, but confidence 6.0 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+  "model_a": 0.6,
+  "model_b": -0.1,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "DraftKings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.1,
+   "key": "NBA spread dog",
+   "w": 25,
+   "l": 18,
+   "text": "Our record on NBA spread dog: 25-18 (last 60 days, recent counts more) -> +0.10 to confidence"
+  },
+  "date": "2026-12-08",
+  "line_at_pick": "SA -9.5",
+  "logged_at": "20:06",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/08 08:06 PM: checked line and injuries - no change"
+  ]
  }
 ]
