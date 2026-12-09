@@ -145,12 +145,12 @@
     "time": "Wed 7:00 PM CT",
     "start": "2026-12-10T01:00Z",
     "book": "DraftKings",
-    "line": "MUR -44.5",
-    "home_line": -44.5,
+    "line": "MUR -45.5",
+    "home_line": -45.5,
     "home_line_open": -44.5,
     "spread_odds": [
-     -108,
-     -111
+     -110,
+     -110
     ],
     "total": 162.5,
     "total_open": 162.5,
@@ -203,7 +203,9 @@
     ],
     "factors": [
      "Rest: Lions 3 day(s), Racers 3 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Murray State Racers since open (-44.5 to -45.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
      "Last 5 games point the other way (our side -30.0 a game, theirs +10.4)"
@@ -213,15 +215,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 156.3,
-    "gap_a": -12.5,
-    "gap_b": -17.3,
-    "gap_min": 12.5,
-    "pick": "Arkansas-Pine Bluff Golden Lions +44.5",
-    "price": -108,
+    "gap_a": -13.5,
+    "gap_b": -18.3,
+    "gap_min": 13.5,
+    "pick": "Arkansas-Pine Bluff Golden Lions +45.5",
+    "price": -110,
     "side": "away",
     "fair_line": 29.6,
     "playable_to": 36.5,
-    "sim_cover": 0.912,
+    "sim_cover": 0.926,
     "history": {
      "adj": 0.18,
      "key": "CBB spread dog",
@@ -631,13 +633,13 @@
     "home_line": -1.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -113,
-     -107
+     -124,
+     102
     ],
     "total": 131.5,
     "total_open": 132.5,
-    "home_ml": -120,
-    "away_ml": 100,
+    "home_ml": -115,
+    "away_ml": -105,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 6.9,
@@ -703,7 +705,7 @@
     "gap_b": 11.3,
     "gap_min": 5.4,
     "pick": "New Haven Chargers -1.5",
-    "price": -107,
+    "price": 102,
     "side": "home",
     "fair_line": -9.8,
     "playable_to": -2.4,
@@ -755,10 +757,10 @@
      -114,
      -106
     ],
-    "total": 165.5,
+    "total": 166.5,
     "total_open": 164.5,
-    "home_ml": -10000,
-    "away_ml": 3000,
+    "home_ml": -8000,
+    "away_ml": 2200,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 20.6,
@@ -857,7 +859,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": -2.3,
+    "total_gap": -3.3,
     "stake": 0
    },
    {
@@ -1670,6 +1672,127 @@
     "total_lean": "Over 144.5 (season scoring says 153.0) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401929188",
+    "sport": "CBB",
+    "game": "Incarnate Word Cardinals @ Gonzaga Bulldogs",
+    "home": "Gonzaga Bulldogs",
+    "away": "Incarnate Word Cardinals",
+    "time": "Wed 8:00 PM CT",
+    "start": "2026-12-10T02:00Z",
+    "book": "DraftKings",
+    "line": "GONZ -37.5",
+    "home_line": -37.5,
+    "home_line_open": -35.5,
+    "spread_odds": [
+     -116,
+     -104
+    ],
+    "total": 150.5,
+    "total_open": 145.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 28.7,
+    "model_b": 17.3,
+    "games_played": [
+     10,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "1-9",
+     "6-3"
+    ],
+    "venue": "McCarthey Athletic Center",
+    "tv": "CW",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Godswill Erheriene",
+      "Mekhi Connor"
+     ],
+     [
+      "Davis Fogle",
+      "Massamba Diop",
+      "Xaivian Lee"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     4
+    ],
+    "form5": [
+     -0.6,
+     10.4
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
+    "factors": [
+     "Rest: Cardinals 2 day(s), Bulldogs 4 day(s)",
+     "Line moved 2 pts toward Gonzaga Bulldogs since open (-35.5 to -37.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "One model is only barely past the bar",
+     "Last 5 games point the other way (our side -0.6 a game, theirs +10.4)"
+    ],
+    "invalidation": [
+     "Line moves past +33.2",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 155.0,
+    "gap_a": -8.8,
+    "gap_b": -20.2,
+    "gap_min": 8.8,
+    "pick": "Incarnate Word Cardinals +37.5",
+    "price": -116,
+    "side": "away",
+    "fair_line": 23.0,
+    "playable_to": 33.2,
+    "sim_cover": 0.906,
+    "history": {
+     "adj": 0.18,
+     "key": "CBB spread dog",
+     "w": 283,
+     "l": 211,
+     "text": "Our record on CBB spread dog: 283-211 (last 60 days, recent counts more) -> +0.18 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 5.5,
+    "components": {
+     "efficiency": 0.98,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.18
+    },
+    "total_gap": 4.5
+   },
+   {
     "id": "401925951",
     "sport": "CBB",
     "game": "Washington State Cougars @ Weber State Wildcats",
@@ -1908,13 +2031,13 @@
     "home_line": -3.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -115,
-     -105
+     -109,
+     -111
     ],
     "total": 142.5,
     "total_open": 142.5,
-    "home_ml": -155,
-    "away_ml": 130,
+    "home_ml": -162,
+    "away_ml": 136,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 4.6,
@@ -1974,7 +2097,7 @@
     "gap_b": -1.8,
     "gap_min": 1.8,
     "pick": "Eastern Michigan Eagles +3.5",
-    "price": -115,
+    "price": -109,
     "side": "away",
     "fair_line": 3.2,
     "playable_to": null,
@@ -2126,127 +2249,6 @@
     "total_lean": "Over 140.5 (season scoring says 146.8) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401929188",
-    "sport": "CBB",
-    "game": "Incarnate Word Cardinals @ Gonzaga Bulldogs",
-    "home": "Gonzaga Bulldogs",
-    "away": "Incarnate Word Cardinals",
-    "time": "Wed 8:00 PM CT",
-    "start": "2026-12-10T02:00Z",
-    "book": "DraftKings",
-    "line": "GONZ -36.5",
-    "home_line": -36.5,
-    "home_line_open": -35.5,
-    "spread_odds": [
-     -104,
-     -117
-    ],
-    "total": 150.5,
-    "total_open": 145.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 28.7,
-    "model_b": 17.3,
-    "games_played": [
-     10,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "1-9",
-     "6-3"
-    ],
-    "venue": "McCarthey Athletic Center",
-    "tv": "CW",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Godswill Erheriene",
-      "Mekhi Connor"
-     ],
-     [
-      "Davis Fogle",
-      "Massamba Diop",
-      "Xaivian Lee"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     4
-    ],
-    "form5": [
-     -0.6,
-     10.4
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Cardinals 2 day(s), Bulldogs 4 day(s)",
-     "Line moved 1 pts toward Gonzaga Bulldogs since open (-35.5 to -36.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "One model is only barely past the bar",
-     "Last 5 games point the other way (our side -0.6 a game, theirs +10.4)"
-    ],
-    "invalidation": [
-     "Line moves past +33.2",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 155.0,
-    "gap_a": -7.8,
-    "gap_b": -19.2,
-    "gap_min": 7.8,
-    "pick": "Incarnate Word Cardinals +36.5",
-    "price": -104,
-    "side": "away",
-    "fair_line": 23.0,
-    "playable_to": 33.2,
-    "sim_cover": 0.89,
-    "history": {
-     "adj": 0.18,
-     "key": "CBB spread dog",
-     "w": 283,
-     "l": 211,
-     "text": "Our record on CBB spread dog: 283-211 (last 60 days, recent counts more) -> +0.18 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": true,
-    "conf": 5.3,
-    "components": {
-     "efficiency": 0.87,
-     "veto": 0.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.18
-    },
-    "total_gap": 4.5
-   },
-   {
     "id": "401909558",
     "sport": "CBB",
     "game": "Northeastern Huskies @ Boston College Eagles",
@@ -2262,7 +2264,7 @@
      -104,
      -116
     ],
-    "total": 142.5,
+    "total": 141.5,
     "total_open": 142.5,
     "home_ml": -1800,
     "away_ml": 1000,
@@ -2361,7 +2363,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 1.5
+    "total_gap": 2.5
    },
    {
     "id": "401926790",
@@ -2494,7 +2496,7 @@
      -110,
      -110
     ],
-    "total": 144.5,
+    "total": 146.5,
     "total_open": 146.5,
     "home_ml": -250,
     "away_ml": 205,
@@ -2592,7 +2594,7 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 3.4
+    "total_gap": 1.4
    },
    {
     "id": "401911047",
@@ -3065,7 +3067,7 @@
      -108,
      -111
     ],
-    "total": 142.5,
+    "total": 143.5,
     "total_open": 140.5,
     "home_ml": -700,
     "away_ml": 500,
@@ -3162,7 +3164,7 @@
      "situational": 0.5,
      "our history": -0.22
     },
-    "total_gap": 1.8
+    "total_gap": 0.8
    },
    {
     "id": "401909530",
