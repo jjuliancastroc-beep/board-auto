@@ -10,7 +10,7 @@
     "away": "Minnesota Vikings",
     "time": "Thu 7:15 PM CT",
     "start": "2026-12-11T01:15Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MIN -4.5",
     "home_line": 4.5,
     "home_line_open": -4.5,
@@ -21,7 +21,7 @@
     "total": 39.5,
     "total_open": 43.5,
     "home_ml": 208,
-    "away_ml": -253,
+    "away_ml": -252,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -4.6,
@@ -47,9 +47,9 @@
     ],
     "inj_away": [
      {
-      "player": "Blake Cashman",
-      "pos": "LB",
-      "status": "Questionable"
+      "player": "Myles Price",
+      "pos": "WR",
+      "status": "Out"
      },
      {
       "player": "Isaiah Rodgers",
@@ -57,13 +57,23 @@
       "status": "Out"
      },
      {
-      "player": "Myles Price",
-      "pos": "WR",
+      "player": "Jakobe Thomas",
+      "pos": "S",
       "status": "Out"
      },
      {
       "player": "Andrew Van Ginkel",
       "pos": "LB",
+      "status": "Out"
+     },
+     {
+      "player": "Carson Wentz",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "player": "Max Brosmer",
+      "pos": "QB",
       "status": "Out"
      }
     ],
@@ -92,8 +102,10 @@
      -2.2
     ],
     "decision": "PASS",
-    "reason": "Veto: QB Drake Maye (New England Patriots) Out - QB rule: no bet on this game until settled",
+    "reason": "Veto: QB Carson Wentz (Minnesota Vikings) Out - QB rule: no bet on this game until settled; QB Max Brosmer (Minnesota Vikings) Out - QB rule: no bet on this game until settled; QB Drake Maye (New England Patriots) Out - QB rule: no bet on this game until settled",
     "flags": [
+     "QB Carson Wentz (Minnesota Vikings) Out - QB rule: no bet on this game until settled",
+     "QB Max Brosmer (Minnesota Vikings) Out - QB rule: no bet on this game until settled",
      "QB Drake Maye (New England Patriots) Out - QB rule: no bet on this game until settled"
     ],
     "factors": [
@@ -121,6 +133,8 @@
     },
     "total_model": 42.5,
     "veto_sides": [
+     "game",
+     "game",
      "game"
     ],
     "gap_a": -0.1,
@@ -148,12 +162,12 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 3.4,
+    "conf": 2.7,
     "components": {
      "efficiency": 0.71,
      "veto": 0.0,
      "models": 0.5,
-     "starters": 0.75,
+     "starters": 0.0,
      "coaching": 0.5,
      "against": 0.65,
      "price": 0.0,
@@ -182,7 +196,7 @@
     "away": "Oklahoma City Thunder",
     "time": "Thu 8:00 PM CT",
     "start": "2026-12-11T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "OKC -3.5",
     "home_line": 3.5,
     "home_line_open": 2.5,
@@ -327,6 +341,145 @@
     "total_gap": 1.4
    },
    {
+    "id": "401937112",
+    "sport": "NBA",
+    "game": "Toronto Raptors @ Milwaukee Bucks",
+    "home": "Milwaukee Bucks",
+    "away": "Toronto Raptors",
+    "time": "Thu 7:00 PM CT",
+    "start": "2026-12-11T01:00Z",
+    "book": "DraftKings",
+    "line": "TOR -7.5",
+    "home_line": 7.5,
+    "home_line_open": 6.5,
+    "spread_odds": [
+     -106,
+     -114
+    ],
+    "total": 228.5,
+    "total_open": 224.5,
+    "home_ml": 232,
+    "away_ml": -285,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -4.3,
+    "model_b": -2.1,
+    "games_played": [
+     22,
+     24
+    ],
+    "neutral": false,
+    "records": [
+     "9-13",
+     "5-19"
+    ],
+    "venue": "Fiserv Forum",
+    "tv": "MyMi, Bucks App",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Gary Trent Jr.",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Myles Turner",
+      "pos": "C",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Kawhi Leonard",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Trayce Jackson-Davis",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Immanuel Quickley",
+      "Jakob Poeltl",
+      "RJ Barrett",
+      "Scottie Barnes"
+     ],
+     [
+      "Kel'el Ware",
+      "Tyler Herro"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     5.4,
+     -3.2
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Raptors 3 day(s), Bucks 4 day(s)",
+     "Line moved 1 pts toward Toronto Raptors since open (+6.5 to +7.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -3.2 a game, theirs +5.4)"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 227.0,
+    "gap_a": 3.2,
+    "gap_b": 5.4,
+    "gap_min": 5.4,
+    "pick": "Milwaukee Bucks +7.5",
+    "price": -114,
+    "side": "home",
+    "fair_line": 3.2,
+    "playable_to": null,
+    "sim_cover": 0.634,
+    "history": {
+     "adj": 0.02,
+     "key": "NBA spread dog",
+     "w": 25,
+     "l": 20,
+     "text": "Our record on NBA spread dog: 25-20 (last 60 days, recent counts more) -> +0.02 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 5.8,
+    "components": {
+     "efficiency": 0.6,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.02
+    },
+    "total_gap": -1.5
+   },
+   {
     "id": "401937109",
     "sport": "NBA",
     "game": "Indiana Pacers @ Washington Wizards",
@@ -334,7 +487,7 @@
     "away": "Indiana Pacers",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "IND -5.5",
     "home_line": 5.5,
     "home_line_open": 4.5,
@@ -485,7 +638,7 @@
     "away": "Portland Trail Blazers",
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-11T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "DAL -1.5",
     "home_line": -1.5,
     "home_line_open": -1.5,
@@ -638,7 +791,7 @@
     "away": "Minnesota Timberwolves",
     "time": "Thu 9:00 PM CT",
     "start": "2026-12-11T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MIN -10.5",
     "home_line": 10.5,
     "home_line_open": 9.5,
@@ -795,15 +948,15 @@
     "away": "Detroit Pistons",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "PHI -4.5",
     "home_line": -4.5,
     "home_line_open": -5.5,
     "spread_odds": [
-     -110,
-     -110
+     -115,
+     -105
     ],
-    "total": 213.5,
+    "total": 214.5,
     "total_open": 214.5,
     "home_ml": -190,
     "away_ml": 159,
@@ -914,7 +1067,7 @@
     "gap_b": -4.8,
     "gap_min": 4.8,
     "pick": "Detroit Pistons +4.5",
-    "price": -110,
+    "price": -115,
     "side": "away",
     "fair_line": -0.1,
     "playable_to": null,
@@ -947,8 +1100,8 @@
      "situational": 0.5,
      "our history": 0.02
     },
-    "total_gap": 7.2,
-    "total_lean": "Over 213.5 (season scoring says 220.7) - WATCH only, totals have no past-games test yet"
+    "total_gap": 6.2,
+    "total_lean": "Over 214.5 (season scoring says 220.7) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401937110",
@@ -958,7 +1111,7 @@
     "away": "New Orleans Pelicans",
     "time": "Thu 6:30 PM CT",
     "start": "2026-12-11T00:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "NO -1.5",
     "home_line": 1.5,
     "home_line_open": -1.5,
@@ -968,8 +1121,8 @@
     ],
     "total": 228.5,
     "total_open": 231.5,
-    "home_ml": -103,
-    "away_ml": -115,
+    "home_ml": 102,
+    "away_ml": -120,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 2.5,
@@ -1000,19 +1153,14 @@
     ],
     "inj_away": [
      {
-      "player": "DeAndre Jordan",
-      "pos": "C",
-      "status": "Day-To-Day"
-     },
-     {
       "player": "Karlo Matkovic",
       "pos": "F",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Bennedict Mathurin",
       "pos": "G",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Julian Reese",
@@ -1105,7 +1253,7 @@
     "away": "Houston Rockets",
     "time": "Thu 9:30 PM CT",
     "start": "2026-12-11T03:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "HOU -9.5",
     "home_line": 9.5,
     "home_line_open": 9.5,
@@ -1233,7 +1381,7 @@
     "away": "Denver Nuggets",
     "time": "Thu 9:00 PM CT",
     "start": "2026-12-11T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "DEN -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -1373,7 +1521,7 @@
     "away": "New York Knicks",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "NY -4.5",
     "home_line": 4.5,
     "home_line_open": 5.5,
@@ -1381,7 +1529,7 @@
      -107,
      -113
     ],
-    "total": 207.5,
+    "total": 208.5,
     "total_open": 206.5,
     "home_ml": 151,
     "away_ml": -180,
@@ -1502,8 +1650,8 @@
      "situational": 0.5,
      "our history": 0.02
     },
-    "total_gap": 7.1,
-    "total_lean": "Over 207.5 (season scoring says 214.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 6.1,
+    "total_lean": "Over 208.5 (season scoring says 214.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401937108",
@@ -1513,12 +1661,12 @@
     "away": "Chicago Bulls",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "ORL -9.5",
     "home_line": -9.5,
     "home_line_open": -8.5,
     "spread_odds": [
-     -118,
+     -117,
      -103
     ],
     "total": 221.5,
@@ -1615,7 +1763,7 @@
     "gap_b": -3.3,
     "gap_min": 3.3,
     "pick": "Chicago Bulls +9.5",
-    "price": -118,
+    "price": -117,
     "side": "away",
     "fair_line": 6.3,
     "playable_to": null,
@@ -1658,7 +1806,7 @@
     "away": "Utah Jazz",
     "time": "Thu 9:00 PM CT",
     "start": "2026-12-11T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "LAL -6.5",
     "home_line": -6.5,
     "home_line_open": -6.5,
@@ -1792,150 +1940,6 @@
     "total_gap": 4.1
    },
    {
-    "id": "401937112",
-    "sport": "NBA",
-    "game": "Toronto Raptors @ Milwaukee Bucks",
-    "home": "Milwaukee Bucks",
-    "away": "Toronto Raptors",
-    "time": "Thu 7:00 PM CT",
-    "start": "2026-12-11T01:00Z",
-    "book": "Draft Kings",
-    "line": "TOR -6.5",
-    "home_line": 6.5,
-    "home_line_open": 6.5,
-    "spread_odds": [
-     -116,
-     -105
-    ],
-    "total": 228.5,
-    "total_open": 224.5,
-    "home_ml": 226,
-    "away_ml": -276,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -4.3,
-    "model_b": -2.1,
-    "games_played": [
-     22,
-     24
-    ],
-    "neutral": false,
-    "records": [
-     "9-13",
-     "5-19"
-    ],
-    "venue": "Fiserv Forum",
-    "tv": "MyMi, Bucks App",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Gary Trent Jr.",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Myles Turner",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "RJ Barrett",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Kawhi Leonard",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Trayce Jackson-Davis",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Immanuel Quickley",
-      "Jakob Poeltl",
-      "RJ Barrett",
-      "Scottie Barnes"
-     ],
-     [
-      "Kel'el Ware",
-      "Tyler Herro"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     5.4,
-     -3.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Star RJ Barrett (Toronto Raptors) Out"
-    ],
-    "factors": [
-     "Rest: Raptors 3 day(s), Bucks 4 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -3.2 a game, theirs +5.4)"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 227.0,
-    "gap_a": 2.2,
-    "gap_b": 4.4,
-    "gap_min": 4.4,
-    "pick": "Milwaukee Bucks +6.5",
-    "price": -105,
-    "side": "home",
-    "fair_line": 3.2,
-    "playable_to": null,
-    "sim_cover": 0.604,
-    "history": {
-     "adj": 0.02,
-     "key": "NBA spread dog",
-     "w": 25,
-     "l": 20,
-     "text": "Our record on NBA spread dog: 25-20 (last 60 days, recent counts more) -> +0.02 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.4,
-    "components": {
-     "efficiency": 0.49,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.02
-    },
-    "total_gap": -1.5
-   },
-   {
     "id": "401937111",
     "sport": "NBA",
     "game": "Cleveland Cavaliers @ Miami Heat",
@@ -1943,18 +1947,18 @@
     "away": "Cleveland Cavaliers",
     "time": "Thu 6:30 PM CT",
     "start": "2026-12-11T00:30Z",
-    "book": "Draft Kings",
-    "line": "MIA -1.5",
-    "home_line": -1.5,
+    "book": "DraftKings",
+    "line": "MIA -2.5",
+    "home_line": -2.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -110,
-     -110
+     -113,
+     -107
     ],
-    "total": 233.5,
+    "total": 235.5,
     "total_open": 237.5,
-    "home_ml": -124,
-    "away_ml": 105,
+    "home_ml": -135,
+    "away_ml": 114,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 3.8,
@@ -1979,11 +1983,6 @@
      }
     ],
     "inj_away": [
-     {
-      "player": "Evan Mobley",
-      "pos": "C",
-      "status": "Out"
-     },
      {
       "player": "Meleek Thomas",
       "pos": "G",
@@ -2032,15 +2031,17 @@
     "decision": "PASS",
     "reason": "Veto: Star Giannis Antetokounmpo (Miami Heat) Day-To-Day",
     "flags": [
-     "Star Giannis Antetokounmpo (Miami Heat) Day-To-Day",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+     "Star Giannis Antetokounmpo (Miami Heat) Day-To-Day"
     ],
     "factors": [
      "Rest: Cavaliers 4 day(s), Heat 3 day(s)",
+     "Line moved 1 pts toward Miami Heat since open (-1.5 to -2.5 home)",
      "Indoors - weather does not matter",
      "Last 5 games agree (our side -2.2 a game, theirs -8.4)"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
@@ -2048,15 +2049,15 @@
     "veto_sides": [
      "game"
     ],
-    "gap_a": 2.3,
-    "gap_b": 7.6,
-    "gap_min": 7.6,
-    "pick": "Miami Heat -1.5",
-    "price": -110,
+    "gap_a": 1.3,
+    "gap_b": 6.6,
+    "gap_min": 6.6,
+    "pick": "Miami Heat -2.5",
+    "price": -107,
     "side": "home",
     "fair_line": -6.4,
     "playable_to": null,
-    "sim_cover": 0.653,
+    "sim_cover": 0.623,
     "history": {
      "adj": -0.17,
      "key": "NBA spread fav",
@@ -2073,19 +2074,19 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 3.9,
+    "conf": 3.5,
     "components": {
-     "efficiency": 0.84,
+     "efficiency": 0.73,
      "veto": 0.0,
      "models": 0.5,
      "starters": 0.75,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": -0.17
     },
-    "total_gap": 1.7
+    "total_gap": -0.3
    }
   ],
   "n_past": 342,
@@ -2102,18 +2103,18 @@
     "away": "William & Mary Tribe",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
-    "line": "W&M -1.5",
-    "home_line": 1.5,
+    "book": "DraftKings",
+    "line": "W&M -2.5",
+    "home_line": 2.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -119,
-     -102
+     -107,
+     -113
     ],
     "total": 155.5,
     "total_open": 153.5,
-    "home_ml": 115,
-    "away_ml": -139,
+    "home_ml": 120,
+    "away_ml": -145,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 6.2,
@@ -2161,7 +2162,7 @@
     ],
     "factors": [
      "Rest: Tribe 3 day(s), Hens 5 day(s)",
-     "Line moved 3 pts toward William & Mary Tribe since open (-1.5 to +1.5 home)",
+     "Line moved 4 pts toward William & Mary Tribe since open (-1.5 to +2.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -2171,15 +2172,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 152.1,
-    "gap_a": 7.7,
-    "gap_b": 4.8,
-    "gap_min": 4.8,
+    "gap_a": 8.7,
+    "gap_b": 5.8,
+    "gap_min": 5.8,
     "pick": "Delaware Blue Hens +2.5",
-    "price": -102,
+    "price": -113,
     "side": "home",
     "fair_line": -4.7,
     "playable_to": 1.2,
-    "sim_cover": 0.715,
+    "sim_cover": 0.745,
     "history": {
      "adj": 0.18,
      "key": "CBB spread dog",
@@ -2210,7 +2211,7 @@
     },
     "total_gap": -3.4,
     "stake": 10,
-    "now_says": "PAPER Delaware Blue Hens +1.5 6.7",
+    "now_says": "PAPER Delaware Blue Hens +2.5 6.8",
     "learned": true,
     "locked": true
    },
@@ -2222,18 +2223,18 @@
     "away": "Mount St. Mary's Mountaineers",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MSM -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     102,
-     -123
+     -102,
+     -119
     ],
-    "total": 135.5,
+    "total": 136.5,
     "total_open": 134.5,
-    "home_ml": -107,
-    "away_ml": -113,
+    "home_ml": -102,
+    "away_ml": -118,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 3.3,
@@ -2295,7 +2296,7 @@
     "gap_b": 7.2,
     "gap_min": 4.8,
     "pick": "Coppin State Eagles +1.5",
-    "price": -123,
+    "price": -119,
     "side": "home",
     "fair_line": -4.6,
     "playable_to": 1.0,
@@ -2328,7 +2329,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 4.2,
+    "total_gap": 3.2,
     "stake": 10,
     "now_says": "PAPER Coppin State Eagles +1.5 6.4",
     "learned": true,
@@ -2342,7 +2343,7 @@
     "away": "Iowa State Cyclones",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "ISU -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -2455,7 +2456,7 @@
     "away": "SE Louisiana Lions",
     "time": "Thu 9:00 PM CT",
     "start": "2026-12-11T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "CAL -18.5",
     "home_line": -18.5,
     "home_line_open": -19.5,
@@ -2572,7 +2573,7 @@
     "away": "Air Force Falcons",
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-11T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "APSU -7.5",
     "home_line": -7.5,
     "home_line_open": -6.5,
@@ -2687,7 +2688,7 @@
     "away": "Loyola Chicago Ramblers",
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-11T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "LUC -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -2800,13 +2801,13 @@
     "away": "Bryant Bulldogs",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "FOR -13.5",
     "home_line": -13.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -119,
-     -102
+     -107,
+     -113
     ],
     "total": 139.5,
     "total_open": 138.5,
@@ -2872,7 +2873,7 @@
     "gap_b": -3.1,
     "gap_min": 3.1,
     "pick": "Bryant Bulldogs +13.5",
-    "price": -119,
+    "price": -107,
     "side": "away",
     "fair_line": 12.1,
     "playable_to": null,
@@ -2915,7 +2916,7 @@
     "away": "Cal State Fullerton Titans",
     "time": "Thu 8:00 PM CT",
     "start": "2026-12-11T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "IDST -1.5",
     "home_line": -1.5,
     "home_line_open": 2.5,
@@ -3028,7 +3029,7 @@
     "away": "Long Beach State Beach",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "ILST -13.5",
     "home_line": -13.5,
     "home_line_open": -12.5,
@@ -3036,7 +3037,7 @@
      -104,
      -116
     ],
-    "total": 137.5,
+    "total": 136.5,
     "total_open": 140.5,
     "home_ml": -1160,
     "away_ml": 790,
@@ -3134,8 +3135,8 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 14.9,
-    "total_lean": "Over 137.5 (season scoring says 152.4) - WATCH only, totals have no past-games test yet"
+    "total_gap": 15.9,
+    "total_lean": "Over 136.5 (season scoring says 152.4) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920852",
@@ -3145,7 +3146,7 @@
     "away": "UNC Asheville Bulldogs",
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-11T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "STMN -10.5",
     "home_line": -10.5,
     "home_line_open": -11.5,
@@ -3261,7 +3262,7 @@
     "away": "Nicholls Colonels",
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-11T01:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "RICE -12.5",
     "home_line": -12.5,
     "home_line_open": -11.5,
@@ -3377,7 +3378,7 @@
     "away": "Southern Miss Golden Eagles",
     "time": "Thu 6:30 PM CT",
     "start": "2026-12-11T00:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MCN -12.5",
     "home_line": -12.5,
     "home_line_open": -13.5,
@@ -3494,7 +3495,7 @@
     "away": "Vermont Catamounts",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MRMK -4.5",
     "home_line": -4.5,
     "home_line_open": -3.5,
@@ -3611,7 +3612,7 @@
     "away": "Maryland Eastern Shore Hawks",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "VT -33.5",
     "home_line": -33.5,
     "home_line_open": -36.5,
@@ -3948,7 +3949,7 @@
     "away": "Boston Bruins",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "TB -166",
     "home_line": -166.0,
     "home_line_open": -1.5,
@@ -4096,7 +4097,7 @@
     "away": "St. Louis Blues",
     "time": "Thu 8:00 PM CT",
     "start": "2026-12-11T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "UTAH -155",
     "home_line": null,
     "home_line_open": -1.5,
@@ -4225,7 +4226,7 @@
     "away": "Nashville Predators",
     "time": "Thu 8:00 PM CT",
     "start": "2026-12-11T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "NSH -285",
     "home_line": 285.0,
     "home_line_open": 1.5,
@@ -4353,7 +4354,7 @@
     "away": "Washington Capitals",
     "time": "Thu 8:30 PM CT",
     "start": "2026-12-11T02:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "WSH -192",
     "home_line": 192.0,
     "home_line_open": 1.5,
@@ -4474,7 +4475,7 @@
     "away": "Pittsburgh Penguins",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "FLA -198",
     "home_line": -198.0,
     "home_line_open": -1.5,
@@ -4606,7 +4607,7 @@
     "away": "Minnesota Wild",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "MIN -135",
     "home_line": 135.0,
     "home_line_open": 1.5,
@@ -4732,7 +4733,7 @@
     "away": "Chicago Blackhawks",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "WPG -225",
     "home_line": -225.0,
     "home_line_open": -1.5,
@@ -4859,9 +4860,9 @@
     "away": "Edmonton Oilers",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
-    "line": "EDM -130",
-    "home_line": 130.0,
+    "book": "DraftKings",
+    "line": "EDM -135",
+    "home_line": 135.0,
     "home_line_open": 1.5,
     "spread_odds": [
      190,
@@ -4869,8 +4870,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": 110,
-    "away_ml": -130,
+    "home_ml": 114,
+    "away_ml": -135,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.6,
@@ -4924,7 +4925,7 @@
     ],
     "factors": [
      "Rest: Oilers 2 day(s), Sabres 4 day(s)",
-     "Line moved 128.5 pts toward Edmonton Oilers since open (+1.5 to +130 home)",
+     "Line moved 133.5 pts toward Edmonton Oilers since open (+1.5 to +135 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Tristan Jarry (Oilers), Colten Ellis (Sabres)"
     ],
@@ -4934,20 +4935,20 @@
      "Price moves past -120 (our fair price)"
     ],
     "total_model": 6.4,
-    "gap_a": -5.6,
-    "gap_b": 23.4,
+    "gap_a": -4.7,
+    "gap_b": 24.3,
     "win_prob": [
      0.454,
      0.546
     ],
     "market_prob": [
-     0.543,
-     0.457
+     0.551,
+     0.449
     ],
-    "pick": "Buffalo Sabres ML (+110)",
-    "price": 110,
+    "pick": "Buffalo Sabres ML (+114)",
+    "price": 114,
     "side": "home",
-    "gap_min": 23.4,
+    "gap_min": 24.3,
     "fair_line": -120,
     "models_agree": false,
     "one_model": true,
@@ -4988,9 +4989,9 @@
     "away": "Anaheim Ducks",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
-    "line": "MTL -170",
-    "home_line": -170.0,
+    "book": "DraftKings",
+    "line": "MTL -180",
+    "home_line": -180.0,
     "home_line_open": -1.5,
     "spread_odds": [
      -166,
@@ -4998,8 +4999,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": -170,
-    "away_ml": 142,
+    "home_ml": -180,
+    "away_ml": 150,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.5,
@@ -5064,7 +5065,7 @@
     ],
     "factors": [
      "Rest: Ducks 2 day(s), Canadiens 2 day(s)",
-     "Line moved 168.5 pts toward Montreal Canadiens since open (-1.5 to -170 home)",
+     "Line moved 178.5 pts toward Montreal Canadiens since open (-1.5 to -180 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Ville Husso (Ducks), Jacob Fowler (Canadiens)"
     ],
@@ -5074,20 +5075,20 @@
      "Price moves past +100 (our fair price)"
     ],
     "total_model": 6.7,
-    "gap_a": -2.4,
-    "gap_b": -18.1,
+    "gap_a": -3.7,
+    "gap_b": -19.4,
     "win_prob": [
      0.499,
      0.501
     ],
     "market_prob": [
-     0.396,
-     0.604
+     0.384,
+     0.616
     ],
-    "pick": "Anaheim Ducks ML (+142)",
-    "price": 142,
+    "pick": "Anaheim Ducks ML (+150)",
+    "price": 150,
     "side": "away",
-    "gap_min": 18.1,
+    "gap_min": 19.4,
     "fair_line": 100,
     "models_agree": false,
     "one_model": true,
@@ -5128,7 +5129,7 @@
     "away": "Vegas Golden Knights",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "OTT -135",
     "home_line": -135.0,
     "home_line_open": -1.5,
@@ -5248,7 +5249,7 @@
     "away": "Calgary Flames",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "NYI -180",
     "home_line": -180.0,
     "home_line_open": -1.5,
