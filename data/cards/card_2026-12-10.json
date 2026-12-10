@@ -15,8 +15,8 @@
     "home_line": 4.5,
     "home_line_open": -4.5,
     "spread_odds": [
-     -116,
-     -103
+     -114,
+     -106
     ],
     "total": 39.5,
     "total_open": 43.5,
@@ -127,7 +127,7 @@
     "gap_b": 4.3,
     "gap_min": 4.3,
     "pick": "New England Patriots +4.5",
-    "price": -103,
+    "price": -106,
     "side": "home",
     "fair_line": 2.4,
     "playable_to": null,
@@ -320,6 +320,157 @@
      "our history": 0.02
     },
     "total_gap": 4.4
+   },
+   {
+    "id": "401937109",
+    "sport": "NBA",
+    "game": "Indiana Pacers @ Washington Wizards",
+    "home": "Washington Wizards",
+    "away": "Indiana Pacers",
+    "time": "Thu 6:00 PM CT",
+    "start": "2026-12-11T00:00Z",
+    "book": "DraftKings",
+    "line": "IND -5.5",
+    "home_line": 5.5,
+    "home_line_open": 4.5,
+    "spread_odds": [
+     -105,
+     -115
+    ],
+    "total": 233.5,
+    "total_open": 231.5,
+    "home_ml": 164,
+    "away_ml": -197,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -0.9,
+    "model_b": -3.9,
+    "games_played": [
+     23,
+     23
+    ],
+    "neutral": false,
+    "records": [
+     "9-14",
+     "8-15"
+    ],
+    "venue": "Capital One Arena",
+    "tv": "MNMT, DAZN IND",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Tristan Vukcevic",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Justin Champagnie",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Jamir Watkins",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Johnny Furphy",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Quenton Jackson",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Ben Sheppard",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Andrew Nembhard",
+      "Ivica Zubac",
+      "Pascal Siakam",
+      "Tyrese Haliburton"
+     ],
+     [
+      "Anthony Davis",
+      "Kyshawn George",
+      "Trae Young"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     4
+    ],
+    "form5": [
+     5.6,
+     -10.6
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Pacers 3 day(s), Wizards 4 day(s)",
+     "Line moved 1 pts toward Indiana Pacers since open (+4.5 to +5.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -10.6 a game, theirs +5.6)"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 227.2,
+    "gap_a": 4.6,
+    "gap_b": 1.6,
+    "gap_min": 4.6,
+    "pick": "Washington Wizards +5.5",
+    "price": -115,
+    "side": "home",
+    "fair_line": 2.4,
+    "playable_to": null,
+    "sim_cover": 0.598,
+    "history": {
+     "adj": 0.02,
+     "key": "NBA spread dog",
+     "w": 25,
+     "l": 20,
+     "text": "Our record on NBA spread dog: 25-20 (last 60 days, recent counts more) -> +0.02 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 5.7,
+    "components": {
+     "efficiency": 0.51,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.02
+    },
+    "total_gap": -6.3,
+    "total_lean": "Under 233.5 (season scoring says 227.2) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401937116",
@@ -658,14 +809,14 @@
     "time": "Thu 6:30 PM CT",
     "start": "2026-12-11T00:30Z",
     "book": "DraftKings",
-    "line": "BKN -1.5",
-    "home_line": -1.5,
+    "line": "NO -1.5",
+    "home_line": 1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -119,
-     -101
+     100,
+     -121
     ],
-    "total": 230.5,
+    "total": 229.5,
     "total_open": 231.5,
     "home_ml": -111,
     "away_ml": -107,
@@ -748,22 +899,24 @@
     "flags": [],
     "factors": [
      "Rest: Pelicans 3 day(s), Nets 3 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 3 pts toward New Orleans Pelicans since open (-1.5 to +1.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 231.4,
-    "gap_a": 1.0,
-    "gap_b": -2.2,
-    "gap_min": 2.2,
-    "pick": "New Orleans Pelicans +1.5",
-    "price": -119,
-    "side": "away",
-    "fair_line": 0.9,
+    "gap_a": 4.0,
+    "gap_b": 0.8,
+    "gap_min": 4.0,
+    "pick": "Brooklyn Nets +1.5",
+    "price": -121,
+    "side": "home",
+    "fair_line": -0.9,
     "playable_to": null,
-    "sim_cover": 0.52,
+    "sim_cover": 0.575,
     "history": {
      "adj": 0.02,
      "key": "NBA spread dog",
@@ -780,9 +933,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 5.3,
+    "conf": 5.5,
     "components": {
-     "efficiency": 0.24,
+     "efficiency": 0.44,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -792,7 +945,7 @@
      "situational": 0.5,
      "our history": 0.02
     },
-    "total_gap": 0.9
+    "total_gap": 1.9
    },
    {
     "id": "401937117",
@@ -1203,86 +1356,81 @@
     "total_lean": "Over 208.5 (season scoring says 214.6) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401937109",
+    "id": "401937108",
     "sport": "NBA",
-    "game": "Indiana Pacers @ Washington Wizards",
-    "home": "Washington Wizards",
-    "away": "Indiana Pacers",
+    "game": "Chicago Bulls @ Orlando Magic",
+    "home": "Orlando Magic",
+    "away": "Chicago Bulls",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
     "book": "DraftKings",
-    "line": "IND -4.5",
-    "home_line": 4.5,
-    "home_line_open": 4.5,
+    "line": "ORL -8.5",
+    "home_line": -8.5,
+    "home_line_open": -8.5,
     "spread_odds": [
-     -115,
-     -105
+     -119,
+     -102
     ],
-    "total": 233.5,
-    "total_open": 231.5,
-    "home_ml": 164,
-    "away_ml": -197,
+    "total": 222.5,
+    "total_open": 221.5,
+    "home_ml": -324,
+    "away_ml": 261,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
-    "model_a": -0.9,
-    "model_b": -3.9,
+    "model_a": 6.4,
+    "model_b": 6.2,
     "games_played": [
-     23,
-     23
+     22,
+     21
     ],
     "neutral": false,
     "records": [
-     "9-14",
-     "8-15"
+     "8-14",
+     "11-10"
     ],
-    "venue": "Capital One Arena",
-    "tv": "MNMT, DAZN IND",
+    "venue": "Kia Center",
+    "tv": "",
     "indoor": true,
     "inj_home": [
      {
-      "player": "Tristan Vukcevic",
+      "player": "Izaiyah Nelson",
       "pos": "F",
       "status": "Out"
      },
      {
-      "player": "Justin Champagnie",
+      "player": "Noah Penda",
       "pos": "F",
       "status": "Out"
      },
      {
-      "player": "Jamir Watkins",
-      "pos": "G",
+      "player": "Jonathan Isaac",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Paolo Banchero",
+      "pos": "F",
       "status": "Out"
      }
     ],
     "inj_away": [
      {
-      "player": "Johnny Furphy",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Quenton Jackson",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Ben Sheppard",
-      "pos": "G",
+      "player": "Caleb Wilson",
+      "pos": "F",
       "status": "Out"
      }
     ],
     "stars": [
      [
-      "Andrew Nembhard",
-      "Ivica Zubac",
-      "Pascal Siakam",
-      "Tyrese Haliburton"
+      "Jalen Smith",
+      "Josh Giddey",
+      "Matas Buzelis",
+      "Norman Powell"
      ],
      [
-      "Anthony Davis",
-      "Kyshawn George",
-      "Trae Young"
+      "Desmond Bane",
+      "Franz Wagner",
+      "Wendell Carter Jr."
      ]
     ],
     "goalies": [
@@ -1294,32 +1442,32 @@
      4
     ],
     "form5": [
-     5.6,
-     -10.6
+     -6.0,
+     7.0
     ],
     "decision": "PASS",
     "reason": "Neither model clears the bar.",
     "flags": [],
     "factors": [
-     "Rest: Pacers 3 day(s), Wizards 4 day(s)",
+     "Rest: Bulls 3 day(s), Magic 4 day(s)",
      "Indoors - weather does not matter"
     ],
     "against": [
-     "Last 5 games point the other way (our side -10.6 a game, theirs +5.6)"
+     "Last 5 games point the other way (our side -6.0 a game, theirs +7.0)"
     ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
-    "total_model": 227.2,
-    "gap_a": 3.6,
-    "gap_b": 0.6,
-    "gap_min": 3.6,
-    "pick": "Washington Wizards +4.5",
-    "price": -105,
-    "side": "home",
-    "fair_line": 2.4,
+    "total_model": 226.8,
+    "gap_a": -2.1,
+    "gap_b": -2.3,
+    "gap_min": 2.3,
+    "pick": "Chicago Bulls +8.5",
+    "price": -119,
+    "side": "away",
+    "fair_line": 6.3,
     "playable_to": null,
-    "sim_cover": 0.567,
+    "sim_cover": 0.57,
     "history": {
      "adj": 0.02,
      "key": "NBA spread dog",
@@ -1336,9 +1484,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 5.1,
+    "conf": 4.9,
     "components": {
-     "efficiency": 0.4,
+     "efficiency": 0.26,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -1348,8 +1496,7 @@
      "situational": 0.5,
      "our history": 0.02
     },
-    "total_gap": -6.3,
-    "total_lean": "Under 233.5 (season scoring says 227.2) - WATCH only, totals have no past-games test yet"
+    "total_gap": 4.3
    },
    {
     "id": "401937115",
@@ -1654,8 +1801,8 @@
     ],
     "total": 234.5,
     "total_open": 237.5,
-    "home_ml": -125,
-    "away_ml": 106,
+    "home_ml": -120,
+    "away_ml": 101,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 3.8,
@@ -1959,159 +2106,6 @@
      "our history": 0.02
     },
     "total_gap": -1.1
-   },
-   {
-    "id": "401937108",
-    "sport": "NBA",
-    "game": "Chicago Bulls @ Orlando Magic",
-    "home": "Orlando Magic",
-    "away": "Chicago Bulls",
-    "time": "Thu 6:00 PM CT",
-    "start": "2026-12-11T00:00Z",
-    "book": "DraftKings",
-    "line": "ORL -8.5",
-    "home_line": -8.5,
-    "home_line_open": -8.5,
-    "spread_odds": [
-     -119,
-     -102
-    ],
-    "total": 222.5,
-    "total_open": 221.5,
-    "home_ml": -324,
-    "away_ml": 261,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 6.4,
-    "model_b": 6.2,
-    "games_played": [
-     22,
-     21
-    ],
-    "neutral": false,
-    "records": [
-     "8-14",
-     "11-10"
-    ],
-    "venue": "Kia Center",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Izaiyah Nelson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Noah Penda",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jonathan Isaac",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Paolo Banchero",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Josh Giddey",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Caleb Wilson",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jalen Smith",
-      "Josh Giddey",
-      "Matas Buzelis",
-      "Norman Powell"
-     ],
-     [
-      "Desmond Bane",
-      "Franz Wagner",
-      "Wendell Carter Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     4
-    ],
-    "form5": [
-     -6.0,
-     7.0
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Star Josh Giddey (Chicago Bulls) Day-To-Day",
-    "flags": [
-     "Star Josh Giddey (Chicago Bulls) Day-To-Day"
-    ],
-    "factors": [
-     "Rest: Bulls 3 day(s), Magic 4 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -6.0 a game, theirs +7.0)"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 226.8,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": -2.1,
-    "gap_b": -2.3,
-    "gap_min": 2.3,
-    "pick": "Chicago Bulls +8.5",
-    "price": -119,
-    "side": "away",
-    "fair_line": 6.3,
-    "playable_to": null,
-    "sim_cover": 0.57,
-    "history": {
-     "adj": 0.02,
-     "key": "NBA spread dog",
-     "w": 25,
-     "l": 20,
-     "text": "Our record on NBA spread dog: 25-20 (last 60 days, recent counts more) -> +0.02 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": true,
-    "conf": 2.7,
-    "components": {
-     "efficiency": 0.26,
-     "veto": 0.0,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.02
-    },
-    "total_gap": 4.3
    }
   ],
   "n_past": 342,
@@ -2606,8 +2600,8 @@
     ],
     "total": 167.5,
     "total_open": 166.5,
-    "home_ml": -325,
-    "away_ml": 261,
+    "home_ml": -340,
+    "away_ml": 271,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 6.7,
@@ -3061,13 +3055,13 @@
     "home_line": -10.5,
     "home_line_open": -11.5,
     "spread_odds": [
-     -106,
-     -114
+     -104,
+     -116
     ],
     "total": 151.5,
     "total_open": 150.5,
-    "home_ml": -640,
-    "away_ml": 478,
+    "home_ml": -650,
+    "away_ml": 489,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 9.8,
@@ -3128,7 +3122,7 @@
     "gap_b": -2.6,
     "gap_min": 2.6,
     "pick": "UNC Asheville Bulldogs +10.5",
-    "price": -106,
+    "price": -104,
     "side": "away",
     "fair_line": 8.8,
     "playable_to": null,
@@ -4555,17 +4549,17 @@
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
     "book": "DraftKings",
-    "line": "MIN -148",
-    "home_line": 148.0,
+    "line": "MIN -142",
+    "home_line": 142.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     170,
-     -205
+     180,
+     -218
     ],
     "total": 5.5,
     "total_open": 5.5,
-    "home_ml": 124,
-    "away_ml": -148,
+    "home_ml": 120,
+    "away_ml": -142,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.6,
@@ -4583,7 +4577,13 @@
     "tv": "ESPN+, MINNHL, CBJNHL",
     "indoor": true,
     "inj_home": [],
-    "inj_away": [],
+    "inj_away": [
+     {
+      "player": "Jonas Brodin",
+      "pos": "D",
+      "status": "Out"
+     }
+    ],
     "stars": [
      [
       "Kirill Kaprizov"
@@ -4594,7 +4594,7 @@
      ]
     ],
     "goalies": [
-     "Jesper Wallstedt",
+     "Filip Gustavsson",
      "Jet Greaves"
     ],
     "rest": [
@@ -4610,9 +4610,9 @@
     "flags": [],
     "factors": [
      "Rest: Wild 2 day(s), Jackets 3 day(s)",
-     "Line moved 146.5 pts toward Minnesota Wild since open (+1.5 to +148 home)",
+     "Line moved 140.5 pts toward Minnesota Wild since open (+1.5 to +142 home)",
      "Indoors - weather does not matter",
-     "Probable goalies: Jesper Wallstedt (Wild), Jet Greaves (Jackets)"
+     "Probable goalies: Filip Gustavsson (Wild), Jet Greaves (Jackets)"
     ],
     "against": [],
     "invalidation": [
@@ -4620,20 +4620,20 @@
      "Price moves past +122 (our fair price)"
     ],
     "total_model": 5.8,
-    "gap_a": -3.7,
-    "gap_b": 8.1,
+    "gap_a": -4.5,
+    "gap_b": 7.2,
     "win_prob": [
      0.55,
      0.45
     ],
     "market_prob": [
-     0.572,
-     0.428
+     0.563,
+     0.437
     ],
-    "pick": "Columbus Blue Jackets ML (+124)",
-    "price": 124,
+    "pick": "Columbus Blue Jackets ML (+120)",
+    "price": 120,
     "side": "home",
-    "gap_min": 8.1,
+    "gap_min": 7.2,
     "fair_line": 122,
     "models_agree": false,
     "one_model": true,
@@ -4655,7 +4655,134 @@
     },
     "conf": 6.3,
     "components": {
-     "efficiency": 0.81,
+     "efficiency": 0.72,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.04
+    }
+   },
+   {
+    "id": "401892904",
+    "sport": "NHL",
+    "game": "Washington Capitals @ Seattle Kraken",
+    "home": "Seattle Kraken",
+    "away": "Washington Capitals",
+    "time": "Thu 8:30 PM CT",
+    "start": "2026-12-11T02:30Z",
+    "book": "DraftKings",
+    "line": "WSH -192",
+    "home_line": 192.0,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     130,
+     -155
+    ],
+    "total": 6.5,
+    "total_open": 6.5,
+    "home_ml": 160,
+    "away_ml": -192,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -0.3,
+    "model_b": -0.8,
+    "games_played": [
+     26,
+     26
+    ],
+    "neutral": false,
+    "records": [
+     "15-13-0",
+     "14-12-3"
+    ],
+    "venue": "Climate Pledge Arena",
+    "tv": "ESPN",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Mackie Samoskevich",
+      "pos": "RW",
+      "status": "Day-To-Day"
+     }
+    ],
+    "inj_away": [],
+    "stars": [
+     [
+      "Alex Tuch",
+      "Cole Hutson"
+     ],
+     [
+      "Brandon Montour",
+      "Jordan Eberle"
+     ]
+    ],
+    "goalies": [
+     "Logan Thompson",
+     "Joey Daccord"
+    ],
+    "rest": [
+     3,
+     2
+    ],
+    "form5": [
+     2.2,
+     -0.6
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Capitals 3 day(s), Kraken 2 day(s)",
+     "Line moved 190.5 pts toward Washington Capitals since open (+1.5 to +192 home)",
+     "Indoors - weather does not matter",
+     "Probable goalies: Logan Thompson (Capitals), Joey Daccord (Kraken)"
+    ],
+    "against": [],
+    "invalidation": [
+     "A different goalie starts for either team",
+     "Price moves past +146 (our fair price)"
+    ],
+    "total_model": 7.2,
+    "gap_a": 7.1,
+    "gap_b": 0.3,
+    "win_prob": [
+     0.594,
+     0.406
+    ],
+    "market_prob": [
+     0.631,
+     0.369
+    ],
+    "pick": "Seattle Kraken ML (+160)",
+    "price": 160,
+    "side": "home",
+    "gap_min": 7.1,
+    "fair_line": 146,
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "test_record": {
+     "w": 157,
+     "l": 175,
+     "n": 332,
+     "win": 0.473,
+     "units": -9.79,
+     "roi": -0.029
+    },
+    "history": {
+     "adj": 0.04,
+     "key": "NHL ml",
+     "w": 93,
+     "l": 84,
+     "text": "Our record on NHL ml: 93-84 (last 60 days, recent counts more) -> +0.04 to confidence"
+    },
+    "conf": 6.2,
+    "components": {
+     "efficiency": 0.71,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
@@ -4926,133 +5053,6 @@
     }
    },
    {
-    "id": "401892904",
-    "sport": "NHL",
-    "game": "Washington Capitals @ Seattle Kraken",
-    "home": "Seattle Kraken",
-    "away": "Washington Capitals",
-    "time": "Thu 8:30 PM CT",
-    "start": "2026-12-11T02:30Z",
-    "book": "DraftKings",
-    "line": "WSH -180",
-    "home_line": 180.0,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     130,
-     -155
-    ],
-    "total": 6.5,
-    "total_open": 6.5,
-    "home_ml": 150,
-    "away_ml": -180,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -0.3,
-    "model_b": -0.8,
-    "games_played": [
-     26,
-     26
-    ],
-    "neutral": false,
-    "records": [
-     "15-13-0",
-     "14-12-3"
-    ],
-    "venue": "Climate Pledge Arena",
-    "tv": "ESPN",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Mackie Samoskevich",
-      "pos": "RW",
-      "status": "Day-To-Day"
-     }
-    ],
-    "inj_away": [],
-    "stars": [
-     [
-      "Alex Tuch",
-      "Cole Hutson"
-     ],
-     [
-      "Brandon Montour",
-      "Jordan Eberle"
-     ]
-    ],
-    "goalies": [
-     "Logan Thompson",
-     "Joey Daccord"
-    ],
-    "rest": [
-     3,
-     2
-    ],
-    "form5": [
-     2.2,
-     -0.6
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Capitals 3 day(s), Kraken 2 day(s)",
-     "Line moved 178.5 pts toward Washington Capitals since open (+1.5 to +180 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Logan Thompson (Capitals), Joey Daccord (Kraken)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past +146 (our fair price)"
-    ],
-    "total_model": 7.2,
-    "gap_a": 5.6,
-    "gap_b": -1.1,
-    "win_prob": [
-     0.594,
-     0.406
-    ],
-    "market_prob": [
-     0.616,
-     0.384
-    ],
-    "pick": "Seattle Kraken ML (+150)",
-    "price": 150,
-    "side": "home",
-    "gap_min": 5.6,
-    "fair_line": 146,
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": 0.04,
-     "key": "NHL ml",
-     "w": 93,
-     "l": 84,
-     "text": "Our record on NHL ml: 93-84 (last 60 days, recent counts more) -> +0.04 to confidence"
-    },
-    "conf": 6.1,
-    "components": {
-     "efficiency": 0.56,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.04
-    }
-   },
-   {
     "id": "401892894",
     "sport": "NHL",
     "game": "Edmonton Oilers @ Buffalo Sabres",
@@ -5065,8 +5065,8 @@
     "home_line": 125.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     200,
-     -245
+     190,
+     -230
     ],
     "total": 6.5,
     "total_open": 6.5,
@@ -5092,7 +5092,7 @@
      {
       "player": "Josh Norris",
       "pos": "C",
-      "status": "Day-To-Day"
+      "status": "Out"
      }
     ],
     "inj_away": [],
@@ -5107,7 +5107,7 @@
      ]
     ],
     "goalies": [
-     "Devon Levi",
+     "Tristan Jarry",
      "Colten Ellis"
     ],
     "rest": [
@@ -5127,7 +5127,7 @@
      "Rest: Oilers 2 day(s), Sabres 4 day(s)",
      "Line moved 123.5 pts toward Edmonton Oilers since open (+1.5 to +125 home)",
      "Indoors - weather does not matter",
-     "Probable goalies: Devon Levi (Oilers), Colten Ellis (Sabres)"
+     "Probable goalies: Tristan Jarry (Oilers), Colten Ellis (Sabres)"
     ],
     "against": [],
     "invalidation": [
@@ -5494,7 +5494,7 @@
      ]
     ],
     "goalies": [
-     "Devin Cooley",
+     "Dustin Wolf",
      "Ilya Sorokin"
     ],
     "rest": [
@@ -5512,7 +5512,7 @@
      "Rest: Flames 2 day(s), Islanders 3 day(s)",
      "Line moved 173.5 pts toward New York Islanders since open (-1.5 to -175 home)",
      "Indoors - weather does not matter",
-     "Probable goalies: Devin Cooley (Flames), Ilya Sorokin (Islanders)"
+     "Probable goalies: Dustin Wolf (Flames), Ilya Sorokin (Islanders)"
     ],
     "against": [],
     "invalidation": [
