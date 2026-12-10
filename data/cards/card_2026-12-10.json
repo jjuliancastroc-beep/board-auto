@@ -20,8 +20,8 @@
     ],
     "total": 40.5,
     "total_open": 43.5,
-    "home_ml": 203,
-    "away_ml": -246,
+    "home_ml": 199,
+    "away_ml": -240,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -4.6,
@@ -47,14 +47,14 @@
     ],
     "inj_away": [
      {
-      "player": "Isaiah Rodgers",
-      "pos": "CB",
-      "status": "Out"
-     },
-     {
       "player": "Blake Cashman",
       "pos": "LB",
       "status": "Questionable"
+     },
+     {
+      "player": "Isaiah Rodgers",
+      "pos": "CB",
+      "status": "Out"
      },
      {
       "player": "Myles Price",
@@ -109,10 +109,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 5.3,
-     "gust": 12.5,
+     "wind": 5.2,
+     "gust": 11.9,
      "rain": 0,
-     "temp": 35.4,
+     "temp": 34.8,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -211,6 +211,11 @@
     "tv": "Arizona's Family 3TV, Suns Live, KSBI, Thunder App",
     "indoor": true,
     "inj_home": [
+     {
+      "player": "Luke Kennard",
+      "pos": "G",
+      "status": "Day-To-Day"
+     },
      {
       "player": "Mark Williams",
       "pos": "C",
@@ -339,8 +344,8 @@
     ],
     "total": 233.5,
     "total_open": 231.5,
-    "home_ml": 170,
-    "away_ml": -204,
+    "home_ml": 179,
+    "away_ml": -216,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.9,
@@ -486,17 +491,17 @@
     "time": "Thu 9:00 PM CT",
     "start": "2026-12-11T03:00Z",
     "book": "DraftKings",
-    "line": "MIN -9.5",
-    "home_line": 9.5,
+    "line": "MIN -10.5",
+    "home_line": 10.5,
     "home_line_open": 9.5,
     "spread_odds": [
      -110,
      -110
     ],
-    "total": 215.5,
+    "total": 216.5,
     "total_open": 218.5,
-    "home_ml": 320,
-    "away_ml": -408,
+    "home_ml": 343,
+    "away_ml": -440,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -13.0,
@@ -529,12 +534,7 @@
      {
       "player": "Joan Beringer",
       "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Terrence Shannon Jr.",
-      "pos": "G",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Jaylen Clark",
@@ -584,28 +584,30 @@
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [
-     "Star Zach LaVine (Sacramento Kings) Out",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+     "Star Zach LaVine (Sacramento Kings) Out"
     ],
     "factors": [
      "Rest: Timberwolves 4 day(s), Kings 4 day(s)",
+     "Line moved 1 pts toward Minnesota Timberwolves since open (+9.5 to +10.5 home)",
      "Indoors - weather does not matter",
      "Last 5 games agree (our side +5.0 a game, theirs -14.6)"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 223.5,
-    "gap_a": -3.5,
-    "gap_b": -7.8,
-    "gap_min": 7.8,
-    "pick": "Minnesota Timberwolves -9.5",
+    "gap_a": -2.5,
+    "gap_b": -6.8,
+    "gap_min": 6.8,
+    "pick": "Minnesota Timberwolves -10.5",
     "price": -110,
     "side": "away",
     "fair_line": -15.1,
     "playable_to": null,
-    "sim_cover": 0.674,
+    "sim_cover": 0.645,
     "history": {
      "adj": -0.17,
      "key": "NBA spread fav",
@@ -624,18 +626,18 @@
     "veto": false,
     "conf": 5.0,
     "components": {
-     "efficiency": 0.87,
-     "veto": 1.0,
+     "efficiency": 0.76,
+     "veto": 1.5,
      "models": 0.5,
      "starters": 0.75,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": -0.17
     },
-    "total_gap": 8.0,
-    "total_lean": "Over 215.5 (season scoring says 223.5) - WATCH only, totals have no past-games test yet"
+    "total_gap": 7.0,
+    "total_lean": "Over 216.5 (season scoring says 223.5) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401938680",
@@ -1541,11 +1543,6 @@
     "indoor": true,
     "inj_home": [
      {
-      "player": "Adou Thiero",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
       "player": "Luka Doncic",
       "pos": "G",
       "status": "Out"
@@ -1667,8 +1664,8 @@
     ],
     "total": 227.5,
     "total_open": 224.5,
-    "home_ml": 219,
-    "away_ml": -267,
+    "home_ml": 226,
+    "away_ml": -276,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -4.3,
@@ -2811,6 +2808,123 @@
     "total_gap": -1.1
    },
    {
+    "id": "401917565",
+    "sport": "CBB",
+    "game": "Lamar Cardinals @ Portland Pilots",
+    "home": "Portland Pilots",
+    "away": "Lamar Cardinals",
+    "time": "Thu 3:00 PM CT",
+    "start": "2026-12-10T21:00Z",
+    "book": "DraftKings",
+    "line": "LAM -2.5",
+    "home_line": 2.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 163.5,
+    "total_open": 160.5,
+    "home_ml": 117,
+    "away_ml": -141,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.7,
+    "model_b": -4.3,
+    "games_played": [
+     9,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "6-3",
+     "5-5"
+    ],
+    "venue": "Chiles Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Jeremiah Jones",
+      "Niccolo Moretti",
+      "Quante Berry"
+     ],
+     [
+      "Jaxon Olvera",
+      "Kaia Isaac",
+      "Timo George"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     9
+    ],
+    "form5": [
+     10.6,
+     -7.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Cardinals 3 day(s), Pilots 9 day(s)",
+     "Line moved 4 pts toward Lamar Cardinals since open (-1.5 to +2.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -7.6 a game, theirs +10.6)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 164.6,
+    "gap_a": 3.2,
+    "gap_b": -1.8,
+    "gap_min": 3.2,
+    "pick": "Portland Pilots +2.5",
+    "price": -116,
+    "side": "home",
+    "fair_line": 1.8,
+    "playable_to": null,
+    "sim_cover": 0.525,
+    "history": {
+     "adj": 0.18,
+     "key": "CBB spread dog",
+     "w": 291,
+     "l": 217,
+     "text": "Our record on CBB spread dog: 291-217 (last 60 days, recent counts more) -> +0.18 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.2,
+    "components": {
+     "efficiency": 0.35,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.18
+    },
+    "total_gap": 1.1
+   },
+   {
     "id": "401911206",
     "sport": "CBB",
     "game": "Bryant Bulldogs @ Fordham Rams",
@@ -3288,7 +3402,7 @@
      -114,
      -106
     ],
-    "total": 125.5,
+    "total": 126.5,
     "total_open": 127.5,
     "home_ml": -199,
     "away_ml": 163,
@@ -3386,8 +3500,8 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 11.7,
-    "total_lean": "Over 125.5 (season scoring says 137.2) - WATCH only, totals have no past-games test yet"
+    "total_gap": 10.7,
+    "total_lean": "Over 126.5 (season scoring says 137.2) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401921100",
@@ -3619,123 +3733,6 @@
     },
     "total_gap": 8.0,
     "total_lean": "Over 150.5 (season scoring says 158.5) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401917565",
-    "sport": "CBB",
-    "game": "Lamar Cardinals @ Portland Pilots",
-    "home": "Portland Pilots",
-    "away": "Lamar Cardinals",
-    "time": "Thu 3:00 PM CT",
-    "start": "2026-12-10T21:00Z",
-    "book": "DraftKings",
-    "line": "LAM -1.5",
-    "home_line": 1.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -119,
-     -102
-    ],
-    "total": 162.5,
-    "total_open": 160.5,
-    "home_ml": 108,
-    "away_ml": -131,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 0.7,
-    "model_b": -4.3,
-    "games_played": [
-     9,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "6-3",
-     "5-5"
-    ],
-    "venue": "Chiles Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Jeremiah Jones",
-      "Niccolo Moretti",
-      "Quante Berry"
-     ],
-     [
-      "Jaxon Olvera",
-      "Kaia Isaac",
-      "Timo George"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     9
-    ],
-    "form5": [
-     10.6,
-     -7.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Cardinals 3 day(s), Pilots 9 day(s)",
-     "Line moved 3 pts toward Lamar Cardinals since open (-1.5 to +1.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +10.6 a game, theirs -7.6)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 164.6,
-    "gap_a": 2.2,
-    "gap_b": -2.8,
-    "gap_min": 2.8,
-    "pick": "Lamar Cardinals -1.5",
-    "price": -119,
-    "side": "away",
-    "fair_line": -1.8,
-    "playable_to": null,
-    "sim_cover": 0.511,
-    "history": {
-     "adj": -0.24,
-     "key": "CBB spread fav",
-     "w": 29,
-     "l": 37,
-     "text": "Our record on CBB spread fav: 29-37 (last 60 days, recent counts more) -> -0.24 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.7,
-    "components": {
-     "efficiency": 0.31,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.24
-    },
-    "total_gap": 2.1
    },
    {
     "id": "401920385",
@@ -4460,13 +4457,7 @@
       "status": "Day-To-Day"
      }
     ],
-    "inj_away": [
-     {
-      "player": "Mavrik Bourque",
-      "pos": "C",
-      "status": "Day-To-Day"
-     }
-    ],
+    "inj_away": [],
     "stars": [
      [
       "Filip Forsberg",
@@ -5066,8 +5057,8 @@
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
     "book": "DraftKings",
-    "line": "EDM -125",
-    "home_line": 125.0,
+    "line": "EDM -130",
+    "home_line": 130.0,
     "home_line_open": 1.5,
     "spread_odds": [
      190,
@@ -5075,8 +5066,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": 105,
-    "away_ml": -125,
+    "home_ml": 110,
+    "away_ml": -130,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.6,
@@ -5130,7 +5121,7 @@
     ],
     "factors": [
      "Rest: Oilers 2 day(s), Sabres 4 day(s)",
-     "Line moved 123.5 pts toward Edmonton Oilers since open (+1.5 to +125 home)",
+     "Line moved 128.5 pts toward Edmonton Oilers since open (+1.5 to +130 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Tristan Jarry (Oilers), Colten Ellis (Sabres)"
     ],
@@ -5140,20 +5131,20 @@
      "Price moves past -120 (our fair price)"
     ],
     "total_model": 6.4,
-    "gap_a": -6.6,
-    "gap_b": 22.4,
+    "gap_a": -5.6,
+    "gap_b": 23.4,
     "win_prob": [
      0.454,
      0.546
     ],
     "market_prob": [
-     0.532,
-     0.468
+     0.543,
+     0.457
     ],
-    "pick": "Buffalo Sabres ML (+105)",
-    "price": 105,
+    "pick": "Buffalo Sabres ML (+110)",
+    "price": 110,
     "side": "home",
-    "gap_min": 22.4,
+    "gap_min": 23.4,
     "fair_line": -120,
     "models_agree": false,
     "one_model": true,
@@ -5252,7 +5243,7 @@
      ]
     ],
     "goalies": [
-     "Lukas Dostal",
+     "Ville Husso",
      "Jacob Fowler"
     ],
     "rest": [
@@ -5272,7 +5263,7 @@
      "Rest: Ducks 2 day(s), Canadiens 2 day(s)",
      "Line moved 168.5 pts toward Montreal Canadiens since open (-1.5 to -170 home)",
      "Indoors - weather does not matter",
-     "Probable goalies: Lukas Dostal (Ducks), Jacob Fowler (Canadiens)"
+     "Probable goalies: Ville Husso (Ducks), Jacob Fowler (Canadiens)"
     ],
     "against": [],
     "invalidation": [
@@ -5455,17 +5446,17 @@
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-11T00:00Z",
     "book": "DraftKings",
-    "line": "NYI -175",
-    "home_line": -175.0,
+    "line": "NYI -180",
+    "home_line": -180.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     -180,
-     150
+     -175,
+     145
     ],
     "total": 5.5,
     "total_open": 5.5,
-    "home_ml": -175,
-    "away_ml": 145,
+    "home_ml": -180,
+    "away_ml": 150,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.6,
@@ -5516,7 +5507,7 @@
     "flags": [],
     "factors": [
      "Rest: Flames 2 day(s), Islanders 3 day(s)",
-     "Line moved 173.5 pts toward New York Islanders since open (-1.5 to -175 home)",
+     "Line moved 178.5 pts toward New York Islanders since open (-1.5 to -180 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Dustin Wolf (Flames), Ilya Sorokin (Islanders)"
     ],
@@ -5526,20 +5517,20 @@
      "Price moves past -163 (our fair price)"
     ],
     "total_model": 6.0,
-    "gap_a": 0.1,
-    "gap_b": 1.9,
+    "gap_a": -0.6,
+    "gap_b": 1.1,
     "win_prob": [
      0.381,
      0.619
     ],
     "market_prob": [
-     0.391,
-     0.609
+     0.384,
+     0.616
     ],
-    "pick": "New York Islanders ML (-175)",
-    "price": -175,
+    "pick": "New York Islanders ML (-180)",
+    "price": -180,
     "side": "home",
-    "gap_min": 1.9,
+    "gap_min": 1.1,
     "fair_line": -163,
     "models_agree": false,
     "one_model": false,
@@ -5561,7 +5552,7 @@
     },
     "conf": 5.2,
     "components": {
-     "efficiency": 0.19,
+     "efficiency": 0.11,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
