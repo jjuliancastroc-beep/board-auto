@@ -21,12 +21,12 @@
     "time": "Fri 7:00 PM CT",
     "start": "2026-12-12T01:00Z",
     "book": "DraftKings",
-    "line": "SA -2.5",
-    "home_line": 2.5,
+    "line": "SA -1.5",
+    "home_line": 1.5,
     "home_line_open": 2.5,
     "spread_odds": [
-     -105,
-     -115
+     -115,
+     -105
     ],
     "total": 213.5,
     "total_open": 210.5,
@@ -112,7 +112,9 @@
      "Star Victor Wembanyama (San Antonio Spurs) Day-To-Day"
     ],
     "factors": [
-     "Rest: Spurs 3 day(s), Celtics 3 day(s)"
+     "Rest: Spurs 3 day(s), Celtics 3 day(s)",
+     "Line moved 1 pts toward Boston Celtics since open (+2.5 to +1.5 home)",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
     "invalidation": [
@@ -123,15 +125,15 @@
      "game",
      "game"
     ],
-    "gap_a": 0.4,
-    "gap_b": -2.9,
-    "gap_min": 2.9,
-    "pick": "San Antonio Spurs -2.5",
-    "price": -105,
+    "gap_a": -0.6,
+    "gap_b": -3.9,
+    "gap_min": 3.9,
+    "pick": "San Antonio Spurs -1.5",
+    "price": -115,
     "side": "away",
     "fair_line": -3.8,
     "playable_to": null,
-    "sim_cover": 0.54,
+    "sim_cover": 0.572,
     "history": {
      "adj": -0.13,
      "key": "NBA spread fav",
@@ -148,9 +150,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": true,
-    "conf": 2.2,
+    "conf": 2.3,
     "components": {
-     "efficiency": 0.32,
+     "efficiency": 0.43,
      "veto": 0.0,
      "models": 0.0,
      "starters": 0.0,
@@ -169,123 +171,6 @@
  {
   "sport": "CBB",
   "games": [
-   {
-    "id": "401925883",
-    "sport": "CBB",
-    "game": "Montana State Bobcats @ San Diego State Aztecs",
-    "home": "San Diego State Aztecs",
-    "away": "Montana State Bobcats",
-    "time": "Fri 9:00 PM CT",
-    "start": "2026-12-12T03:00Z",
-    "book": "DraftKings",
-    "line": "SDSU -14.5",
-    "home_line": -14.5,
-    "home_line_open": -13.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 146.5,
-    "total_open": 146.5,
-    "home_ml": -1180,
-    "away_ml": 800,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 9.2,
-    "model_b": 8.1,
-    "games_played": [
-     10,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "5-5",
-     "7-2"
-    ],
-    "venue": "Viejas Arena",
-    "tv": "YouTube",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Cavin Holden",
-      "Jaden Steppe",
-      "Jed Miller"
-     ],
-     [
-      "Bear Cherry",
-      "Chance Gladden",
-      "Latrell Davis"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     6
-    ],
-    "form5": [
-     8.4,
-     8.6
-    ],
-    "decision": "PAPER",
-    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'). Past-games test for this kind of pick: 51.5% over 464.",
-    "flags": [],
-    "factors": [
-     "Rest: Bobcats 4 day(s), Aztecs 6 day(s)",
-     "Line moved 1 pts toward San Diego State Aztecs since open (-13.5 to -14.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Line moves past +13.7",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 151.4,
-    "gap_a": -5.3,
-    "gap_b": -6.4,
-    "gap_min": 5.3,
-    "pick": "Montana State Bobcats +14.5",
-    "price": -115,
-    "side": "away",
-    "fair_line": 8.7,
-    "playable_to": 13.7,
-    "sim_cover": 0.702,
-    "history": {
-     "adj": 0.19,
-     "key": "CBB spread dog",
-     "w": 294,
-     "l": 219,
-     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 7.3,
-    "components": {
-     "efficiency": 0.59,
-     "veto": 1.5,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.19
-    },
-    "total_gap": 4.9,
-    "stake": 0
-   },
    {
     "id": "401917566",
     "sport": "CBB",
@@ -410,6 +295,119 @@
     "locked": true
    },
    {
+    "id": "401925883",
+    "sport": "CBB",
+    "game": "Montana State Bobcats @ San Diego State Aztecs",
+    "home": "San Diego State Aztecs",
+    "away": "Montana State Bobcats",
+    "time": "Fri 9:00 PM CT",
+    "start": "2026-12-12T03:00Z",
+    "book": "DraftKings",
+    "line": "SDSU -13.5",
+    "home_line": -13.5,
+    "home_line_open": -13.5,
+    "spread_odds": [
+     -107,
+     -113
+    ],
+    "total": 146.5,
+    "total_open": 146.5,
+    "home_ml": -1180,
+    "away_ml": 800,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 9.2,
+    "model_b": 8.1,
+    "games_played": [
+     10,
+     9
+    ],
+    "neutral": false,
+    "records": [
+     "5-5",
+     "7-2"
+    ],
+    "venue": "Viejas Arena",
+    "tv": "YouTube",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Cavin Holden",
+      "Jaden Steppe",
+      "Jed Miller"
+     ],
+     [
+      "Bear Cherry",
+      "Chance Gladden",
+      "Latrell Davis"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     6
+    ],
+    "form5": [
+     8.4,
+     8.6
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [],
+    "factors": [
+     "Rest: Bobcats 4 day(s), Aztecs 6 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 151.4,
+    "gap_a": -4.3,
+    "gap_b": -5.4,
+    "gap_min": 5.4,
+    "pick": "Montana State Bobcats +13.5",
+    "price": -107,
+    "side": "away",
+    "fair_line": 8.7,
+    "playable_to": null,
+    "sim_cover": 0.67,
+    "history": {
+     "adj": 0.19,
+     "key": "CBB spread dog",
+     "w": 294,
+     "l": 219,
+     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.3,
+    "components": {
+     "efficiency": 0.6,
+     "veto": 1.5,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.19
+    },
+    "total_gap": 4.9
+   },
+   {
     "id": "401925016",
     "sport": "CBB",
     "game": "Lamar Cardinals @ Oregon State Beavers",
@@ -422,8 +420,8 @@
     "home_line": -13.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -112,
-     -108
+     -106,
+     -115
     ],
     "total": 166.5,
     "total_open": 168.5,
@@ -489,7 +487,7 @@
     "gap_b": -8.6,
     "gap_min": 8.6,
     "pick": "Lamar Cardinals +13.5",
-    "price": -112,
+    "price": -106,
     "side": "away",
     "fair_line": 8.2,
     "playable_to": null,
@@ -892,7 +890,7 @@
      -112,
      -108
     ],
-    "total": 149.5,
+    "total": 150.5,
     "total_open": 152.5,
     "home_ml": -5300,
     "away_ml": 2200,
@@ -992,7 +990,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": 2.7
+    "total_gap": 1.7
    },
    {
     "id": "401926231",
@@ -1122,10 +1120,10 @@
      107,
      -129
     ],
-    "total": 149.5,
+    "total": 148.5,
     "total_open": 147.5,
-    "home_ml": -110,
-    "away_ml": -109,
+    "home_ml": -106,
+    "away_ml": -114,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 1.9,
@@ -1218,7 +1216,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": -0.3
+    "total_gap": 0.7
    },
    {
     "id": "401912236",
@@ -1236,10 +1234,10 @@
      -114,
      -106
     ],
-    "total": 137.5,
+    "total": 138.5,
     "total_open": 136.5,
-    "home_ml": -552,
-    "away_ml": null,
+    "home_ml": -579,
+    "away_ml": 441,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 11.1,
@@ -1334,7 +1332,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": 5.1
+    "total_gap": 4.1
    },
    {
     "id": "401927391",
