@@ -25,13 +25,13 @@
     "home_line": 1.5,
     "home_line_open": 2.5,
     "spread_odds": [
-     -116,
-     -105
+     -114,
+     -106
     ],
     "total": 213.5,
     "total_open": 210.5,
-    "home_ml": 114,
-    "away_ml": -135,
+    "home_ml": 112,
+    "away_ml": -133,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -2.1,
@@ -51,6 +51,11 @@
     "inj_home": [],
     "inj_away": [
      {
+      "player": "Dylan Harper",
+      "pos": "G",
+      "status": "Day-To-Day"
+     },
+     {
       "player": "Victor Wembanyama",
       "pos": "F",
       "status": "Day-To-Day"
@@ -64,11 +69,6 @@
       "player": "Tobias Harris",
       "pos": "F",
       "status": "Out"
-     },
-     {
-      "player": "Dylan Harper",
-      "pos": "G",
-      "status": "Day-To-Day"
      },
      {
       "player": "Keldon Johnson",
@@ -106,10 +106,10 @@
      7.4
     ],
     "decision": "PASS",
-    "reason": "Veto: Star Victor Wembanyama (San Antonio Spurs) Day-To-Day; Star Dylan Harper (San Antonio Spurs) Day-To-Day",
+    "reason": "Veto: Star Dylan Harper (San Antonio Spurs) Day-To-Day; Star Victor Wembanyama (San Antonio Spurs) Day-To-Day",
     "flags": [
-     "Star Victor Wembanyama (San Antonio Spurs) Day-To-Day",
-     "Star Dylan Harper (San Antonio Spurs) Day-To-Day"
+     "Star Dylan Harper (San Antonio Spurs) Day-To-Day",
+     "Star Victor Wembanyama (San Antonio Spurs) Day-To-Day"
     ],
     "factors": [
      "Rest: Spurs 3 day(s), Celtics 3 day(s)",
@@ -129,7 +129,7 @@
     "gap_b": -3.9,
     "gap_min": 3.9,
     "pick": "San Antonio Spurs -1.5",
-    "price": -116,
+    "price": -114,
     "side": "away",
     "fair_line": -3.8,
     "playable_to": null,
@@ -307,8 +307,8 @@
     "home_line": -13.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -107,
-     -113
+     -105,
+     -115
     ],
     "total": 146.5,
     "total_open": 146.5,
@@ -372,7 +372,7 @@
     "gap_b": -5.4,
     "gap_min": 5.4,
     "pick": "Montana State Bobcats +13.5",
-    "price": -107,
+    "price": -105,
     "side": "away",
     "fair_line": 8.7,
     "playable_to": null,
@@ -416,17 +416,17 @@
     "time": "Fri 8:30 PM CT",
     "start": "2026-12-12T02:30Z",
     "book": "DraftKings",
-    "line": "ORST -14.5",
-    "home_line": -14.5,
+    "line": "ORST -15.5",
+    "home_line": -15.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -110,
-     -110
+     -114,
+     -106
     ],
-    "total": 166.5,
+    "total": 167.5,
     "total_open": 168.5,
-    "home_ml": -1260,
-    "away_ml": 850,
+    "home_ml": -1460,
+    "away_ml": 950,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 11.4,
@@ -476,7 +476,7 @@
     ],
     "factors": [
      "Rest: Cardinals 1 day(s), Beavers 6 day(s)",
-     "Line moved 1 pts toward Oregon State Beavers since open (-13.5 to -14.5 home)",
+     "Line moved 2 pts toward Oregon State Beavers since open (-13.5 to -15.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -485,15 +485,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 164.4,
-    "gap_a": -3.1,
-    "gap_b": -9.6,
-    "gap_min": 9.6,
-    "pick": "Lamar Cardinals +14.5",
-    "price": -110,
+    "gap_a": -4.1,
+    "gap_b": -10.6,
+    "gap_min": 10.6,
+    "pick": "Lamar Cardinals +15.5",
+    "price": -114,
     "side": "away",
     "fair_line": 8.2,
     "playable_to": null,
-    "sim_cover": 0.718,
+    "sim_cover": 0.748,
     "history": {
      "adj": 0.19,
      "key": "CBB spread dog",
@@ -522,7 +522,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": -2.1
+    "total_gap": -3.1
    },
    {
     "id": "401909803",
@@ -542,8 +542,8 @@
     ],
     "total": 154.5,
     "total_open": 155.5,
-    "home_ml": 212,
-    "away_ml": -261,
+    "home_ml": 220,
+    "away_ml": -271,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -7.6,
@@ -654,7 +654,7 @@
      -108,
      -112
     ],
-    "total": 146.5,
+    "total": 145.5,
     "total_open": 144.5,
     "home_ml": 531,
     "away_ml": -720,
@@ -751,7 +751,8 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 5.5,
+    "total_gap": 6.5,
+    "total_lean": "Over 145.5 (season scoring says 152.0) - WATCH only, totals have no past-games test yet",
     "now_says": "WATCH Western Illinois Leathernecks +11.5 5.8",
     "stake": 10,
     "learned": true,
@@ -888,13 +889,13 @@
     "home_line": -23.5,
     "home_line_open": -24.5,
     "spread_odds": [
-     -112,
-     -108
+     -108,
+     -112
     ],
     "total": 148.5,
     "total_open": 152.5,
-    "home_ml": -5300,
-    "away_ml": 2200,
+    "home_ml": -6400,
+    "away_ml": 2500,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 21.8,
@@ -958,7 +959,7 @@
     "gap_b": -10.2,
     "gap_min": 10.2,
     "pick": "UNC Greensboro Spartans +23.5",
-    "price": -112,
+    "price": -108,
     "side": "away",
     "fair_line": 17.6,
     "playable_to": null,
@@ -1006,13 +1007,13 @@
     "home_line": 1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -102,
-     -118
+     101,
+     -122
     ],
-    "total": 148.5,
+    "total": 149.5,
     "total_open": 147.5,
-    "home_ml": 101,
-    "away_ml": -121,
+    "home_ml": -103,
+    "away_ml": -117,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 1.9,
@@ -1072,7 +1073,7 @@
     "gap_b": -2.5,
     "gap_min": 3.4,
     "pick": "Colorado State Rams +1.5",
-    "price": -118,
+    "price": -122,
     "side": "home",
     "fair_line": 1.0,
     "playable_to": null,
@@ -1105,7 +1106,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": 0.7
+    "total_gap": -0.3
    },
    {
     "id": "401912236",
@@ -1236,10 +1237,10 @@
     "home_line": -11.5,
     "home_line_open": -11.5,
     "spread_odds": [
-     -105,
-     -116
+     -109,
+     -111
     ],
-    "total": 147.5,
+    "total": 146.5,
     "total_open": 145.5,
     "home_ml": -690,
     "away_ml": 515,
@@ -1302,7 +1303,7 @@
     "gap_b": -1.3,
     "gap_min": 1.3,
     "pick": "Northern Iowa Panthers +11.5",
-    "price": -105,
+    "price": -109,
     "side": "away",
     "fair_line": 10.5,
     "playable_to": null,
@@ -1335,7 +1336,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": 3.3
+    "total_gap": 4.3
    },
    {
     "id": "401925928",
@@ -1584,7 +1585,7 @@
      -102,
      -118
     ],
-    "total": 161.5,
+    "total": 160.5,
     "total_open": 159.5,
     "home_ml": -136,
     "away_ml": 112,
@@ -1680,7 +1681,7 @@
      "situational": 0.5,
      "our history": -0.24
     },
-    "total_gap": -1.3
+    "total_gap": -0.3
    },
    {
     "id": "401929375",
