@@ -15,13 +15,13 @@
     "home_line": 4.5,
     "home_line_open": -4.5,
     "spread_odds": [
-     -120,
-     100
+     -116,
+     -103
     ],
     "total": 39.5,
     "total_open": 43.5,
-    "home_ml": 206,
-    "away_ml": -250,
+    "home_ml": 195,
+    "away_ml": -235,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -4.6,
@@ -72,6 +72,11 @@
     ],
     "inj_away": [
      {
+      "player": "Carson Wentz",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "player": "Myles Price",
       "pos": "WR",
       "status": "Out"
@@ -89,11 +94,6 @@
      {
       "player": "Andrew Van Ginkel",
       "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "player": "Carson Wentz",
-      "pos": "QB",
       "status": "Out"
      },
      {
@@ -136,7 +136,7 @@
     "factors": [
      "Rest: Vikings 4 day(s), Patriots 4 day(s)",
      "Line moved 9 pts toward Minnesota Vikings since open (-4.5 to +4.5 home)",
-     "Kickoff forecast: wind 5 mph (gusts 13), 36F, rain chance 0%",
+     "Kickoff forecast: wind 5 mph (gusts 11), 35F, rain chance 0%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
@@ -147,9 +147,9 @@
     ],
     "wind": {
      "wind": 5.2,
-     "gust": 13.2,
+     "gust": 11.2,
      "rain": 0,
-     "temp": 36.0,
+     "temp": 34.9,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -166,7 +166,7 @@
     "gap_b": 4.3,
     "gap_min": 4.3,
     "pick": "New England Patriots +4.5",
-    "price": 100,
+    "price": -103,
     "side": "home",
     "fair_line": 2.4,
     "playable_to": null,
@@ -505,144 +505,6 @@
     "total_gap": -1.5
    },
    {
-    "id": "401937111",
-    "sport": "NBA",
-    "game": "Cleveland Cavaliers @ Miami Heat",
-    "home": "Miami Heat",
-    "away": "Cleveland Cavaliers",
-    "time": "Thu 6:30 PM CT",
-    "start": "2026-12-11T00:30Z",
-    "book": "DraftKings",
-    "line": "MIA -2.5",
-    "home_line": -2.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -114,
-     -106
-    ],
-    "total": 233.5,
-    "total_open": 237.5,
-    "home_ml": -135,
-    "away_ml": 114,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 3.8,
-    "model_b": 9.1,
-    "games_played": [
-     23,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "10-13",
-     "14-8"
-    ],
-    "venue": "Kaseya Center",
-    "tv": "DAZN CLE",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [
-     {
-      "player": "Meleek Thomas",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Craig Porter Jr.",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Norchad Omier",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Nae'Qwan Tomlin",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Donovan Mitchell",
-      "James Harden",
-      "Jarrett Allen"
-     ],
-     [
-      "Bam Adebayo",
-      "Davion Mitchell",
-      "Giannis Antetokounmpo"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     -8.4,
-     -2.2
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Cavaliers 4 day(s), Heat 3 day(s)",
-     "Line moved 1 pts toward Miami Heat since open (-1.5 to -2.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side -2.2 a game, theirs -8.4)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 235.2,
-    "gap_a": 1.3,
-    "gap_b": 6.6,
-    "gap_min": 6.6,
-    "pick": "Miami Heat -2.5",
-    "price": -106,
-    "side": "home",
-    "fair_line": -6.4,
-    "playable_to": null,
-    "sim_cover": 0.623,
-    "history": {
-     "adj": -0.17,
-     "key": "NBA spread fav",
-     "w": 22,
-     "l": 27,
-     "text": "Our record on NBA spread fav: 22-27 (last 60 days, recent counts more) -> -0.17 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.7,
-    "components": {
-     "efficiency": 0.73,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.17
-    },
-    "total_gap": 1.7
-   },
-   {
     "id": "401938765",
     "sport": "NBA",
     "game": "Portland Trail Blazers @ Dallas Mavericks",
@@ -953,148 +815,6 @@
     "total_lean": "Over 216.5 (season scoring says 223.5) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401937110",
-    "sport": "NBA",
-    "game": "New Orleans Pelicans @ Brooklyn Nets",
-    "home": "Brooklyn Nets",
-    "away": "New Orleans Pelicans",
-    "time": "Thu 6:30 PM CT",
-    "start": "2026-12-11T00:30Z",
-    "book": "DraftKings",
-    "line": "NO -1.5",
-    "home_line": 1.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -110,
-     -110
-    ],
-    "total": 226.5,
-    "total_open": 231.5,
-    "home_ml": 102,
-    "away_ml": -120,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 2.5,
-    "model_b": -0.7,
-    "games_played": [
-     24,
-     22
-    ],
-    "neutral": false,
-    "records": [
-     "7-17",
-     "7-15"
-    ],
-    "venue": "Barclays Center",
-    "tv": "DAZN (YES), GCSEN, Pelicans.com",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Moritz Wagner",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Nolan Traore",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Karlo Matkovic",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Bennedict Mathurin",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Julian Reese",
-      "pos": "F",
-      "status": "Day-To-Day"
-     }
-    ],
-    "stars": [
-     [
-      "Derik Queen",
-      "Jeremiah Fears",
-      "Zion Williamson"
-     ],
-     [
-      "Day'Ron Sharpe",
-      "Julius Randle",
-      "Michael Porter Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     3
-    ],
-    "form5": [
-     -0.2,
-     1.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Pelicans 3 day(s), Nets 3 day(s)",
-     "Line moved 3 pts toward New Orleans Pelicans since open (-1.5 to +1.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 231.4,
-    "gap_a": 4.0,
-    "gap_b": 0.8,
-    "gap_min": 4.0,
-    "pick": "Brooklyn Nets +1.5",
-    "price": -110,
-    "side": "home",
-    "fair_line": -0.9,
-    "playable_to": null,
-    "sim_cover": 0.575,
-    "history": {
-     "adj": 0.02,
-     "key": "NBA spread dog",
-     "w": 25,
-     "l": 20,
-     "text": "Our record on NBA spread dog: 25-20 (last 60 days, recent counts more) -> +0.02 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.5,
-    "components": {
-     "efficiency": 0.44,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.02
-    },
-    "total_gap": 4.9
-   },
-   {
     "id": "401937114",
     "sport": "NBA",
     "game": "Denver Nuggets @ Golden State Warriors",
@@ -1108,7 +828,7 @@
     "home_line_open": 1.5,
     "spread_odds": [
      -104,
-     -117
+     -116
     ],
     "total": 233.5,
     "total_open": 231.5,
@@ -1200,7 +920,7 @@
     "gap_b": -2.6,
     "gap_min": 4.5,
     "pick": "Golden State Warriors +2.5",
-    "price": -117,
+    "price": -116,
     "side": "home",
     "fair_line": 1.6,
     "playable_to": null,
@@ -1630,121 +1350,6 @@
     "total_lean": "Over 142.5 (season scoring says 150.4) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401911341",
-    "sport": "CBB",
-    "game": "Air Force Falcons @ Austin Peay Governors",
-    "home": "Austin Peay Governors",
-    "away": "Air Force Falcons",
-    "time": "Thu 7:00 PM CT",
-    "start": "2026-12-11T01:00Z",
-    "book": "DraftKings",
-    "line": "APSU -7.5",
-    "home_line": -7.5,
-    "home_line_open": -6.5,
-    "spread_odds": [
-     -112,
-     -108
-    ],
-    "total": 168.5,
-    "total_open": 166.5,
-    "home_ml": -340,
-    "away_ml": 271,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 6.7,
-    "model_b": 4.8,
-    "games_played": [
-     10,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     "6-4",
-     "3-6"
-    ],
-    "venue": "F&M Bank Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Caleb Walker",
-      "Kam Sanders"
-     ],
-     [
-      "Rashaud Marshall",
-      "Zyree Collins"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     5
-    ],
-    "form5": [
-     0.0,
-     -8.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Falcons 4 day(s), Governors 5 day(s)",
-     "Line moved 1 pts toward Austin Peay Governors since open (-6.5 to -7.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +0.0 a game, theirs -8.2)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 159.2,
-    "gap_a": -0.8,
-    "gap_b": -2.7,
-    "gap_min": 2.7,
-    "pick": "Air Force Falcons +7.5",
-    "price": -112,
-    "side": "away",
-    "fair_line": 5.8,
-    "playable_to": null,
-    "sim_cover": 0.563,
-    "history": {
-     "adj": 0.18,
-     "key": "CBB spread dog",
-     "w": 291,
-     "l": 218,
-     "text": "Our record on CBB spread dog: 291-218 (last 60 days, recent counts more) -> +0.18 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.5,
-    "components": {
-     "efficiency": 0.3,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.18
-    },
-    "total_gap": -9.3,
-    "total_lean": "Under 168.5 (season scoring says 159.2) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401927394",
     "sport": "CBB",
     "game": "Loyola Chicago Ramblers @ Howard Bison",
@@ -1757,10 +1362,10 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -112,
-     -108
+     -116,
+     -104
     ],
-    "total": 145.5,
+    "total": 146.5,
     "total_open": 142.5,
     "home_ml": 104,
     "away_ml": -125,
@@ -1822,7 +1427,7 @@
     "gap_b": 1.4,
     "gap_min": 1.4,
     "pick": "Howard Bison +1.5",
-    "price": -108,
+    "price": -104,
     "side": "home",
     "fair_line": 0.1,
     "playable_to": null,
@@ -1855,7 +1460,7 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": -1.1
+    "total_gap": -2.1
    },
    {
     "id": "401920161",
@@ -1986,7 +1591,7 @@
      -108,
      -112
     ],
-    "total": 151.5,
+    "total": 152.5,
     "total_open": 150.5,
     "home_ml": -650,
     "away_ml": 489,
@@ -2083,125 +1688,8 @@
      "situational": 0.5,
      "our history": 0.18
     },
-    "total_gap": 7.1,
-    "total_lean": "Over 151.5 (season scoring says 158.6) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401921100",
-    "sport": "CBB",
-    "game": "Nicholls Colonels @ Rice Owls",
-    "home": "Rice Owls",
-    "away": "Nicholls Colonels",
-    "time": "Thu 7:00 PM CT",
-    "start": "2026-12-11T01:00Z",
-    "book": "DraftKings",
-    "line": "RICE -12.5",
-    "home_line": -12.5,
-    "home_line_open": -11.5,
-    "spread_odds": [
-     -113,
-     -107
-    ],
-    "total": 146.5,
-    "total_open": 145.5,
-    "home_ml": -760,
-    "away_ml": 556,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 10.5,
-    "model_b": 11.3,
-    "games_played": [
-     10,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "2-8",
-     "7-3"
-    ],
-    "venue": "Tudor Fieldhouse",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "AJ Dent",
-      "Sheridan Sharp"
-     ],
-     [
-      "Dallas Hobbs",
-      "Jacob Dar",
-      "Jaxson Thompson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     6
-    ],
-    "form5": [
-     -11.6,
-     3.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Colonels 5 day(s), Owls 6 day(s)",
-     "Line moved 1 pts toward Rice Owls since open (-11.5 to -12.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -11.6 a game, theirs +3.6)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 152.9,
-    "gap_a": -2.0,
-    "gap_b": -1.2,
-    "gap_min": 2.0,
-    "pick": "Nicholls Colonels +12.5",
-    "price": -113,
-    "side": "away",
-    "fair_line": 10.9,
-    "playable_to": null,
-    "sim_cover": 0.558,
-    "history": {
-     "adj": 0.18,
-     "key": "CBB spread dog",
-     "w": 291,
-     "l": 218,
-     "text": "Our record on CBB spread dog: 291-218 (last 60 days, recent counts more) -> +0.18 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.22,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.18
-    },
-    "total_gap": 6.4,
-    "total_lean": "Over 146.5 (season scoring says 152.9) - WATCH only, totals have no past-games test yet"
+    "total_gap": 6.1,
+    "total_lean": "Over 152.5 (season scoring says 158.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401927868",
