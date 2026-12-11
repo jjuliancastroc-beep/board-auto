@@ -21,17 +21,17 @@
     "time": "Fri 7:00 PM CT",
     "start": "2026-12-12T01:00Z",
     "book": "DraftKings",
-    "line": "SA -2.5",
-    "home_line": 2.5,
+    "line": "SA -1.5",
+    "home_line": 1.5,
     "home_line_open": 2.5,
     "spread_odds": [
-     -105,
-     -115
+     -115,
+     -105
     ],
-    "total": 213.5,
+    "total": 214.5,
     "total_open": 210.5,
-    "home_ml": 114,
-    "away_ml": -135,
+    "home_ml": 110,
+    "away_ml": -130,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -2.1,
@@ -112,7 +112,9 @@
      "Star Victor Wembanyama (San Antonio Spurs) Day-To-Day"
     ],
     "factors": [
-     "Rest: Spurs 3 day(s), Celtics 3 day(s)"
+     "Rest: Spurs 3 day(s), Celtics 3 day(s)",
+     "Line moved 1 pts toward Boston Celtics since open (+2.5 to +1.5 home)",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
     "invalidation": [
@@ -123,15 +125,15 @@
      "game",
      "game"
     ],
-    "gap_a": 0.4,
-    "gap_b": -2.9,
-    "gap_min": 2.9,
-    "pick": "San Antonio Spurs -2.5",
-    "price": -105,
+    "gap_a": -0.6,
+    "gap_b": -3.9,
+    "gap_min": 3.9,
+    "pick": "San Antonio Spurs -1.5",
+    "price": -115,
     "side": "away",
     "fair_line": -3.8,
     "playable_to": null,
-    "sim_cover": 0.54,
+    "sim_cover": 0.572,
     "history": {
      "adj": -0.13,
      "key": "NBA spread fav",
@@ -148,9 +150,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": true,
-    "conf": 2.2,
+    "conf": 2.3,
     "components": {
-     "efficiency": 0.32,
+     "efficiency": 0.43,
      "veto": 0.0,
      "models": 0.0,
      "starters": 0.0,
@@ -160,7 +162,7 @@
      "situational": 0.5,
      "our history": -0.13
     },
-    "total_gap": 5.6
+    "total_gap": 4.6
    }
   ],
   "n_past": 355,
@@ -187,8 +189,8 @@
     ],
     "total": 146.5,
     "total_open": 146.5,
-    "home_ml": -1280,
-    "away_ml": 850,
+    "home_ml": -1180,
+    "away_ml": 800,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 9.0,
@@ -410,51 +412,52 @@
     "locked": true
    },
    {
-    "id": "401911710",
+    "id": "401927355",
     "sport": "CBB",
-    "game": "Tennessee State Tigers @ Western Illinois Leathernecks",
-    "home": "Western Illinois Leathernecks",
-    "away": "Tennessee State Tigers",
-    "time": "Fri 6:00 PM CT",
-    "start": "2026-12-12T00:00Z",
+    "game": "North Carolina Central Eagles @ Drake Bulldogs",
+    "home": "Drake Bulldogs",
+    "away": "North Carolina Central Eagles",
+    "time": "Fri 6:30 PM CT",
+    "start": "2026-12-12T00:30Z",
     "book": "DraftKings",
-    "line": "TNST -12.5",
-    "home_line": 12.5,
-    "home_line_open": 11.5,
+    "line": "DRKE -18.5",
+    "home_line": -18.5,
+    "home_line_open": -18.5,
     "spread_odds": [
-     -105,
-     -115
+     -116,
+     -104
     ],
-    "total": 145.5,
-    "total_open": 144.5,
-    "home_ml": 573,
-    "away_ml": -780,
+    "total": 138.5,
+    "total_open": 137.5,
+    "home_ml": null,
+    "away_ml": null,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": -7.5,
-    "model_b": -2.1,
+    "model_a": 13.2,
+    "model_b": 7.3,
     "games_played": [
-     9,
-     12
+     11,
+     10
     ],
     "neutral": false,
     "records": [
-     "5-4",
-     "3-9"
+     "3-8",
+     "5-5"
     ],
-    "venue": "Western Hall",
+    "venue": "Knapp Center",
     "tv": "ESPN+",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Aaron Bradshaw",
-      "Ty-Laur Johnson"
+      "Cristian Sanon",
+      "Darius Kane",
+      "Tyler Mason"
      ],
      [
-      "Daivion Traylor",
-      "Makai Kvamme"
+      "Dre Kindell",
+      "Jon Carroll"
      ]
     ],
     "goalies": [
@@ -462,48 +465,46 @@
      null
     ],
     "rest": [
-     2,
-     3
+     4,
+     6
     ],
     "form5": [
-     5.4,
-     0.4
+     2.8,
+     -6.4
     ],
-    "decision": "CASH",
-    "reason": "Locked as a main at 00:06. Learned play: graded 6.0 (under the usual bar), but CBB conf 6-6.9 is 216-174 (+18.9 units) on the Board - 54.8% after the pull toward 50/50 vs 52.8% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "decision": "PAPER",
+    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.4 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
     "flags": [
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
-     "Rest: Tigers 2 day(s), Leathernecks 3 day(s)",
-     "Line moved 1 pts toward Tennessee State Tigers since open (+11.5 to +12.5 home)",
+     "Rest: Eagles 4 day(s), Bulldogs 6 day(s)",
      "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
+     "Last 5 games agree (our side +2.8 a game, theirs -6.4)"
     ],
     "against": [
-     "One model is only barely past the bar",
-     "Last 5 games point the other way (our side +0.4 a game, theirs +5.4)"
+     "One model is only barely past the bar"
     ],
     "invalidation": [
-     "Line moves past +12",
+     "Line moves past +17.7",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 152.0,
-    "gap_a": 5.0,
-    "gap_b": 10.4,
-    "gap_min": 5.0,
-    "pick": "Western Illinois Leathernecks +12.5",
-    "price": -115,
-    "side": "home",
-    "fair_line": 4.8,
-    "playable_to": 12.0,
-    "sim_cover": 0.758,
+    "total_model": 144.4,
+    "gap_a": -5.3,
+    "gap_b": -11.2,
+    "gap_min": 5.3,
+    "pick": "North Carolina Central Eagles +18.5",
+    "price": -116,
+    "side": "away",
+    "fair_line": 10.3,
+    "playable_to": 17.7,
+    "sim_cover": 0.773,
     "history": {
-     "adj": 0.18,
+     "adj": 0.19,
      "key": "CBB spread dog",
-     "w": 293,
+     "w": 294,
      "l": 219,
-     "text": "Our record on CBB spread dog: 293-219 (last 60 days, recent counts more) -> +0.18 to confidence"
+     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -514,70 +515,69 @@
     "models_agree": true,
     "one_model": false,
     "veto": false,
-    "conf": 6.0,
+    "conf": 6.4,
     "components": {
-     "efficiency": 0.55,
+     "efficiency": 0.58,
      "veto": 1.0,
      "models": 1.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 0.3,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.18
+     "our history": 0.19
     },
-    "total_gap": 6.5,
-    "total_lean": "Over 145.5 (season scoring says 152.0) - WATCH only, totals have no past-games test yet",
-    "stake": 10,
-    "now_says": "PAPER Western Illinois Leathernecks +12.5 6.0",
-    "learned": true,
-    "locked": true
+    "total_gap": 5.9,
+    "stake": 0
    },
    {
-    "id": "401924923",
+    "id": "401925016",
     "sport": "CBB",
-    "game": "Wyoming Cowboys @ Colorado State Rams",
-    "home": "Colorado State Rams",
-    "away": "Wyoming Cowboys",
-    "time": "Fri 7:00 PM CT",
-    "start": "2026-12-12T01:00Z",
+    "game": "Lamar Cardinals @ Oregon State Beavers",
+    "home": "Oregon State Beavers",
+    "away": "Lamar Cardinals",
+    "time": "Fri 8:30 PM CT",
+    "start": "2026-12-12T02:30Z",
     "book": "DraftKings",
-    "line": "CSU -1.5",
-    "home_line": -1.5,
-    "home_line_open": -1.5,
+    "line": "ORST -13.5",
+    "home_line": -13.5,
+    "home_line_open": -13.5,
     "spread_odds": [
-     -120,
-     -101
+     -108,
+     -111
     ],
-    "total": 149.5,
-    "total_open": 147.5,
-    "home_ml": -110,
-    "away_ml": -110,
+    "total": 165.5,
+    "total_open": 168.5,
+    "home_ml": null,
+    "away_ml": null,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 1.8,
-    "model_b": -4.0,
+    "model_a": 11.1,
+    "model_b": 4.9,
     "games_played": [
      10,
-     11
+     10
     ],
     "neutral": false,
     "records": [
-     "8-2",
-     "7-4"
+     "6-4",
+     "10-0"
     ],
-    "venue": "Moby Arena",
-    "tv": "CW",
+    "venue": "Gill Coliseum",
+    "tv": "YouTube",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Nasir Meyer"
+      "Jeremiah Jones",
+      "Niccolo Moretti",
+      "Quante Berry"
      ],
      [
-      "Carey Booth",
-      "Jase Butler"
+      "Daniel Freitag",
+      "Josiah Lake II",
+      "Xavion Staton"
      ]
     ],
     "goalies": [
@@ -585,35 +585,36 @@
      null
     ],
     "rest": [
-     6,
-     3
+     1,
+     6
     ],
     "form5": [
-     14.8,
-     1.6
+     9.6,
+     10.2
     ],
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
     "factors": [
-     "Rest: Cowboys 6 day(s), Rams 3 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +14.8 a game, theirs +1.6)"
+     "Rest: Cardinals 1 day(s), Beavers 6 day(s)",
+     "Indoors - weather does not matter"
     ],
     "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 149.2,
-    "gap_a": 0.3,
-    "gap_b": -5.5,
-    "gap_min": 5.5,
-    "pick": "Wyoming Cowboys +1.5",
-    "price": -120,
+    "total_model": 164.4,
+    "gap_a": -2.4,
+    "gap_b": -8.6,
+    "gap_min": 8.6,
+    "pick": "Lamar Cardinals +13.5",
+    "price": -108,
     "side": "away",
-    "fair_line": -1.1,
+    "fair_line": 8.0,
     "playable_to": null,
-    "sim_cover": 0.594,
+    "sim_cover": 0.691,
     "history": {
      "adj": 0.19,
      "key": "CBB spread dog",
@@ -630,10 +631,10 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 6.3,
+    "conf": 6.1,
     "components": {
-     "efficiency": 0.61,
-     "veto": 1.5,
+     "efficiency": 0.95,
+     "veto": 1.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
@@ -642,7 +643,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": -0.3
+    "total_gap": -1.1
    },
    {
     "id": "401909803",
@@ -662,8 +663,8 @@
     ],
     "total": 155.5,
     "total_open": 155.5,
-    "home_ml": 245,
-    "away_ml": -304,
+    "home_ml": 235,
+    "away_ml": -291,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -7.6,
@@ -759,6 +760,126 @@
     "total_gap": 1.3
    },
    {
+    "id": "401911710",
+    "sport": "CBB",
+    "game": "Tennessee State Tigers @ Western Illinois Leathernecks",
+    "home": "Western Illinois Leathernecks",
+    "away": "Tennessee State Tigers",
+    "time": "Fri 6:00 PM CT",
+    "start": "2026-12-12T00:00Z",
+    "book": "DraftKings",
+    "line": "TNST -11.5",
+    "home_line": 11.5,
+    "home_line_open": 11.5,
+    "spread_odds": [
+     -111,
+     -109
+    ],
+    "total": 145.5,
+    "total_open": 144.5,
+    "home_ml": 555,
+    "away_ml": -760,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -7.5,
+    "model_b": -2.1,
+    "games_played": [
+     9,
+     12
+    ],
+    "neutral": false,
+    "records": [
+     "5-4",
+     "3-9"
+    ],
+    "venue": "Western Hall",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Aaron Bradshaw",
+      "Ty-Laur Johnson"
+     ],
+     [
+      "Daivion Traylor",
+      "Makai Kvamme"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     3
+    ],
+    "form5": [
+     5.4,
+     0.4
+    ],
+    "decision": "CASH",
+    "reason": "Locked as a main at 00:06. Learned play: graded 6.0 (under the usual bar), but CBB conf 6-6.9 is 216-174 (+18.9 units) on the Board - 54.8% after the pull toward 50/50 vs 52.8% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Tigers 2 day(s), Leathernecks 3 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +0.4 a game, theirs +5.4)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 152.0,
+    "gap_a": 4.0,
+    "gap_b": 9.4,
+    "gap_min": 9.4,
+    "pick": "Western Illinois Leathernecks +12.5",
+    "price": -109,
+    "side": "home",
+    "fair_line": 4.8,
+    "playable_to": 12.0,
+    "sim_cover": 0.729,
+    "history": {
+     "adj": 0.18,
+     "key": "CBB spread dog",
+     "w": 293,
+     "l": 219,
+     "text": "Our record on CBB spread dog: 293-219 (last 60 days, recent counts more) -> +0.18 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 6.0,
+    "components": {
+     "efficiency": 0.55,
+     "veto": 1.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.18
+    },
+    "total_gap": 6.5,
+    "total_lean": "Over 145.5 (season scoring says 152.0) - WATCH only, totals have no past-games test yet",
+    "now_says": "WATCH Western Illinois Leathernecks +11.5 5.8",
+    "stake": 10,
+    "learned": true,
+    "locked": true
+   },
+   {
     "id": "401918963",
     "sport": "CBB",
     "game": "UNC Greensboro Spartans @ NC State Wolfpack",
@@ -767,12 +888,12 @@
     "time": "Fri 6:00 PM CT",
     "start": "2026-12-12T00:00Z",
     "book": "DraftKings",
-    "line": "NCSU -24.5",
-    "home_line": -24.5,
+    "line": "NCSU -23.5",
+    "home_line": -23.5,
     "home_line_open": -24.5,
     "spread_odds": [
-     -109,
-     -111
+     -104,
+     -116
     ],
     "total": 150.5,
     "total_open": 152.5,
@@ -826,24 +947,26 @@
     ],
     "factors": [
      "Rest: Spartans 6 day(s), Wolfpack 5 day(s)",
+     "Line moved 1 pts toward UNC Greensboro Spartans since open (-24.5 to -23.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
+     "Market moved away from this side since open",
      "Last 5 games point the other way (our side -7.2 a game, theirs +9.0)"
     ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 152.2,
-    "gap_a": -2.7,
-    "gap_b": -11.2,
-    "gap_min": 11.2,
-    "pick": "UNC Greensboro Spartans +24.5",
-    "price": -109,
+    "gap_a": -1.7,
+    "gap_b": -10.2,
+    "gap_min": 10.2,
+    "pick": "UNC Greensboro Spartans +23.5",
+    "price": -104,
     "side": "away",
     "fair_line": 17.6,
     "playable_to": null,
-    "sim_cover": 0.736,
+    "sim_cover": 0.705,
     "history": {
      "adj": 0.19,
      "key": "CBB spread dog",
@@ -860,14 +983,14 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 5.8,
+    "conf": 5.5,
     "components": {
      "efficiency": 1.0,
      "veto": 1.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 0.65,
+     "against": 0.3,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.19
@@ -875,171 +998,50 @@
     "total_gap": 1.7
    },
    {
-    "id": "401927355",
+    "id": "401924923",
     "sport": "CBB",
-    "game": "North Carolina Central Eagles @ Drake Bulldogs",
-    "home": "Drake Bulldogs",
-    "away": "North Carolina Central Eagles",
-    "time": "Fri 6:30 PM CT",
-    "start": "2026-12-12T00:30Z",
+    "game": "Wyoming Cowboys @ Colorado State Rams",
+    "home": "Colorado State Rams",
+    "away": "Wyoming Cowboys",
+    "time": "Fri 7:00 PM CT",
+    "start": "2026-12-12T01:00Z",
     "book": "DraftKings",
-    "line": "DRKE -17.5",
-    "home_line": -17.5,
-    "home_line_open": -18.5,
+    "line": "WYO -1.5",
+    "home_line": 1.5,
+    "home_line_open": -1.5,
     "spread_odds": [
-     -116,
-     -105
+     107,
+     -129
     ],
-    "total": 138.5,
-    "total_open": 137.5,
-    "home_ml": null,
-    "away_ml": null,
+    "total": 149.5,
+    "total_open": 147.5,
+    "home_ml": -110,
+    "away_ml": -109,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 13.2,
-    "model_b": 7.3,
-    "games_played": [
-     11,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "3-8",
-     "5-5"
-    ],
-    "venue": "Knapp Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Cristian Sanon",
-      "Darius Kane",
-      "Tyler Mason"
-     ],
-     [
-      "Dre Kindell",
-      "Jon Carroll"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     6
-    ],
-    "form5": [
-     2.8,
-     -6.4
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Eagles 4 day(s), Bulldogs 6 day(s)",
-     "Line moved 1 pts toward North Carolina Central Eagles since open (-18.5 to -17.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +2.8 a game, theirs -6.4)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 144.4,
-    "gap_a": -4.3,
-    "gap_b": -10.2,
-    "gap_min": 10.2,
-    "pick": "North Carolina Central Eagles +17.5",
-    "price": -116,
-    "side": "away",
-    "fair_line": 10.3,
-    "playable_to": null,
-    "sim_cover": 0.744,
-    "history": {
-     "adj": 0.19,
-     "key": "CBB spread dog",
-     "w": 294,
-     "l": 219,
-     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.8,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.19
-    },
-    "total_gap": 5.9
-   },
-   {
-    "id": "401925016",
-    "sport": "CBB",
-    "game": "Lamar Cardinals @ Oregon State Beavers",
-    "home": "Oregon State Beavers",
-    "away": "Lamar Cardinals",
-    "time": "Fri 8:30 PM CT",
-    "start": "2026-12-12T02:30Z",
-    "book": "DraftKings",
-    "line": "ORST -12.5",
-    "home_line": -12.5,
-    "home_line_open": -13.5,
-    "spread_odds": [
-     -107,
-     -113
-    ],
-    "total": 165.5,
-    "total_open": 168.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 11.1,
-    "model_b": 4.9,
+    "model_a": 1.8,
+    "model_b": -4.0,
     "games_played": [
      10,
-     10
+     11
     ],
     "neutral": false,
     "records": [
-     "6-4",
-     "10-0"
+     "8-2",
+     "7-4"
     ],
-    "venue": "Gill Coliseum",
-    "tv": "YouTube",
+    "venue": "Moby Arena",
+    "tv": "CW",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Jeremiah Jones",
-      "Niccolo Moretti",
-      "Quante Berry"
+      "Nasir Meyer"
      ],
      [
-      "Daniel Freitag",
-      "Josiah Lake II",
-      "Xavion Staton"
+      "Carey Booth",
+      "Jase Butler"
      ]
     ],
     "goalies": [
@@ -1047,39 +1049,38 @@
      null
     ],
     "rest": [
-     1,
-     6
+     6,
+     3
     ],
     "form5": [
-     9.6,
-     10.2
+     14.8,
+     1.6
     ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
     "factors": [
-     "Rest: Cardinals 1 day(s), Beavers 6 day(s)",
-     "Line moved 1 pts toward Lamar Cardinals since open (-13.5 to -12.5 home)",
-     "Indoors - weather does not matter"
+     "Rest: Cowboys 6 day(s), Rams 3 day(s)",
+     "Line moved 3 pts toward Wyoming Cowboys since open (-1.5 to +1.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
-     "Market moved away from this side since open"
+     "Last 5 games point the other way (our side +1.6 a game, theirs +14.8)"
     ],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 164.4,
-    "gap_a": -1.4,
-    "gap_b": -7.6,
-    "gap_min": 7.6,
-    "pick": "Lamar Cardinals +12.5",
-    "price": -107,
-    "side": "away",
-    "fair_line": 8.0,
+    "total_model": 149.2,
+    "gap_a": 3.3,
+    "gap_b": -2.5,
+    "gap_min": 3.3,
+    "pick": "Colorado State Rams +1.5",
+    "price": -129,
+    "side": "home",
+    "fair_line": 1.1,
     "playable_to": null,
-    "sim_cover": 0.658,
+    "sim_cover": 0.514,
     "history": {
      "adj": 0.19,
      "key": "CBB spread dog",
@@ -1094,13 +1095,13 @@
      "win": 0.515
     },
     "models_agree": false,
-    "one_model": true,
+    "one_model": false,
     "veto": false,
-    "conf": 5.7,
+    "conf": 5.2,
     "components": {
-     "efficiency": 0.84,
-     "veto": 1.0,
-     "models": 0.5,
+     "efficiency": 0.36,
+     "veto": 1.5,
+     "models": 0.0,
      "starters": 1.5,
      "coaching": 0.5,
      "against": 0.65,
@@ -1108,7 +1109,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": -1.1
+    "total_gap": -0.3
    },
    {
     "id": "401926231",
@@ -1226,6 +1227,122 @@
     "total_gap": 0.1
    },
    {
+    "id": "401912236",
+    "sport": "CBB",
+    "game": "Army Black Knights @ Columbia Lions",
+    "home": "Columbia Lions",
+    "away": "Army Black Knights",
+    "time": "Fri 6:00 PM CT",
+    "start": "2026-12-12T00:00Z",
+    "book": "DraftKings",
+    "line": "COLU -10.5",
+    "home_line": -10.5,
+    "home_line_open": -12.5,
+    "spread_odds": [
+     -114,
+     -106
+    ],
+    "total": 137.5,
+    "total_open": 136.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 11.1,
+    "model_b": 9.5,
+    "games_played": [
+     12,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "6-6",
+     "7-4"
+    ],
+    "venue": "Levien Gymnasium",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Dillon Watt",
+      "Ryan Curry",
+      "Tate Laczkowski"
+     ],
+     [
+      "Connor Igoe",
+      "Gerard O'Keefe"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     3
+    ],
+    "form5": [
+     8.4,
+     -1.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Knights 4 day(s), Lions 3 day(s)",
+     "Line moved 2 pts toward Army Black Knights since open (-12.5 to -10.5 home)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +8.4 a game, theirs -1.6)"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 142.6,
+    "gap_a": 0.6,
+    "gap_b": -1.0,
+    "gap_min": 1.0,
+    "pick": "Army Black Knights +10.5",
+    "price": -114,
+    "side": "away",
+    "fair_line": 10.3,
+    "playable_to": null,
+    "sim_cover": 0.508,
+    "history": {
+     "adj": 0.19,
+     "key": "CBB spread dog",
+     "w": 294,
+     "l": 219,
+     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.11,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.19
+    },
+    "total_gap": 5.1
+   },
+   {
     "id": "401927391",
     "sport": "CBB",
     "game": "Northern Iowa Panthers @ UC Irvine Anteaters",
@@ -1241,7 +1358,7 @@
      -114,
      -106
     ],
-    "total": 145.5,
+    "total": 146.5,
     "total_open": 145.5,
     "home_ml": -690,
     "away_ml": 515,
@@ -1337,7 +1454,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": 5.3
+    "total_gap": 4.3
    },
    {
     "id": "401925928",
@@ -1471,10 +1588,10 @@
      -108,
      -112
     ],
-    "total": 136.5,
+    "total": 135.5,
     "total_open": 137.5,
-    "home_ml": 123,
-    "away_ml": -149,
+    "home_ml": 117,
+    "away_ml": -142,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -2.3,
@@ -1568,7 +1685,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": 3.4
+    "total_gap": 4.4
    },
    {
     "id": "401911402",
@@ -1586,7 +1703,7 @@
      -105,
      -115
     ],
-    "total": 160.5,
+    "total": 161.5,
     "total_open": 159.5,
     "home_ml": -132,
     "away_ml": 109,
@@ -1682,123 +1799,7 @@
      "situational": 0.5,
      "our history": -0.24
     },
-    "total_gap": -0.3
-   },
-   {
-    "id": "401912236",
-    "sport": "CBB",
-    "game": "Army Black Knights @ Columbia Lions",
-    "home": "Columbia Lions",
-    "away": "Army Black Knights",
-    "time": "Fri 6:00 PM CT",
-    "start": "2026-12-12T00:00Z",
-    "book": "DraftKings",
-    "line": "COLU -9.5",
-    "home_line": -9.5,
-    "home_line_open": -12.5,
-    "spread_odds": [
-     -104,
-     -116
-    ],
-    "total": 137.5,
-    "total_open": 136.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 11.1,
-    "model_b": 9.5,
-    "games_played": [
-     12,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "6-6",
-     "7-4"
-    ],
-    "venue": "Levien Gymnasium",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Dillon Watt",
-      "Ryan Curry",
-      "Tate Laczkowski"
-     ],
-     [
-      "Connor Igoe",
-      "Gerard O'Keefe"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     8.4,
-     -1.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Knights 4 day(s), Lions 3 day(s)",
-     "Line moved 3 pts toward Army Black Knights since open (-12.5 to -9.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -1.6 a game, theirs +8.4)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 142.6,
-    "gap_a": 1.6,
-    "gap_b": -0.0,
-    "gap_min": 1.6,
-    "pick": "Columbia Lions -9.5",
-    "price": -116,
-    "side": "home",
-    "fair_line": -10.3,
-    "playable_to": null,
-    "sim_cover": 0.528,
-    "history": {
-     "adj": -0.24,
-     "key": "CBB spread fav",
-     "w": 29,
-     "l": 37,
-     "text": "Our record on CBB spread fav: 29-37 (last 60 days, recent counts more) -> -0.24 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.6,
-    "components": {
-     "efficiency": 0.17,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.24
-    },
-    "total_gap": 5.1
+    "total_gap": -1.3
    },
    {
     "id": "401927372",
