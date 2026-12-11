@@ -418,13 +418,13 @@
     "home_line": -14.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -107,
-     -113
+     -102,
+     -118
     ],
-    "total": 167.5,
+    "total": 168.5,
     "total_open": 168.5,
-    "home_ml": -1360,
-    "away_ml": 890,
+    "home_ml": -1260,
+    "away_ml": 840,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 11.4,
@@ -487,7 +487,7 @@
     "gap_b": -9.6,
     "gap_min": 9.6,
     "pick": "Lamar Cardinals +14.5",
-    "price": -107,
+    "price": -102,
     "side": "away",
     "fair_line": 8.2,
     "playable_to": null,
@@ -520,7 +520,7 @@
      "situational": 0.5,
      "our history": 0.19
     },
-    "total_gap": -3.1
+    "total_gap": -4.1
    },
    {
     "id": "401909803",
@@ -1223,6 +1223,121 @@
     "total_gap": 3.1
    },
    {
+    "id": "401906856",
+    "sport": "CBB",
+    "game": "Tennessee Volunteers @ Purdue Boilermakers",
+    "home": "Purdue Boilermakers",
+    "away": "Tennessee Volunteers",
+    "time": "Fri 7:00 PM CT",
+    "start": "2026-12-12T01:00Z",
+    "book": "DraftKings",
+    "line": "TENN -3.5",
+    "home_line": 3.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     100,
+     -120
+    ],
+    "total": 137.5,
+    "total_open": 137.5,
+    "home_ml": 140,
+    "away_ml": -169,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -2.4,
+    "model_b": -2.4,
+    "games_played": [
+     10,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "8-2",
+     "5-6"
+    ],
+    "venue": "Mackey Arena",
+    "tv": "Fox",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "DeWayne Brown II",
+      "Terrence Hill Jr."
+     ],
+     [
+      "Antione West Jr",
+      "Daniel Jacobsen"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     5,
+     3
+    ],
+    "form5": [
+     2.0,
+     -8.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Volunteers 5 day(s), Boilermakers 3 day(s)",
+     "Line moved 2 pts toward Tennessee Volunteers since open (+1.5 to +3.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -8.0 a game, theirs +2.0)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 139.9,
+    "gap_a": 1.1,
+    "gap_b": 1.1,
+    "gap_min": 1.1,
+    "pick": "Purdue Boilermakers +3.5",
+    "price": -120,
+    "side": "home",
+    "fair_line": 2.4,
+    "playable_to": null,
+    "sim_cover": 0.541,
+    "history": {
+     "adj": 0.19,
+     "key": "CBB spread dog",
+     "w": 294,
+     "l": 219,
+     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.0,
+    "components": {
+     "efficiency": 0.13,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.19
+    },
+    "total_gap": 2.4
+   },
+   {
     "id": "401927391",
     "sport": "CBB",
     "game": "Northern Iowa Panthers @ UC Irvine Anteaters",
@@ -1354,8 +1469,8 @@
     ],
     "total": 145.5,
     "total_open": 146.5,
-    "home_ml": -414,
-    "away_ml": 325,
+    "home_ml": -439,
+    "away_ml": 344,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 8.3,
@@ -1451,121 +1566,6 @@
      "our history": 0.19
     },
     "total_gap": 3.1
-   },
-   {
-    "id": "401906856",
-    "sport": "CBB",
-    "game": "Tennessee Volunteers @ Purdue Boilermakers",
-    "home": "Purdue Boilermakers",
-    "away": "Tennessee Volunteers",
-    "time": "Fri 7:00 PM CT",
-    "start": "2026-12-12T01:00Z",
-    "book": "DraftKings",
-    "line": "TENN -2.5",
-    "home_line": 2.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 137.5,
-    "total_open": 137.5,
-    "home_ml": 133,
-    "away_ml": -161,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -2.4,
-    "model_b": -2.4,
-    "games_played": [
-     10,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "8-2",
-     "5-6"
-    ],
-    "venue": "Mackey Arena",
-    "tv": "Fox",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "DeWayne Brown II",
-      "Terrence Hill Jr."
-     ],
-     [
-      "Antione West Jr",
-      "Daniel Jacobsen"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     3
-    ],
-    "form5": [
-     2.0,
-     -8.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Volunteers 5 day(s), Boilermakers 3 day(s)",
-     "Line moved 1 pts toward Tennessee Volunteers since open (+1.5 to +2.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -8.0 a game, theirs +2.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 139.9,
-    "gap_a": 0.1,
-    "gap_b": 0.1,
-    "gap_min": 0.1,
-    "pick": "Purdue Boilermakers +2.5",
-    "price": -105,
-    "side": "home",
-    "fair_line": 2.4,
-    "playable_to": null,
-    "sim_cover": 0.504,
-    "history": {
-     "adj": 0.19,
-     "key": "CBB spread dog",
-     "w": 294,
-     "l": 219,
-     "text": "Our record on CBB spread dog: 294-219 (last 60 days, recent counts more) -> +0.19 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.02,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.19
-    },
-    "total_gap": 2.4
    },
    {
     "id": "401911402",
