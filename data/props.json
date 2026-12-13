@@ -34232,7 +34232,7 @@
    "our history": 0.08
   },
   "logged_at": "12/12 12:11 AM",
-  "close_line": 36.5,
+  "close_line": 35.5,
   "result": null,
   "actual": null,
   "placed": false,
@@ -35067,11 +35067,12 @@
   },
   "logged_at": "12/12 11:13 AM",
   "close_line": 10.5,
-  "result": null,
-  "actual": null,
+  "result": "Lost",
+  "actual": 17.0,
   "placed": false,
   "source": "Underdog board",
-  "odds": "-112"
+  "odds": "-112",
+  "clv": 0.0
  },
  {
   "id": "2026-12-13|4430737|rushing_yds",
@@ -36688,5 +36689,52 @@
   "placed": false,
   "source": "Underdog board",
   "odds": "-113"
+ },
+ {
+  "id": "2026-12-13|4429096|receiving_rec",
+  "date": "2026-12-13",
+  "sport": "NFL",
+  "player": "Blake Corum",
+  "team": "Los Angeles Rams",
+  "opp": "San Francisco 49ers",
+  "game": "Los Angeles Rams @ San Francisco 49ers",
+  "event_id": "401873120",
+  "espn_id": "4429096",
+  "stat": "receiving_rec",
+  "label": "Receptions",
+  "side": "lower",
+  "line": 2.5,
+  "pick": "Blake Corum Lower 2.5 Receptions",
+  "proj": 1.4,
+  "p": 0.531,
+  "mkt": 0.494,
+  "edge": 3.7,
+  "conf": 7.3,
+  "call": "LEAN",
+  "start": "2026-12-13T21:25:00Z",
+  "time": "Sun 3:25 PM CT",
+  "playable_to": 1.5,
+  "bk": 0.503,
+  "bk_books": [
+   "Pinnacle"
+  ],
+  "components": {
+   "data": 2.0,
+   "hit rates": 1.5,
+   "vs Underdog": 0.5,
+   "role": 0.0,
+   "availability": 1.0,
+   "matchup": 1.0,
+   "sample": 1.0,
+   "test record": 0.5,
+   "our history": 0.05
+  },
+  "logged_at": "12/12 07:49 PM",
+  "close_line": 2.5,
+  "result": null,
+  "actual": null,
+  "placed": false,
+  "source": "Underdog board",
+  "odds": "-108"
  }
 ]
