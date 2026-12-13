@@ -49,20 +49,20 @@
    "status": "proven winner"
   },
   "CBB dog 10-20": {
-   "w": 96,
+   "w": 97,
    "l": 91,
-   "units": -4.92,
+   "units": -4.02,
    "be": 0.5271,
-   "shrunk": 0.5105,
+   "shrunk": 0.5126,
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
-   "w": 92,
+   "w": 93,
    "l": 75,
-   "units": 8.25,
+   "units": 9.15,
    "be": 0.5254,
-   "shrunk": 0.5392,
-   "status": "learning"
+   "shrunk": 0.5413,
+   "status": "proven winner"
   },
   "NHL ML fav": {
    "w": 80,
@@ -146,11 +146,11 @@
   },
   "NBA dog under 10": {
    "w": 23,
-   "l": 23,
-   "units": -2.2,
-   "be": 0.5263,
-   "shrunk": 0.5,
-   "status": "learning"
+   "l": 24,
+   "units": -3.2,
+   "be": 0.5262,
+   "shrunk": 0.4948,
+   "status": "proven loser"
   },
   "CFB conf 7-7.9": {
    "w": 6,
@@ -234,10 +234,10 @@
   },
   "NBA conf 5.5-5.9": {
    "w": 18,
-   "l": 16,
-   "units": 0.36,
-   "be": 0.5223,
-   "shrunk": 0.5119,
+   "l": 17,
+   "units": -0.64,
+   "be": 0.5224,
+   "shrunk": 0.5059,
    "status": "learning"
   },
   "CFB conf 8+": {
@@ -667,6 +667,20 @@
    "from": "proven winner",
    "to": "learning",
    "text": "CBB conf 5.5-5.9: 92-75 (55%, +8.2 units). Counted as 53.9% after the pull toward 50/50; break-even 52.5%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-12-13",
+   "what": "CBB conf 5.5-5.9",
+   "from": "learning",
+   "to": "proven winner",
+   "text": "CBB conf 5.5-5.9: 93-75 (55%, +9.2 units). Counted as 54.1% after the pull toward 50/50; break-even 52.5%. Now proven winner - lower-graded picks of this kind can be played at $10."
+  },
+  {
+   "date": "2026-12-13",
+   "what": "NBA dog under 10",
+   "from": "learning",
+   "to": "proven loser",
+   "text": "NBA dog under 10: 23-24 (49%, -3.2 units). Counted as 49.5% after the pull toward 50/50; break-even 52.6%. Now proven loser - cash picks of this kind drop to $10."
   }
  ],
  "learned": {
@@ -1725,5 +1739,5 @@
    "strong": false
   }
  },
- "updated": "12/13 05:28 PM"
+ "updated": "12/13 05:53 PM"
 }
