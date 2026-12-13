@@ -10,7 +10,7 @@
     "away": "Los Angeles Chargers",
     "time": "Sun 3:05 PM CT",
     "start": "2026-12-13T21:05Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "LV -3",
     "home_line": -3.0,
     "home_line_open": 5.5,
@@ -165,18 +165,18 @@
     "away": "Tennessee Titans",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DET -9.5",
     "home_line": -9.5,
     "home_line_open": -7.5,
     "spread_odds": [
-     -106,
-     -114
+     -102,
+     -118
     ],
     "total": 53.5,
     "total_open": 47.5,
-    "home_ml": -535,
-    "away_ml": 406,
+    "home_ml": -532,
+    "away_ml": 404,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 11.8,
@@ -195,18 +195,23 @@
     "indoor": true,
     "inj_home": [
      {
+      "player": "Seth McLaughlin",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
       "player": "Ennis Rakestraw Jr.",
       "pos": "CB",
       "status": "Out"
      },
      {
-      "player": "Tyler Lacy",
-      "pos": "DT",
+      "player": "DeAndre Carter",
+      "pos": "WR",
       "status": "Out"
      },
      {
-      "player": "Seth McLaughlin",
-      "pos": "C",
+      "player": "Tyler Lacy",
+      "pos": "DT",
       "status": "Out"
      },
      {
@@ -217,11 +222,6 @@
      {
       "player": "Jahmyr Gibbs",
       "pos": "RB",
-      "status": "Out"
-     },
-     {
-      "player": "DeAndre Carter",
-      "pos": "WR",
       "status": "Out"
      }
     ],
@@ -306,7 +306,7 @@
     "gap_b": 3.1,
     "gap_min": 3.1,
     "pick": "Detroit Lions -9.5",
-    "price": -114,
+    "price": -118,
     "side": "home",
     "fair_line": -12.2,
     "playable_to": null,
@@ -342,169 +342,6 @@
     "total_gap": -3.3
    },
    {
-    "id": "401873120",
-    "sport": "NFL",
-    "game": "Los Angeles Rams @ San Francisco 49ers",
-    "home": "San Francisco 49ers",
-    "away": "Los Angeles Rams",
-    "time": "Sun 3:25 PM CT",
-    "start": "2026-12-13T21:25Z",
-    "book": "DraftKings",
-    "line": "SF -5.5",
-    "home_line": -5.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -117,
-     -103
-    ],
-    "total": 46.5,
-    "total_open": 49.5,
-    "home_ml": -235,
-    "away_ml": 195,
-    "model_a_name": "FPI",
-    "model_b_name": "Ratings",
-    "model_a": 4.8,
-    "model_b": 5.4,
-    "games_played": [
-     12,
-     12
-    ],
-    "neutral": false,
-    "records": [
-     "7-5",
-     "11-1"
-    ],
-    "venue": "Levi's Stadium",
-    "tv": "Fox",
-    "indoor": false,
-    "inj_home": [
-     {
-      "player": "Deebo Samuel Sr.",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "player": "Mike Evans",
-      "pos": "WR",
-      "status": "Questionable"
-     },
-     {
-      "player": "Dominick Puni",
-      "pos": "G",
-      "status": "Questionable"
-     },
-     {
-      "player": "Upton Stout",
-      "pos": "CB",
-      "status": "Questionable"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Myles Garrett",
-      "pos": "DE",
-      "status": "Questionable"
-     },
-     {
-      "player": "Omar Speights",
-      "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "player": "Josh Wallace",
-      "pos": "CB",
-      "status": "Doubtful"
-     }
-    ],
-    "stars": [
-     [
-      "Blake Corum",
-      "Matthew Stafford",
-      "Tyler Higbee"
-     ],
-     [
-      "Brock Purdy",
-      "Christian McCaffrey",
-      "George Kittle"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     10,
-     7
-    ],
-    "form5": [
-     11.2,
-     13.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Rams 10 day(s), 49ers 7 day(s)",
-     "Line moved 7 pts toward San Francisco 49ers since open (+1.5 to -5.5 home)",
-     "Kickoff forecast: wind 6 mph (gusts 9), 58F, rain chance 0%",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Either starting QB is ruled out or downgraded"
-    ],
-    "wind": {
-     "wind": 6.2,
-     "gust": 8.7,
-     "rain": 0,
-     "temp": 58.2,
-     "src": "Open-Meteo"
-    },
-    "weather": {
-     "text": "Mostly sunny",
-     "temp": 57
-    },
-    "total_model": 46.5,
-    "gap_a": -0.7,
-    "gap_b": -0.1,
-    "gap_min": 0.7,
-    "pick": "Los Angeles Rams +5.5",
-    "price": -117,
-    "side": "away",
-    "fair_line": 5.1,
-    "playable_to": null,
-    "sim_cover": 0.513,
-    "history": {
-     "adj": -0.16,
-     "key": "NFL spread dog",
-     "w": 6,
-     "l": 10,
-     "text": "Our record on NFL spread dog: 6-10 (last 60 days, recent counts more) -> -0.16 to confidence"
-    },
-    "test_record": {
-     "w": 66,
-     "l": 74,
-     "n": 140,
-     "win": 0.471
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.12,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.16
-    },
-    "total_gap": 0.0
-   },
-   {
     "id": "401873121",
     "sport": "NFL",
     "game": "New York Giants @ Seattle Seahawks",
@@ -512,7 +349,7 @@
     "away": "New York Giants",
     "time": "Sun 3:25 PM CT",
     "start": "2026-12-13T21:25Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "SEA -9.5",
     "home_line": -9.5,
     "home_line_open": -7.5,
@@ -522,7 +359,7 @@
     ],
     "total": 39.5,
     "total_open": 45.5,
-    "home_ml": -458,
+    "home_ml": -459,
     "away_ml": 356,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
@@ -604,7 +441,7 @@
     "factors": [
      "Rest: Giants 7 day(s), Seahawks 6 day(s)",
      "Line moved 2 pts toward Seattle Seahawks since open (-7.5 to -9.5 home)",
-     "Kickoff forecast: wind 6 mph (gusts 16), 47F, rain chance 35%",
+     "Kickoff forecast: wind 6 mph (gusts 14), 45F, rain chance 35%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
@@ -614,10 +451,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 6.5,
-     "gust": 15.9,
+     "wind": 6.1,
+     "gust": 14.5,
      "rain": 35,
-     "temp": 46.9,
+     "temp": 45.3,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -673,7 +510,7 @@
     "away": "Tampa Bay Buccaneers",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "BAL -2.5",
     "home_line": -2.5,
     "home_line_open": -6.0,
@@ -683,8 +520,8 @@
     ],
     "total": 43.5,
     "total_open": 48.5,
-    "home_ml": -135,
-    "away_ml": 114,
+    "home_ml": -131,
+    "away_ml": 111,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -4.9,
@@ -798,7 +635,7 @@
     "factors": [
      "Rest: Buccaneers 7 day(s), Ravens 14 day(s)",
      "Line moved 3.5 pts toward Tampa Bay Buccaneers since open (-6 to -2.5 home)",
-     "Kickoff forecast: wind 11 mph (gusts 16), 56F, rain chance 1%",
+     "Kickoff forecast: wind 12 mph (gusts 18), 56F, rain chance 1%",
      "Last 5 games agree (our side -1.4 a game, theirs -11.4)"
     ],
     "against": [
@@ -809,15 +646,15 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 10.6,
-     "gust": 16.1,
+     "wind": 11.7,
+     "gust": 17.7,
      "rain": 1,
-     "temp": 55.7,
+     "temp": 56.0,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Partly sunny",
-     "temp": 53
+     "text": "2",
+     "temp": 55
     },
     "total_model": 46.1,
     "veto_sides": [
@@ -863,6 +700,170 @@
     "total_gap": 2.6
    },
    {
+    "id": "401873120",
+    "sport": "NFL",
+    "game": "Los Angeles Rams @ San Francisco 49ers",
+    "home": "San Francisco 49ers",
+    "away": "Los Angeles Rams",
+    "time": "Sun 3:25 PM CT",
+    "start": "2026-12-13T21:25Z",
+    "book": "Draft Kings",
+    "line": "SF -4.5",
+    "home_line": -4.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     -106,
+     -113
+    ],
+    "total": 46.5,
+    "total_open": 49.5,
+    "home_ml": -232,
+    "away_ml": 192,
+    "model_a_name": "FPI",
+    "model_b_name": "Ratings",
+    "model_a": 4.8,
+    "model_b": 5.4,
+    "games_played": [
+     12,
+     12
+    ],
+    "neutral": false,
+    "records": [
+     "7-5",
+     "11-1"
+    ],
+    "venue": "Levi's Stadium",
+    "tv": "Fox",
+    "indoor": false,
+    "inj_home": [
+     {
+      "player": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "player": "Mike Evans",
+      "pos": "WR",
+      "status": "Questionable"
+     },
+     {
+      "player": "Dominick Puni",
+      "pos": "G",
+      "status": "Questionable"
+     },
+     {
+      "player": "Upton Stout",
+      "pos": "CB",
+      "status": "Questionable"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Myles Garrett",
+      "pos": "DE",
+      "status": "Questionable"
+     },
+     {
+      "player": "Omar Speights",
+      "pos": "LB",
+      "status": "Out"
+     },
+     {
+      "player": "Josh Wallace",
+      "pos": "CB",
+      "status": "Doubtful"
+     }
+    ],
+    "stars": [
+     [
+      "Blake Corum",
+      "Matthew Stafford",
+      "Tyler Higbee"
+     ],
+     [
+      "Brock Purdy",
+      "Christian McCaffrey",
+      "George Kittle"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     10,
+     7
+    ],
+    "form5": [
+     11.2,
+     13.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Rams 10 day(s), 49ers 7 day(s)",
+     "Line moved 6 pts toward San Francisco 49ers since open (+1.5 to -4.5 home)",
+     "Kickoff forecast: wind 8 mph (gusts 13), 58F, rain chance 0%"
+    ],
+    "against": [
+     "Market moved away from this side since open"
+    ],
+    "invalidation": [
+     "Either starting QB is ruled out or downgraded"
+    ],
+    "wind": {
+     "wind": 8.3,
+     "gust": 13.4,
+     "rain": 0,
+     "temp": 58.4,
+     "src": "Open-Meteo"
+    },
+    "weather": {
+     "text": "Mostly sunny",
+     "temp": 57
+    },
+    "total_model": 46.5,
+    "gap_a": 0.3,
+    "gap_b": 0.9,
+    "gap_min": 0.9,
+    "pick": "San Francisco 49ers -4.5",
+    "price": -113,
+    "side": "home",
+    "fair_line": -5.1,
+    "playable_to": null,
+    "sim_cover": 0.518,
+    "history": {
+     "adj": -0.27,
+     "key": "spread fav",
+     "w": 93,
+     "l": 117,
+     "text": "Our record on spread fav: 93-117 (last 60 days, recent counts more) -> -0.27 to confidence"
+    },
+    "test_record": {
+     "w": 66,
+     "l": 74,
+     "n": 140,
+     "win": 0.471
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.5,
+    "components": {
+     "efficiency": 0.15,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.27
+    },
+    "total_gap": 0.0
+   },
+   {
     "id": "401873122",
     "sport": "NFL",
     "game": "Buffalo Bills @ Green Bay Packers",
@@ -870,7 +871,7 @@
     "away": "Buffalo Bills",
     "time": "Sun 7:20 PM CT",
     "start": "2026-12-14T01:20Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "BUF -2.5",
     "home_line": 2.5,
     "home_line_open": -1.5,
@@ -967,7 +968,7 @@
     "factors": [
      "Rest: Bills 7 day(s), Packers 7 day(s)",
      "Line moved 4 pts toward Buffalo Bills since open (-1.5 to +2.5 home)",
-     "Kickoff forecast: wind 6 mph (gusts 13), 27F, rain chance 0%",
+     "Kickoff forecast: wind 6 mph (gusts 15), 27F, rain chance 0%",
      "Last 5 games agree (our side +10.8 a game, theirs +1.2)"
     ],
     "against": [
@@ -977,10 +978,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 5.6,
-     "gust": 13.2,
+     "wind": 5.7,
+     "gust": 14.8,
      "rain": 0,
-     "temp": 26.6,
+     "temp": 26.8,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -1036,7 +1037,7 @@
     "away": "Chicago Bears",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CHI -16.5",
     "home_line": 16.5,
     "home_line_open": 5.5,
@@ -1047,7 +1048,7 @@
     "total": 39.5,
     "total_open": 46.5,
     "home_ml": 900,
-    "away_ml": -1580,
+    "away_ml": -1600,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -16.1,
@@ -1065,6 +1066,11 @@
     "tv": "CBS",
     "indoor": false,
     "inj_home": [
+     {
+      "player": "Austin Jackson",
+      "pos": "OT",
+      "status": "Out"
+     },
      {
       "player": "Ollie Gordon II",
       "pos": "RB",
@@ -1084,22 +1090,17 @@
       "player": "Christian Haynes",
       "pos": "G",
       "status": "Out"
-     },
-     {
-      "player": "Austin Jackson",
-      "pos": "OT",
-      "status": "Out"
      }
     ],
     "inj_away": [
      {
-      "player": "D'Andre Swift",
-      "pos": "RB",
+      "player": "Case Keenum",
+      "pos": "QB",
       "status": "Out"
      },
      {
-      "player": "Case Keenum",
-      "pos": "QB",
+      "player": "D'Andre Swift",
+      "pos": "RB",
       "status": "Out"
      },
      {
@@ -1151,7 +1152,7 @@
     "factors": [
      "Rest: Bears 7 day(s), Dolphins 7 day(s)",
      "Line moved 11 pts toward Chicago Bears since open (+5.5 to +16.5 home)",
-     "Kickoff forecast: wind 16 mph (gusts 26), 81F, rain chance 4%",
+     "Kickoff forecast: wind 16 mph (gusts 26), 80F, rain chance 4%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
@@ -1161,15 +1162,15 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 16.4,
-     "gust": 26.4,
+     "wind": 15.7,
+     "gust": 26.2,
      "rain": 4,
-     "temp": 80.8,
+     "temp": 79.8,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Thunderstorms",
-     "temp": 81
+     "text": "7",
+     "temp": 79
     },
     "total_model": 44.2,
     "veto_sides": [
@@ -1223,7 +1224,7 @@
     "away": "Denver Broncos",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DEN -3",
     "home_line": 3.0,
     "home_line_open": 5.5,
@@ -1234,7 +1235,7 @@
     "total": 43.5,
     "total_open": 40.5,
     "home_ml": 156,
-    "away_ml": -186,
+    "away_ml": -185,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -5.0,
@@ -1285,6 +1286,11 @@
     ],
     "inj_away": [
      {
+      "player": "Sam Ehlinger",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "player": "Tyler Onyedim",
       "pos": "DT",
       "status": "Out"
@@ -1292,11 +1298,6 @@
      {
       "player": "Kage Casey",
       "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "player": "Sam Ehlinger",
-      "pos": "QB",
       "status": "Out"
      },
      {
@@ -1342,7 +1343,7 @@
     "factors": [
      "Rest: Broncos 7 day(s), Jets 14 day(s)",
      "Line moved 2.5 pts toward New York Jets since open (+5.5 to +3 home)",
-     "Kickoff forecast: wind 10 mph (gusts 20), 53F, rain chance 1%",
+     "Kickoff forecast: wind 10 mph (gusts 19), 54F, rain chance 1%",
      "Market moved toward this side since open (we get a worse number than early bettors)",
      "Last 5 games agree (our side +5.8 a game, theirs -6.6)"
     ],
@@ -1351,14 +1352,14 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 9.6,
-     "gust": 19.7,
+     "wind": 10.1,
+     "gust": 19.0,
      "rain": 1,
-     "temp": 53.0,
+     "temp": 53.6,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Mostly sunny",
+     "text": "1",
      "temp": 54
     },
     "total_model": 44.3,
@@ -1405,202 +1406,6 @@
     "total_gap": 0.8
    },
    {
-    "id": "401873119",
-    "sport": "NFL",
-    "game": "Kansas City Chiefs @ Cincinnati Bengals",
-    "home": "Cincinnati Bengals",
-    "away": "Kansas City Chiefs",
-    "time": "Sun 12:00 PM CT",
-    "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
-    "line": "KC -2.5",
-    "home_line": 2.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -107,
-     -112
-    ],
-    "total": 49.5,
-    "total_open": 48.5,
-    "home_ml": 111,
-    "away_ml": -131,
-    "model_a_name": "FPI",
-    "model_b_name": "Ratings",
-    "model_a": -0.8,
-    "model_b": -0.7,
-    "games_played": [
-     12,
-     12
-    ],
-    "neutral": false,
-    "records": [
-     "9-3",
-     "8-4"
-    ],
-    "venue": "Paycor Stadium",
-    "tv": "Fox",
-    "indoor": false,
-    "inj_home": [
-     {
-      "player": "Mitchell Tinsley",
-      "pos": "WR",
-      "status": "Out"
-     },
-     {
-      "player": "Landon Robinson",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "player": "Connor Lew",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Brian Parker II",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "player": "Jalen Davis",
-      "pos": "CB",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Harrison Butker",
-      "pos": "PK",
-      "status": "Out"
-     },
-     {
-      "player": "Diego Pounds",
-      "pos": "OT",
-      "status": "Out"
-     },
-     {
-      "player": "Tyreke Smith",
-      "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "player": "Omarr Norman-Lott",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "player": "Garrett Nussmeier",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "player": "Bryson Eason",
-      "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "player": "Kahlil Benson",
-      "pos": "OT",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Kenneth Walker III",
-      "Patrick Mahomes",
-      "Travis Kelce"
-     ],
-     [
-      "Chase Brown",
-      "Ja'Marr Chase",
-      "Joe Burrow"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     10,
-     7
-    ],
-    "form5": [
-     15.2,
-     5.6
-    ],
-    "decision": "PASS",
-    "reason": "Veto: QB Garrett Nussmeier (Kansas City Chiefs) Out - QB rule: no bet on this game until settled",
-    "flags": [
-     "QB Garrett Nussmeier (Kansas City Chiefs) Out - QB rule: no bet on this game until settled"
-    ],
-    "factors": [
-     "Rest: Chiefs 10 day(s), Bengals 7 day(s)",
-     "Line moved 4 pts toward Kansas City Chiefs since open (-1.5 to +2.5 home)",
-     "Kickoff forecast: wind 3 mph (gusts 14), 47F, rain chance 35%",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +5.6 a game, theirs +15.2)"
-    ],
-    "invalidation": [
-     "Either starting QB is ruled out or downgraded"
-    ],
-    "wind": {
-     "wind": 3.4,
-     "gust": 13.9,
-     "rain": 35,
-     "temp": 46.6,
-     "src": "Open-Meteo"
-    },
-    "weather": {
-     "text": "Showers",
-     "temp": 50
-    },
-    "total_model": 44.2,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": 1.7,
-    "gap_b": 1.8,
-    "gap_min": 1.8,
-    "pick": "Cincinnati Bengals +2.5",
-    "price": -112,
-    "side": "home",
-    "fair_line": 0.7,
-    "playable_to": null,
-    "sim_cover": 0.555,
-    "history": {
-     "adj": -0.16,
-     "key": "NFL spread dog",
-     "w": 6,
-     "l": 10,
-     "text": "Our record on NFL spread dog: 6-10 (last 60 days, recent counts more) -> -0.16 to confidence"
-    },
-    "test_record": {
-     "w": 66,
-     "l": 74,
-     "n": 140,
-     "win": 0.471
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": true,
-    "conf": 2.5,
-    "components": {
-     "efficiency": 0.31,
-     "veto": 0.0,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.16
-    },
-    "total_gap": -5.3,
-    "total_lean": "Under 49.5 (season scoring says 44.2) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401873113",
     "sport": "NFL",
     "game": "Houston Texans @ Washington Commanders",
@@ -1608,18 +1413,18 @@
     "away": "Houston Texans",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "HOU -3",
     "home_line": 3.0,
     "home_line_open": 2.5,
     "spread_odds": [
-     -111,
-     -108
+     -105,
+     -115
     ],
     "total": 44.5,
     "total_open": 44.5,
-    "home_ml": 137,
-    "away_ml": -163,
+    "home_ml": 127,
+    "away_ml": -150,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -2.9,
@@ -1741,7 +1546,7 @@
     "factors": [
      "Rest: Texans 7 day(s), Commanders 7 day(s)",
      "Line moved 0.5 pts toward Houston Texans since open (+2.5 to +3 home)",
-     "Kickoff forecast: wind 11 mph (gusts 24), 55F, rain chance 1%",
+     "Kickoff forecast: wind 11 mph (gusts 22), 55F, rain chance 1%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
@@ -1751,15 +1556,15 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 10.7,
-     "gust": 23.5,
+     "wind": 10.8,
+     "gust": 21.5,
      "rain": 1,
-     "temp": 55.3,
+     "temp": 54.8,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Intermittent clouds",
-     "temp": 55
+     "text": "2",
+     "temp": 54
     },
     "total_model": 46.0,
     "veto_sides": [
@@ -1769,7 +1574,7 @@
     "gap_b": 1.5,
     "gap_min": 1.5,
     "pick": "Washington Commanders +3",
-    "price": -108,
+    "price": -115,
     "side": "home",
     "fair_line": 2.2,
     "playable_to": null,
@@ -1805,6 +1610,202 @@
     "total_gap": 1.5
    },
    {
+    "id": "401873119",
+    "sport": "NFL",
+    "game": "Kansas City Chiefs @ Cincinnati Bengals",
+    "home": "Cincinnati Bengals",
+    "away": "Kansas City Chiefs",
+    "time": "Sun 12:00 PM CT",
+    "start": "2026-12-13T18:00Z",
+    "book": "Draft Kings",
+    "line": "KC -1.5",
+    "home_line": 1.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     -115,
+     -104
+    ],
+    "total": 49.5,
+    "total_open": 48.5,
+    "home_ml": 109,
+    "away_ml": -128,
+    "model_a_name": "FPI",
+    "model_b_name": "Ratings",
+    "model_a": -0.8,
+    "model_b": -0.7,
+    "games_played": [
+     12,
+     12
+    ],
+    "neutral": false,
+    "records": [
+     "9-3",
+     "8-4"
+    ],
+    "venue": "Paycor Stadium",
+    "tv": "Fox",
+    "indoor": false,
+    "inj_home": [
+     {
+      "player": "Mitchell Tinsley",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
+      "player": "Landon Robinson",
+      "pos": "DT",
+      "status": "Out"
+     },
+     {
+      "player": "Connor Lew",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Brian Parker II",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "player": "Jalen Davis",
+      "pos": "CB",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Kahlil Benson",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "player": "Garrett Nussmeier",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "player": "Harrison Butker",
+      "pos": "PK",
+      "status": "Out"
+     },
+     {
+      "player": "Diego Pounds",
+      "pos": "OT",
+      "status": "Out"
+     },
+     {
+      "player": "Tyreke Smith",
+      "pos": "DE",
+      "status": "Out"
+     },
+     {
+      "player": "Omarr Norman-Lott",
+      "pos": "DT",
+      "status": "Out"
+     },
+     {
+      "player": "Bryson Eason",
+      "pos": "DT",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Kenneth Walker III",
+      "Patrick Mahomes",
+      "Travis Kelce"
+     ],
+     [
+      "Chase Brown",
+      "Ja'Marr Chase",
+      "Joe Burrow"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     10,
+     7
+    ],
+    "form5": [
+     15.2,
+     5.6
+    ],
+    "decision": "PASS",
+    "reason": "Veto: QB Garrett Nussmeier (Kansas City Chiefs) Out - QB rule: no bet on this game until settled",
+    "flags": [
+     "QB Garrett Nussmeier (Kansas City Chiefs) Out - QB rule: no bet on this game until settled"
+    ],
+    "factors": [
+     "Rest: Chiefs 10 day(s), Bengals 7 day(s)",
+     "Line moved 3 pts toward Kansas City Chiefs since open (-1.5 to +1.5 home)",
+     "Kickoff forecast: wind 4 mph (gusts 9), 46F, rain chance 35%",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +5.6 a game, theirs +15.2)"
+    ],
+    "invalidation": [
+     "Either starting QB is ruled out or downgraded"
+    ],
+    "wind": {
+     "wind": 3.6,
+     "gust": 9.4,
+     "rain": 35,
+     "temp": 46.5,
+     "src": "Open-Meteo"
+    },
+    "weather": {
+     "text": "7",
+     "temp": 46
+    },
+    "total_model": 44.2,
+    "veto_sides": [
+     "game"
+    ],
+    "gap_a": 0.7,
+    "gap_b": 0.8,
+    "gap_min": 0.8,
+    "pick": "Cincinnati Bengals +1.5",
+    "price": -104,
+    "side": "home",
+    "fair_line": 0.7,
+    "playable_to": null,
+    "sim_cover": 0.524,
+    "history": {
+     "adj": -0.16,
+     "key": "NFL spread dog",
+     "w": 6,
+     "l": 10,
+     "text": "Our record on NFL spread dog: 6-10 (last 60 days, recent counts more) -> -0.16 to confidence"
+    },
+    "test_record": {
+     "w": 66,
+     "l": 74,
+     "n": 140,
+     "win": 0.471
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": true,
+    "conf": 2.4,
+    "components": {
+     "efficiency": 0.14,
+     "veto": 0.0,
+     "models": 0.0,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.16
+    },
+    "total_gap": -5.3,
+    "total_lean": "Under 49.5 (season scoring says 44.2) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401873114",
     "sport": "NFL",
     "game": "Indianapolis Colts @ Philadelphia Eagles",
@@ -1812,7 +1813,7 @@
     "away": "Indianapolis Colts",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "PHI -3",
     "home_line": -3.0,
     "home_line_open": -5.5,
@@ -1874,6 +1875,11 @@
     ],
     "inj_away": [
      {
+      "player": "Shane Buechele",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "player": "Arden Key",
       "pos": "DE",
       "status": "Out"
@@ -1896,11 +1902,6 @@
      {
       "player": "Kapena Gushiken",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "player": "Shane Buechele",
-      "pos": "QB",
       "status": "Out"
      },
      {
@@ -1941,7 +1942,7 @@
     "factors": [
      "Rest: Colts 14 day(s), Eagles 7 day(s)",
      "Line moved 2.5 pts toward Indianapolis Colts since open (-5.5 to -3 home)",
-     "Kickoff forecast: wind 8 mph (gusts 20), 53F, rain chance 1%"
+     "Kickoff forecast: wind 10 mph (gusts 21), 53F, rain chance 1%"
     ],
     "against": [
      "Market moved away from this side since open",
@@ -1951,15 +1952,15 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 8.4,
-     "gust": 20.4,
+     "wind": 9.9,
+     "gust": 21.0,
      "rain": 1,
-     "temp": 52.6,
+     "temp": 53.4,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Mostly sunny",
-     "temp": 53
+     "text": "2",
+     "temp": 54
     },
     "total_model": 47.1,
     "veto_sides": [
@@ -2013,13 +2014,13 @@
     "away": "New Orleans Saints",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CAR -6",
     "home_line": -6.0,
     "home_line_open": -2.5,
     "spread_odds": [
-     -111,
-     -108
+     -109,
+     -110
     ],
     "total": 45.5,
     "total_open": 43.5,
@@ -2043,6 +2044,11 @@
     "indoor": false,
     "inj_home": [
      {
+      "player": "Haynes King",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "player": "Darren Waller",
       "pos": "TE",
       "status": "Out"
@@ -2050,11 +2056,6 @@
      {
       "player": "Patrick Jones II",
       "pos": "LB",
-      "status": "Out"
-     },
-     {
-      "player": "Haynes King",
-      "pos": "QB",
       "status": "Out"
      },
      {
@@ -2075,6 +2076,11 @@
     ],
     "inj_away": [
      {
+      "player": "Bryce Lance",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "player": "Asim Richards",
       "pos": "OT",
       "status": "Out"
@@ -2087,11 +2093,6 @@
      {
       "player": "Tyler Shough",
       "pos": "QB",
-      "status": "Out"
-     },
-     {
-      "player": "Bryce Lance",
-      "pos": "WR",
       "status": "Out"
      },
      {
@@ -2143,7 +2144,7 @@
     "factors": [
      "Rest: Saints 7 day(s), Panthers 7 day(s)",
      "Line moved 3.5 pts toward Carolina Panthers since open (-2.5 to -6 home)",
-     "Kickoff forecast: wind 4 mph (gusts 8), 57F, rain chance 1%",
+     "Kickoff forecast: wind 4 mph (gusts 10), 56F, rain chance 1%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
@@ -2153,15 +2154,15 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 4.3,
-     "gust": 8.3,
+     "wind": 3.9,
+     "gust": 10.1,
      "rain": 1,
-     "temp": 57.2,
+     "temp": 56.3,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Cloudy",
-     "temp": 55
+     "text": "6",
+     "temp": 57
     },
     "total_model": 49.2,
     "veto_sides": [
@@ -2172,7 +2173,7 @@
     "gap_b": -1.0,
     "gap_min": 1.0,
     "pick": "New Orleans Saints +6",
-    "price": -111,
+    "price": -109,
     "side": "away",
     "fair_line": 5.8,
     "playable_to": null,
@@ -2215,18 +2216,18 @@
     "away": "Atlanta Falcons",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
-    "line": "CLE -3",
-    "home_line": -3.0,
+    "book": "Draft Kings",
+    "line": "CLE -3.5",
+    "home_line": -3.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     103,
-     -124
+     -114,
+     -105
     ],
     "total": 37.5,
     "total_open": 40.5,
-    "home_ml": -182,
-    "away_ml": 153,
+    "home_ml": -193,
+    "away_ml": 162,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 3.2,
@@ -2282,6 +2283,11 @@
     ],
     "inj_away": [
      {
+      "player": "Jack Strand",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
       "player": "Cameron Williams",
       "pos": "OL",
       "status": "Out"
@@ -2309,11 +2315,6 @@
      {
       "player": "Billy Bowman Jr.",
       "pos": "CB",
-      "status": "Out"
-     },
-     {
-      "player": "Jack Strand",
-      "pos": "QB",
       "status": "Out"
      }
     ],
@@ -2349,25 +2350,25 @@
     ],
     "factors": [
      "Rest: Falcons 7 day(s), Browns 7 day(s)",
-     "Line moved 1.5 pts toward Cleveland Browns since open (-1.5 to -3 home)",
-     "Kickoff forecast: wind 10 mph (gusts 18), 50F, rain chance 8%",
-     "Last 5 games agree (our side -1.0 a game, theirs -15.4)"
+     "Line moved 2 pts toward Cleveland Browns since open (-1.5 to -3.5 home)",
+     "Kickoff forecast: wind 12 mph (gusts 20), 50F, rain chance 8%",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
-     "Market moved away from this side since open"
+     "Last 5 games point the other way (our side -15.4 a game, theirs -1.0)"
     ],
     "invalidation": [
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 9.8,
-     "gust": 17.9,
+     "wind": 11.8,
+     "gust": 19.9,
      "rain": 8,
-     "temp": 50.2,
+     "temp": 49.8,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Showers",
+     "text": "7",
      "temp": 51
     },
     "total_model": 42.0,
@@ -2375,21 +2376,21 @@
      "game",
      "game"
     ],
-    "gap_a": 0.2,
-    "gap_b": 0.6,
-    "gap_min": 0.6,
-    "pick": "Cleveland Browns -3",
-    "price": -124,
-    "side": "home",
-    "fair_line": -3.4,
+    "gap_a": -0.3,
+    "gap_b": 0.1,
+    "gap_min": 0.3,
+    "pick": "Atlanta Falcons +3.5",
+    "price": -114,
+    "side": "away",
+    "fair_line": 3.4,
     "playable_to": null,
-    "sim_cover": 0.512,
+    "sim_cover": 0.503,
     "history": {
-     "adj": -0.27,
-     "key": "spread fav",
-     "w": 93,
-     "l": 117,
-     "text": "Our record on spread fav: 93-117 (last 60 days, recent counts more) -> -0.27 to confidence"
+     "adj": -0.16,
+     "key": "NFL spread dog",
+     "w": 6,
+     "l": 10,
+     "text": "Our record on NFL spread dog: 6-10 (last 60 days, recent counts more) -> -0.16 to confidence"
     },
     "test_record": {
      "w": 66,
@@ -2402,7 +2403,7 @@
     "veto": true,
     "conf": 1.5,
     "components": {
-     "efficiency": 0.1,
+     "efficiency": 0.05,
      "veto": 0.0,
      "models": 0.0,
      "starters": 0.0,
@@ -2410,7 +2411,7 @@
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": -0.27
+     "our history": -0.16
     },
     "total_gap": 4.5,
     "total_lean": "Over 37.5 (season scoring says 42.0) - WATCH only, totals have no past-games test yet"
@@ -2430,7 +2431,7 @@
     "away": "UConn Huskies",
     "time": "Fri 10:00 AM CT",
     "start": "2026-12-18T16:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CONN -3",
     "home_line": 3.0,
     "home_line_open": 3.0,
@@ -2564,7 +2565,7 @@
     "away": "Oklahoma State Cowboys",
     "time": "Tue 4:30 PM CT",
     "start": "2026-12-29T22:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CLEM -2.5",
     "home_line": -2.5,
     "home_line_open": 2.5,
@@ -2690,7 +2691,7 @@
     "away": "Louisville Cardinals",
     "time": "Wed 10:30 AM CT",
     "start": "2026-12-30T16:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "AUB -7.5",
     "home_line": -7.5,
     "home_line_open": -7.0,
@@ -2816,7 +2817,7 @@
     "away": "Delaware Blue Hens",
     "time": "Tue 12:30 PM CT",
     "start": "2026-12-22T18:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DEL -3",
     "home_line": 3.0,
     "home_line_open": -2.5,
@@ -2940,7 +2941,7 @@
     "away": "Penn State Nittany Lions",
     "time": "Wed 2:00 PM CT",
     "start": "2026-12-30T20:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UK -3",
     "home_line": -3.0,
     "home_line_open": -3.0,
@@ -3062,7 +3063,7 @@
     "away": "Stanford Cardinal",
     "time": "Wed 6:30 PM CT",
     "start": "2026-12-24T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ORST -2.5",
     "home_line": -2.5,
     "home_line_open": -1.5,
@@ -3186,7 +3187,7 @@
     "away": "Florida Gators",
     "time": "Thu 11:00 AM CT",
     "start": "2026-12-31T17:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "FLA -3",
     "home_line": 3.0,
     "home_line_open": 2.5,
@@ -3314,7 +3315,7 @@
     "away": "Marshall Thundering Herd",
     "time": "Sat 4:30 PM CT",
     "start": "2026-12-26T22:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MRSH -3",
     "home_line": 3.0,
     "home_line_open": 2.5,
@@ -3437,7 +3438,7 @@
     "away": "Illinois Fighting Illini",
     "time": "Sat 2:30 PM CT",
     "start": "2026-12-26T20:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UNC -6.5",
     "home_line": -6.5,
     "home_line_open": -4.0,
@@ -3559,7 +3560,7 @@
     "away": "Western Michigan Broncos",
     "time": "Mon 1:30 PM CT",
     "start": "2026-12-21T19:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TXST -12.5",
     "home_line": -12.5,
     "home_line_open": -7.5,
@@ -3682,7 +3683,7 @@
     "away": "Kennesaw State Owls",
     "time": "Tue 4:30 PM CT",
     "start": "2026-12-15T22:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TLSA -6.5",
     "home_line": -6.5,
     "home_line_open": -6.5,
@@ -3810,7 +3811,7 @@
     "away": "Buffalo Bulls",
     "time": "Tue 8:00 PM CT",
     "start": "2026-12-16T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UNT -11.5",
     "home_line": -11.5,
     "home_line_open": -11.5,
@@ -3929,7 +3930,7 @@
     "away": "Cincinnati Bearcats",
     "time": "Fri 1:30 PM CT",
     "start": "2026-12-18T19:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ALA -14",
     "home_line": -14.0,
     "home_line_open": -11.5,
@@ -4062,7 +4063,7 @@
     "away": "Indiana Hoosiers",
     "time": "Fri 7:00 PM CT",
     "start": "2026-12-19T01:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "BYU -1.5",
     "home_line": -1.5,
     "home_line_open": 2.5,
@@ -4192,7 +4193,7 @@
     "away": "Liberty Flames",
     "time": "Wed 8:00 PM CT",
     "start": "2026-12-24T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "LIB -3",
     "home_line": 3.0,
     "home_line_open": 2.5,
@@ -4312,7 +4313,7 @@
     "away": "Wyoming Cowboys",
     "time": "Thu 1:30 PM CT",
     "start": "2026-12-24T19:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "WYO -2.5",
     "home_line": 2.5,
     "home_line_open": 2.5,
@@ -4431,7 +4432,7 @@
     "away": "Houston Cougars",
     "time": "Tue 8:00 PM CT",
     "start": "2026-12-30T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ORE -4",
     "home_line": -4.0,
     "home_line_open": -4.0,
@@ -4549,7 +4550,7 @@
     "away": "USC Trojans",
     "time": "Thu 2:45 PM CT",
     "start": "2026-12-31T20:45Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "USC -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -4667,7 +4668,7 @@
     "away": "Baylor Bears",
     "time": "Thu 6:30 PM CT",
     "start": "2027-01-01T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MIZ -3",
     "home_line": -3.0,
     "home_line_open": -7.0,
@@ -4788,7 +4789,7 @@
     "away": "South Alabama Jaguars",
     "time": "Wed 6:30 PM CT",
     "start": "2026-12-17T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "FRES -4",
     "home_line": -4.0,
     "home_line_open": -6.0,
@@ -4917,7 +4918,7 @@
     "away": "App State Mountaineers",
     "time": "Mon 10:00 AM CT",
     "start": "2026-12-21T16:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "APP -4.5",
     "home_line": 4.5,
     "home_line_open": 4.0,
@@ -5036,7 +5037,7 @@
     "away": "Army Black Knights",
     "time": "Mon 1:00 PM CT",
     "start": "2026-12-28T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "VT -3.5",
     "home_line": -3.5,
     "home_line_open": -3.5,
@@ -5150,7 +5151,7 @@
     "away": "Oklahoma Sooners",
     "time": "Sat 11:00 AM CT",
     "start": "2027-01-02T17:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "OU -4",
     "home_line": 4.0,
     "home_line_open": 5.5,
@@ -5268,7 +5269,7 @@
     "away": "Memphis Tigers",
     "time": "Sat 2:30 PM CT",
     "start": "2027-01-02T20:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MEM -4",
     "home_line": 4.0,
     "home_line_open": -2.5,
@@ -5388,7 +5389,7 @@
     "away": "Iowa State Cyclones",
     "time": "Sat 6:30 PM CT",
     "start": "2027-01-03T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "LSU -6.5",
     "home_line": -6.5,
     "home_line_open": -6.5,
@@ -5506,7 +5507,7 @@
     "away": "Virginia Cavaliers",
     "time": "Sat 11:00 AM CT",
     "start": "2026-12-26T17:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "NU -1.5",
     "home_line": -1.5,
     "home_line_open": -1.5,
@@ -5625,7 +5626,7 @@
     "away": "James Madison Dukes",
     "time": "Sat 1:00 PM CT",
     "start": "2026-12-26T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "JMU -3.5",
     "home_line": 3.5,
     "home_line_open": 2.5,
@@ -5748,7 +5749,7 @@
     "away": "East Carolina Pirates",
     "time": "Tue 1:00 PM CT",
     "start": "2026-12-29T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "SC -12.5",
     "home_line": -12.5,
     "home_line_open": -11.5,
@@ -5870,7 +5871,7 @@
     "away": "Louisiana Ragin' Cajuns",
     "time": "Wed 1:00 PM CT",
     "start": "2026-12-23T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UL -2.5",
     "home_line": 2.5,
     "home_line_open": -1.5,
@@ -5988,7 +5989,7 @@
     "away": "Toledo Rockets",
     "time": "Tue 4:00 PM CT",
     "start": "2026-12-22T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "GASO -7.5",
     "home_line": -7.5,
     "home_line_open": -7.5,
@@ -6111,7 +6112,7 @@
     "away": "SMU Mustangs",
     "time": "Thu 1:00 PM CT",
     "start": "2026-12-31T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UCLA -4.5",
     "home_line": -4.5,
     "home_line_open": -4.5,
@@ -6229,7 +6230,7 @@
     "away": "Texas Tech Red Raiders",
     "time": "Sat 6:30 PM CT",
     "start": "2026-12-20T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MIA -7",
     "home_line": -7.0,
     "home_line_open": -6.5,
@@ -6358,7 +6359,7 @@
     "away": "Arizona State Sun Devils",
     "time": "Tue 7:30 PM CT",
     "start": "2026-12-23T01:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "WASH -5.5",
     "home_line": -5.5,
     "home_line_open": -4.5,
@@ -6482,7 +6483,7 @@
     "away": "San Diego State Aztecs",
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-25T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UNLV -2.5",
     "home_line": -2.5,
     "home_line_open": -1.5,
@@ -6604,7 +6605,7 @@
     "away": "Ohio Bobcats",
     "time": "Sat 3:30 PM CT",
     "start": "2027-01-02T21:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "NDSU -10",
     "home_line": -10.0,
     "home_line_open": -10.0,
@@ -6724,7 +6725,7 @@
     "away": "Duke Blue Devils",
     "time": "Mon 4:00 PM CT",
     "start": "2026-12-28T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ARIZ -4.5",
     "home_line": -4.5,
     "home_line_open": -5.5,
@@ -6837,7 +6838,7 @@
     "away": "Minnesota Golden Gophers",
     "time": "Sat 6:30 PM CT",
     "start": "2026-12-27T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UCF -3.5",
     "home_line": -3.5,
     "home_line_open": -3.5,
@@ -6956,7 +6957,7 @@
     "away": "Iowa Hawkeyes",
     "time": "Sat 11:00 AM CT",
     "start": "2026-12-19T17:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TENN -4",
     "home_line": -4.0,
     "home_line_open": -6.0,
@@ -7087,7 +7088,7 @@
     "away": "Boise State Broncos",
     "time": "Sat 2:30 PM CT",
     "start": "2026-12-19T20:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TEX -18.5",
     "home_line": -18.5,
     "home_line_open": -21.0,
@@ -7221,7 +7222,7 @@
     "away": "UTSA Roadrunners",
     "time": "Wed 4:30 PM CT",
     "start": "2026-12-23T22:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "AF -8.5",
     "home_line": null,
     "home_line_open": -7.5,
@@ -7775,7 +7776,7 @@
     "away": "Toronto Raptors",
     "time": "Sun 2:30 PM CT",
     "start": "2026-12-13T20:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "OKC -4.5",
     "home_line": -4.5,
     "home_line_open": -5.5,
@@ -7928,7 +7929,7 @@
     "away": "Houston Rockets",
     "time": "Sun 5:00 PM CT",
     "start": "2026-12-13T23:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "HOU -10.5",
     "home_line": 10.5,
     "home_line_open": 11.5,
@@ -8063,7 +8064,7 @@
     "away": "New Orleans Pelicans",
     "time": "Sun 8:00 PM CT",
     "start": "2026-12-14T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "NO -4.5",
     "home_line": 4.5,
     "home_line_open": 4.5,
@@ -8200,7 +8201,7 @@
     "away": "LA Clippers",
     "time": "Sun 6:00 PM CT",
     "start": "2026-12-14T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "SA -7.5",
     "home_line": -7.5,
     "home_line_open": -7.5,
@@ -8369,7 +8370,7 @@
     "away": "Detroit Pistons",
     "time": "Sun 4:00 PM CT",
     "start": "2026-12-13T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "IND -1.5",
     "home_line": -1.5,
     "home_line_open": 1.5,
@@ -8540,7 +8541,7 @@
     "away": "Boston Celtics",
     "time": "Sun 2:00 PM CT",
     "start": "2026-12-13T20:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "BOS -8.5",
     "home_line": 8.5,
     "home_line_open": 8.5,
@@ -8548,7 +8549,7 @@
      -112,
      -108
     ],
-    "total": 213.5,
+    "total": 214.5,
     "total_open": 211.5,
     "home_ml": 261,
     "away_ml": -324,
@@ -8684,8 +8685,7 @@
      "situational": 0.5,
      "our history": -0.12
     },
-    "total_gap": 6.9,
-    "total_lean": "Over 213.5 (season scoring says 220.4) - WATCH only, totals have no past-games test yet"
+    "total_gap": 5.9
    }
   ],
   "n_past": 364,
@@ -8695,127 +8695,6 @@
   "sport": "CBB",
   "games": [
    {
-    "id": "401920386",
-    "sport": "CBB",
-    "game": "Radford Highlanders @ Virginia Tech Hokies",
-    "home": "Virginia Tech Hokies",
-    "away": "Radford Highlanders",
-    "time": "Sun 12:00 PM CT",
-    "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
-    "line": "VT -19.5",
-    "home_line": -19.5,
-    "home_line_open": -19.5,
-    "spread_odds": [
-     -113,
-     -107
-    ],
-    "total": 141.5,
-    "total_open": 145.5,
-    "home_ml": -2900,
-    "away_ml": 1560,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 14.5,
-    "model_b": 10.1,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "5-6",
-     "8-3"
-    ],
-    "venue": "Cassell Coliseum",
-    "tv": "ACCNX",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Mathieu Grujicic",
-      "Tristan Gross",
-      "Warren Keel Jr."
-     ],
-     [
-      "Ben Hammond",
-      "Tyler Johnson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     8,
-     3
-    ],
-    "form5": [
-     9.8,
-     0.4
-    ],
-    "decision": "CASH",
-    "reason": "Locked as a main at 00:25. Learned play: graded 6.7 (under the usual bar), but CBB conf 6-6.9 is 232-187 (+19.9 units) on the Board - 54.8% after the pull toward 50/50 vs 52.8% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.7 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Highlanders 8 day(s), Hokies 3 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +9.8 a game, theirs +0.4)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Line moves past +19",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 149.2,
-    "gap_a": -5.0,
-    "gap_b": -9.4,
-    "gap_min": 5.0,
-    "pick": "Radford Highlanders +19.5",
-    "price": -113,
-    "side": "away",
-    "fair_line": 12.3,
-    "playable_to": 18.9,
-    "sim_cover": 0.744,
-    "history": {
-     "adj": 0.13,
-     "key": "CBB spread dog",
-     "w": 315,
-     "l": 243,
-     "text": "Our record on CBB spread dog: 315-243 (last 60 days, recent counts more) -> +0.13 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 6.7,
-    "components": {
-     "efficiency": 0.57,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.13
-    },
-    "total_gap": 7.7,
-    "total_lean": "Over 141.5 (season scoring says 149.2) - WATCH only, totals have no past-games test yet",
-    "stake": 10,
-    "now_says": "PAPER Radford Highlanders +19.5 6.7",
-    "learned": true,
-    "locked": true
-   },
-   {
     "id": "401921705",
     "sport": "CBB",
     "game": "LSU Tigers @ Houston Cougars",
@@ -8823,7 +8702,7 @@
     "away": "LSU Tigers",
     "time": "Sun 2:30 PM CT",
     "start": "2026-12-13T20:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "HOU -11.5",
     "home_line": -11.5,
     "home_line_open": -11.5,
@@ -8938,7 +8817,7 @@
     "away": "UCLA Bruins",
     "time": "Sun 7:00 PM CT",
     "start": "2026-12-14T01:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UCLA -9.5",
     "home_line": 9.5,
     "home_line_open": 7.5,
@@ -9047,6 +8926,122 @@
     "total_lean": "Over 145.5 (season scoring says 151.6) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401912218",
+    "sport": "CBB",
+    "game": "American University Eagles @ Maryland Eastern Shore Hawks",
+    "home": "Maryland Eastern Shore Hawks",
+    "away": "American University Eagles",
+    "time": "Sun 1:00 PM CT",
+    "start": "2026-12-13T19:00Z",
+    "book": "Draft Kings",
+    "line": "AMER -13.5",
+    "home_line": 13.5,
+    "home_line_open": 13.5,
+    "spread_odds": [
+     -108,
+     -111
+    ],
+    "total": 130.5,
+    "total_open": 130.5,
+    "home_ml": 730,
+    "away_ml": -1040,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -10.7,
+    "model_b": -4.2,
+    "games_played": [
+     12,
+     13
+    ],
+    "neutral": false,
+    "records": [
+     "6-6",
+     "2-11"
+    ],
+    "venue": "Hytche Center",
+    "tv": "MEAC Network",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Julen Iturbe",
+      "Madden Collins"
+     ],
+     [
+      "Bobby Gardner",
+      "Lucius Gibson-Savadel"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     4,
+     3
+    ],
+    "form5": [
+     -8.6,
+     -19.4
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Eagles 4 day(s), Hawks 3 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -19.4 a game, theirs -8.6)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 136.9,
+    "gap_a": 2.8,
+    "gap_b": 9.3,
+    "gap_min": 9.3,
+    "pick": "Maryland Eastern Shore Hawks +13.5",
+    "price": -111,
+    "side": "home",
+    "fair_line": 7.4,
+    "playable_to": null,
+    "sim_cover": 0.709,
+    "history": {
+     "adj": 0.13,
+     "key": "CBB spread dog",
+     "w": 315,
+     "l": 243,
+     "text": "Our record on CBB spread dog: 315-243 (last 60 days, recent counts more) -> +0.13 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 5.8,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 1.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.13
+    },
+    "total_gap": 6.4,
+    "total_lean": "Over 130.5 (season scoring says 136.9) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401920712",
     "sport": "CBB",
     "game": "Lipscomb Bisons @ Eastern Kentucky Colonels",
@@ -9054,7 +9049,7 @@
     "away": "Lipscomb Bisons",
     "time": "Sun 3:00 PM CT",
     "start": "2026-12-13T21:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "LIP -1.5",
     "home_line": 1.5,
     "home_line_open": -1.5,
@@ -9171,18 +9166,18 @@
     "away": "USC Trojans",
     "time": "Sun 1:00 PM CT",
     "start": "2026-12-13T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TTU -6.5",
     "home_line": -6.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -111,
-     -109
+     -108,
+     -112
     ],
     "total": 144.5,
     "total_open": 145.5,
-    "home_ml": -261,
-    "away_ml": 212,
+    "home_ml": -279,
+    "away_ml": 226,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 3.7,
@@ -9246,7 +9241,7 @@
     "gap_b": -7.7,
     "gap_min": 7.7,
     "pick": "USC Trojans +6.5",
-    "price": -111,
+    "price": -108,
     "side": "away",
     "fair_line": 1.3,
     "playable_to": null,
@@ -9282,123 +9277,6 @@
     "total_gap": -3.0
    },
    {
-    "id": "401912218",
-    "sport": "CBB",
-    "game": "American University Eagles @ Maryland Eastern Shore Hawks",
-    "home": "Maryland Eastern Shore Hawks",
-    "away": "American University Eagles",
-    "time": "Sun 1:00 PM CT",
-    "start": "2026-12-13T19:00Z",
-    "book": "DraftKings",
-    "line": "AMER -12.5",
-    "home_line": 12.5,
-    "home_line_open": 13.5,
-    "spread_odds": [
-     -118,
-     -103
-    ],
-    "total": 131.5,
-    "total_open": 130.5,
-    "home_ml": 700,
-    "away_ml": -1000,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -10.7,
-    "model_b": -4.2,
-    "games_played": [
-     12,
-     13
-    ],
-    "neutral": false,
-    "records": [
-     "6-6",
-     "2-11"
-    ],
-    "venue": "Hytche Center",
-    "tv": "MEAC Network",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Julen Iturbe",
-      "Madden Collins"
-     ],
-     [
-      "Bobby Gardner",
-      "Lucius Gibson-Savadel"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     3
-    ],
-    "form5": [
-     -8.6,
-     -19.4
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Eagles 4 day(s), Hawks 3 day(s)",
-     "Line moved 1 pts toward Maryland Eastern Shore Hawks since open (+13.5 to +12.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -19.4 a game, theirs -8.6)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 136.9,
-    "gap_a": 1.8,
-    "gap_b": 8.3,
-    "gap_min": 8.3,
-    "pick": "Maryland Eastern Shore Hawks +12.5",
-    "price": -103,
-    "side": "home",
-    "fair_line": 7.4,
-    "playable_to": null,
-    "sim_cover": 0.677,
-    "history": {
-     "adj": 0.13,
-     "key": "CBB spread dog",
-     "w": 315,
-     "l": 243,
-     "text": "Our record on CBB spread dog: 315-243 (last 60 days, recent counts more) -> +0.13 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.3,
-    "components": {
-     "efficiency": 0.92,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.13
-    },
-    "total_gap": 5.4
-   },
-   {
     "id": "401926832",
     "sport": "CBB",
     "game": "Monmouth Hawks @ Robert Morris Colonials",
@@ -9406,7 +9284,7 @@
     "away": "Monmouth Hawks",
     "time": "Sun 1:00 PM CT",
     "start": "2026-12-13T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MONM -1.5",
     "home_line": 1.5,
     "home_line_open": -1.5,
@@ -9520,7 +9398,7 @@
     "away": "Alabama A&M Bulldogs",
     "time": "Sun 1:00 PM CT",
     "start": "2026-12-13T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UGA -28.5",
     "home_line": -28.5,
     "home_line_open": -26.5,
@@ -9640,7 +9518,7 @@
     "away": "North Carolina Central Eagles",
     "time": "Sun 5:00 PM CT",
     "start": "2026-12-13T23:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ISU -40.5",
     "home_line": -40.5,
     "home_line_open": -40.5,
@@ -9752,120 +9630,6 @@
     "total_gap": 3.0
    },
    {
-    "id": "401918983",
-    "sport": "CBB",
-    "game": "East Carolina Pirates @ App State Mountaineers",
-    "home": "App State Mountaineers",
-    "away": "East Carolina Pirates",
-    "time": "Sun 12:00 PM CT",
-    "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
-    "line": "APP -4.5",
-    "home_line": -4.5,
-    "home_line_open": -5.5,
-    "spread_odds": [
-     -105,
-     -115
-    ],
-    "total": 139.5,
-    "total_open": 138.5,
-    "home_ml": -220,
-    "away_ml": 180,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 8.5,
-    "model_b": 7.2,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "5-6",
-     "7-4"
-    ],
-    "venue": "Holmes Convocation Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Brycen Blaine",
-      "Cian Medley",
-      "Trevor Best"
-     ],
-     [
-      "Ben Kopetzki",
-      "Jaylen Colon"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     4,
-     8
-    ],
-    "form5": [
-     4.2,
-     4.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Pirates 4 day(s), Mountaineers 8 day(s)",
-     "Line moved 1 pts toward East Carolina Pirates since open (-5.5 to -4.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 142.3,
-    "gap_a": 4.0,
-    "gap_b": 2.7,
-    "gap_min": 4.0,
-    "pick": "App State Mountaineers -4.5",
-    "price": -115,
-    "side": "home",
-    "fair_line": -7.9,
-    "playable_to": null,
-    "sim_cover": 0.62,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 31,
-     "l": 39,
-     "text": "Our record on CBB spread fav: 31-39 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.44,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 2.8
-   },
-   {
     "id": "401925053",
     "sport": "CBB",
     "game": "LSU New Orleans Privateers @ Grambling Tigers",
@@ -9873,18 +9637,18 @@
     "away": "LSU New Orleans Privateers",
     "time": "Sun 2:00 PM CT",
     "start": "2026-12-13T20:00Z",
-    "book": "DraftKings",
-    "line": "GRAM -4.5",
-    "home_line": -4.5,
+    "book": "Draft Kings",
+    "line": "GRAM -5.5",
+    "home_line": -5.5,
     "home_line_open": -5.5,
     "spread_odds": [
-     -109,
-     -111
+     -115,
+     -105
     ],
     "total": 146.5,
     "total_open": 147.5,
-    "home_ml": -200,
-    "away_ml": 164,
+    "home_ml": -217,
+    "away_ml": 177,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 8.6,
@@ -9931,9 +9695,7 @@
     "flags": [],
     "factors": [
      "Rest: Privateers 6 day(s), Tigers 4 day(s)",
-     "Line moved 1 pts toward LSU New Orleans Privateers since open (-5.5 to -4.5 home)",
      "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
      "Last 5 games agree (our side +4.2 a game, theirs -10.8)"
     ],
     "against": [],
@@ -9941,15 +9703,15 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 156.1,
-    "gap_a": 4.1,
-    "gap_b": 2.5,
-    "gap_min": 4.1,
-    "pick": "Grambling Tigers -4.5",
-    "price": -111,
+    "gap_a": 3.1,
+    "gap_b": 1.5,
+    "gap_min": 3.1,
+    "pick": "Grambling Tigers -5.5",
+    "price": -105,
     "side": "home",
     "fair_line": -7.8,
     "playable_to": null,
-    "sim_cover": 0.619,
+    "sim_cover": 0.584,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -9966,9 +9728,9 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 5.2,
+    "conf": 5.1,
     "components": {
-     "efficiency": 0.46,
+     "efficiency": 0.35,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -9989,7 +9751,7 @@
     "away": "Abilene Christian Wildcats",
     "time": "Sun 2:00 PM CT",
     "start": "2026-12-13T20:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UTAH -12.5",
     "home_line": -12.5,
     "home_line_open": -11.5,
@@ -10106,7 +9868,7 @@
     "away": "Eastern Washington Eagles",
     "time": "Sun 3:00 PM CT",
     "start": "2026-12-13T21:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "PORT -3.5",
     "home_line": -3.5,
     "home_line_open": -4.5,
@@ -10221,7 +9983,7 @@
     "away": "Loyola Marymount Lions",
     "time": "Sun 6:00 PM CT",
     "start": "2026-12-14T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MCN -4.5",
     "home_line": -4.5,
     "home_line_open": -2.5,
@@ -10339,7 +10101,7 @@
     "away": "North Dakota State Bison",
     "time": "Sun 4:00 PM CT",
     "start": "2026-12-13T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ILST -13.5",
     "home_line": -13.5,
     "home_line_open": -11.5,
@@ -10456,7 +10218,7 @@
     "away": "Central Connecticut Blue Devils",
     "time": "Sun 4:00 PM CT",
     "start": "2026-12-13T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CCSU -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -10570,7 +10332,7 @@
     "away": "Coppin State Eagles",
     "time": "Sun 2:00 PM CT",
     "start": "2026-12-13T20:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "WVU -38.5",
     "home_line": -38.5,
     "home_line_open": -39.5,
@@ -10578,7 +10340,7 @@
      -112,
      -108
     ],
-    "total": 132.5,
+    "total": 131.5,
     "total_open": 137.5,
     "home_ml": null,
     "away_ml": null,
@@ -10680,8 +10442,8 @@
      "situational": 0.5,
      "our history": 0.13
     },
-    "total_gap": 7.4,
-    "total_lean": "Over 132.5 (season scoring says 139.9) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.4,
+    "total_lean": "Over 131.5 (season scoring says 139.9) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920873",
@@ -10691,7 +10453,7 @@
     "away": "Drexel Dragons",
     "time": "Sun 3:00 PM CT",
     "start": "2026-12-13T21:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DREX -3.5",
     "home_line": 3.5,
     "home_line_open": 3.5,
@@ -10803,7 +10565,7 @@
     "away": "Texas State Bobcats",
     "time": "Sun 3:30 PM CT",
     "start": "2026-12-13T21:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TXST -3.5",
     "home_line": 3.5,
     "home_line_open": 1.5,
@@ -10919,7 +10681,7 @@
     "away": "Pepperdine Waves",
     "time": "Sun 4:00 PM CT",
     "start": "2026-12-13T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "PEPP -3.5",
     "home_line": 3.5,
     "home_line_open": 4.5,
@@ -11028,123 +10790,6 @@
     "total_gap": 2.2
    },
    {
-    "id": "401921246",
-    "sport": "CBB",
-    "game": "Navy Midshipmen @ West Florida Argonauts",
-    "home": "West Florida Argonauts",
-    "away": "Navy Midshipmen",
-    "time": "Sun 12:00 PM CT",
-    "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
-    "line": "UWF -4.5",
-    "home_line": -4.5,
-    "home_line_open": -5.5,
-    "spread_odds": [
-     -109,
-     -111
-    ],
-    "total": 133.5,
-    "total_open": 133.5,
-    "home_ml": -204,
-    "away_ml": 167,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 4.4,
-    "model_b": 8.1,
-    "games_played": [
-     12,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "6-6",
-     "4-7"
-    ],
-    "venue": "UWF Field House",
-    "tv": "ESPN+, Patriot League TV",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Cam Cole",
-      "David Burnett",
-      "Jordan Pennick"
-     ],
-     [
-      "DJ Shine",
-      "Isaiah Alexander"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     7,
-     8
-    ],
-    "form5": [
-     -3.0,
-     -9.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Midshipmen 7 day(s), Argonauts 8 day(s)",
-     "Line moved 1 pts toward Navy Midshipmen since open (-5.5 to -4.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -9.6 a game, theirs -3.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 144.3,
-    "gap_a": -0.1,
-    "gap_b": 3.6,
-    "gap_min": 3.6,
-    "pick": "West Florida Argonauts -4.5",
-    "price": -111,
-    "side": "home",
-    "fair_line": -6.3,
-    "playable_to": null,
-    "sim_cover": 0.565,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 31,
-     "l": 39,
-     "text": "Our record on CBB spread fav: 31-39 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.8,
-    "components": {
-     "efficiency": 0.4,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 10.8,
-    "total_lean": "Over 133.5 (season scoring says 144.3) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401920801",
     "sport": "CBB",
     "game": "Alabama State Hornets @ Auburn Tigers",
@@ -11152,7 +10797,7 @@
     "away": "Alabama State Hornets",
     "time": "Sun 3:00 PM CT",
     "start": "2026-12-13T21:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "AUB -36.5",
     "home_line": -36.5,
     "home_line_open": -35.5,
@@ -11270,7 +10915,7 @@
     "away": "UT Arlington Mavericks",
     "time": "Sun 4:00 PM CT",
     "start": "2026-12-13T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "ARK -24.5",
     "home_line": -24.5,
     "home_line_open": -23.5,
@@ -11389,7 +11034,7 @@
     "away": "Le Moyne Dolphins",
     "time": "Sun 4:00 PM CT",
     "start": "2026-12-13T22:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "FAIR -7.5",
     "home_line": -7.5,
     "home_line_open": -5.5,
@@ -11505,7 +11150,7 @@
     "away": "Northeastern Huskies",
     "time": "Sun 3:00 PM CT",
     "start": "2026-12-13T21:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UVM -3.5",
     "home_line": -3.5,
     "home_line_open": -3.5,
@@ -11619,7 +11264,7 @@
     "away": "Western Illinois Leathernecks",
     "time": "Sun 5:00 PM CT",
     "start": "2026-12-13T23:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "IOWA -32.5",
     "home_line": -32.5,
     "home_line_open": -33.5,
@@ -12295,7 +11940,7 @@
     "away": "Tampa Bay Lightning",
     "time": "Sun 7:00 PM CT",
     "start": "2026-12-14T01:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TB -125",
     "home_line": 125.0,
     "home_line_open": 1.5,
@@ -12437,7 +12082,7 @@
     "away": "Boston Bruins",
     "time": "Sun 12:00 PM CT",
     "start": "2026-12-13T18:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CAR -440",
     "home_line": -440.0,
     "home_line_open": -1.5,
@@ -12565,7 +12210,7 @@
     "away": "Columbus Blue Jackets",
     "time": "Sun 5:00 PM CT",
     "start": "2026-12-13T23:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "NYR -135",
     "home_line": -135.0,
     "home_line_open": -1.5,
@@ -12689,7 +12334,7 @@
     "away": "Anaheim Ducks",
     "time": "Sun 6:00 PM CT",
     "start": "2026-12-14T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TOR -130",
     "home_line": -130.0,
     "home_line_open": -1.5,
