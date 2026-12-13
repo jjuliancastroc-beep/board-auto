@@ -507,7 +507,7 @@
     ],
     "total": 53.5,
     "total_open": 47.5,
-    "home_ml": -577,
+    "home_ml": -576,
     "away_ml": 432,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
@@ -2615,7 +2615,7 @@
      -105,
      -115
     ],
-    "total": 221.5,
+    "total": 222.5,
     "total_open": 221.5,
     "home_ml": -237,
     "away_ml": 196,
@@ -2768,7 +2768,7 @@
      "situational": 0.5,
      "our history": -0.05
     },
-    "total_gap": 2.2
+    "total_gap": 1.2
    },
    {
     "id": "401910100",
@@ -3809,17 +3809,17 @@
     "time": "Sun 3:00 PM CT",
     "start": "2026-12-13T21:00Z",
     "book": "DraftKings",
-    "line": "EKU -1.5",
-    "home_line": -1.5,
+    "line": "LIP -1.5",
+    "home_line": 1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -129,
-     107
+     120,
+     -145
     ],
-    "total": 157.5,
+    "total": 156.5,
     "total_open": 157.5,
-    "home_ml": -113,
-    "away_ml": -107,
+    "home_ml": -123,
+    "away_ml": 102,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 1.1,
@@ -3862,10 +3862,14 @@
     ],
     "decision": "WATCH",
     "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
     "factors": [
      "Rest: Bisons 8 day(s), Colonels 7 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 3 pts toward Lipscomb Bisons since open (-1.5 to +1.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
      "Last 5 games point the other way (our side -8.8 a game, theirs -4.0)"
@@ -3874,21 +3878,21 @@
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 156.3,
-    "gap_a": -0.4,
-    "gap_b": 5.8,
-    "gap_min": 5.8,
-    "pick": "Eastern Kentucky Colonels -1.5",
-    "price": 107,
+    "gap_a": 2.6,
+    "gap_b": 8.8,
+    "gap_min": 8.8,
+    "pick": "Eastern Kentucky Colonels +1.5",
+    "price": -145,
     "side": "home",
     "fair_line": -4.2,
     "playable_to": null,
-    "sim_cover": 0.598,
+    "sim_cover": 0.699,
     "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 31,
-     "l": 39,
-     "text": "Our record on CBB spread fav: 31-39 (last 60 days, recent counts more) -> -0.22 to confidence"
+     "adj": 0.13,
+     "key": "CBB spread dog",
+     "w": 315,
+     "l": 243,
+     "text": "Our record on CBB spread dog: 315-243 (last 60 days, recent counts more) -> +0.13 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -3899,19 +3903,19 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 5.6,
+    "conf": 5.8,
     "components": {
-     "efficiency": 0.65,
-     "veto": 1.5,
+     "efficiency": 0.98,
+     "veto": 1.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": -0.22
+     "our history": 0.13
     },
-    "total_gap": -1.2
+    "total_gap": -0.2
    },
    {
     "id": "401926832",
@@ -4389,6 +4393,120 @@
     "total_gap": 4.0
    },
    {
+    "id": "401920873",
+    "sport": "CBB",
+    "game": "Drexel Dragons @ NJIT Highlanders",
+    "home": "NJIT Highlanders",
+    "away": "Drexel Dragons",
+    "time": "Sun 3:00 PM CT",
+    "start": "2026-12-13T21:00Z",
+    "book": "DraftKings",
+    "line": "DREX -4.5",
+    "home_line": 4.5,
+    "home_line_open": 3.5,
+    "spread_odds": [
+     -107,
+     -113
+    ],
+    "total": 133.5,
+    "total_open": 133.5,
+    "home_ml": 156,
+    "away_ml": -189,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -4.9,
+    "model_b": -2.7,
+    "games_played": [
+     9,
+     13
+    ],
+    "neutral": false,
+    "records": [
+     "4-5",
+     "3-10"
+    ],
+    "venue": "Joel & Diane Bloom Wellness and Events Center",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Amaree Abram",
+      "LaDricus Pittman",
+      "Panagiotis Pagonis"
+     ],
+     [
+      "David Bolden",
+      "Victor Vanderstraeten"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     8,
+     4
+    ],
+    "form5": [
+     -2.8,
+     -5.4
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Dragons 8 day(s), Highlanders 4 day(s)",
+     "Line moved 1 pts toward Drexel Dragons since open (+3.5 to +4.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 138.7,
+    "gap_a": -0.4,
+    "gap_b": 1.8,
+    "gap_min": 1.8,
+    "pick": "NJIT Highlanders +4.5",
+    "price": -113,
+    "side": "home",
+    "fair_line": 3.8,
+    "playable_to": null,
+    "sim_cover": 0.527,
+    "history": {
+     "adj": 0.13,
+     "key": "CBB spread dog",
+     "w": 315,
+     "l": 243,
+     "text": "Our record on CBB spread dog: 315-243 (last 60 days, recent counts more) -> +0.13 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.3,
+    "components": {
+     "efficiency": 0.21,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.13
+    },
+    "total_gap": 5.2
+   },
+   {
     "id": "401922214",
     "sport": "CBB",
     "game": "Alcorn State Braves @ Florida Gulf Coast Eagles",
@@ -4411,7 +4529,7 @@
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 17.3,
-    "model_b": 16.6,
+    "model_b": 16.5,
     "games_played": [
      10,
      11
@@ -4467,14 +4585,14 @@
     ],
     "total_model": 155.2,
     "gap_a": -3.2,
-    "gap_b": -3.9,
-    "gap_min": 3.9,
+    "gap_b": -4.0,
+    "gap_min": 4.0,
     "pick": "Alcorn State Braves +20.5",
     "price": -111,
     "side": "away",
     "fair_line": 16.9,
     "playable_to": null,
-    "sim_cover": 0.627,
+    "sim_cover": 0.628,
     "history": {
      "adj": 0.13,
      "key": "CBB spread dog",
@@ -4493,7 +4611,7 @@
     "veto": false,
     "conf": 5.2,
     "components": {
-     "efficiency": 0.43,
+     "efficiency": 0.44,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -4644,7 +4762,7 @@
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 8.5,
-    "model_b": 7.3,
+    "model_b": 7.2,
     "games_played": [
      11,
      11
@@ -4695,7 +4813,7 @@
     ],
     "total_model": 142.3,
     "gap_a": 3.0,
-    "gap_b": 1.8,
+    "gap_b": 1.7,
     "gap_min": 3.0,
     "pick": "App State Mountaineers -5.5",
     "price": -110,
@@ -4756,7 +4874,7 @@
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 11.4,
-    "model_b": -0.7,
+    "model_b": -0.8,
     "games_played": [
      11,
      9
@@ -4812,8 +4930,8 @@
     ],
     "total_model": 145.1,
     "gap_a": -1.1,
-    "gap_b": -13.2,
-    "gap_min": 13.2,
+    "gap_b": -13.3,
+    "gap_min": 13.3,
     "pick": "Abilene Christian Wildcats +12.5",
     "price": -116,
     "side": "away",
@@ -4978,8 +5096,8 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     100,
-     -121
+     -105,
+     -115
     ],
     "total": 132.5,
     "total_open": 131.5,
@@ -5044,7 +5162,7 @@
     "gap_b": -1.8,
     "gap_min": 1.8,
     "pick": "Central Connecticut Blue Devils -1.5",
-    "price": 100,
+    "price": -105,
     "side": "away",
     "fair_line": -2.9,
     "playable_to": null,
@@ -5102,7 +5220,7 @@
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -2.5,
-    "model_b": -4.6,
+    "model_b": -4.7,
     "games_played": [
      12,
      8
@@ -5156,14 +5274,14 @@
     ],
     "total_model": 156.7,
     "gap_a": 2.0,
-    "gap_b": -0.1,
+    "gap_b": -0.2,
     "gap_min": 2.0,
     "pick": "Sacramento State Hornets +4.5",
     "price": -109,
     "side": "home",
     "fair_line": 3.6,
     "playable_to": null,
-    "sim_cover": 0.533,
+    "sim_cover": 0.532,
     "history": {
      "adj": 0.13,
      "key": "CBB spread dog",
@@ -5195,118 +5313,6 @@
     "total_gap": 3.2
    },
    {
-    "id": "401920873",
-    "sport": "CBB",
-    "game": "Drexel Dragons @ NJIT Highlanders",
-    "home": "NJIT Highlanders",
-    "away": "Drexel Dragons",
-    "time": "Sun 3:00 PM CT",
-    "start": "2026-12-13T21:00Z",
-    "book": "DraftKings",
-    "line": "DREX -3.5",
-    "home_line": 3.5,
-    "home_line_open": 3.5,
-    "spread_odds": [
-     -119,
-     -102
-    ],
-    "total": 133.5,
-    "total_open": 133.5,
-    "home_ml": 156,
-    "away_ml": -189,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -4.9,
-    "model_b": -2.6,
-    "games_played": [
-     9,
-     13
-    ],
-    "neutral": false,
-    "records": [
-     "4-5",
-     "3-10"
-    ],
-    "venue": "Joel & Diane Bloom Wellness and Events Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Amaree Abram",
-      "LaDricus Pittman",
-      "Panagiotis Pagonis"
-     ],
-     [
-      "David Bolden",
-      "Victor Vanderstraeten"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     8,
-     4
-    ],
-    "form5": [
-     -2.8,
-     -5.4
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Dragons 8 day(s), Highlanders 4 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 138.7,
-    "gap_a": -1.4,
-    "gap_b": 0.9,
-    "gap_min": 1.4,
-    "pick": "Drexel Dragons -3.5",
-    "price": -119,
-    "side": "away",
-    "fair_line": -3.8,
-    "playable_to": null,
-    "sim_cover": 0.509,
-    "history": {
-     "adj": -0.22,
-     "key": "CBB spread fav",
-     "w": 31,
-     "l": 39,
-     "text": "Our record on CBB spread fav: 31-39 (last 60 days, recent counts more) -> -0.22 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.15,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.22
-    },
-    "total_gap": 5.2
-   },
-   {
     "id": "401921421",
     "sport": "CBB",
     "game": "Texas State Bobcats @ North Texas Mean Green",
@@ -5329,7 +5335,7 @@
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -3.9,
-    "model_b": -7.6,
+    "model_b": -7.7,
     "games_played": [
      13,
      10
@@ -5383,14 +5389,14 @@
     ],
     "total_model": 143.4,
     "gap_a": -0.4,
-    "gap_b": -4.1,
-    "gap_min": 4.1,
+    "gap_b": -4.2,
+    "gap_min": 4.2,
     "pick": "Texas State Bobcats -3.5",
     "price": -110,
     "side": "away",
     "fair_line": -5.8,
     "playable_to": null,
-    "sim_cover": 0.582,
+    "sim_cover": 0.583,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -5409,7 +5415,7 @@
     "veto": false,
     "conf": 4.9,
     "components": {
-     "efficiency": 0.46,
+     "efficiency": 0.47,
      "veto": 1.5,
      "models": 0.0,
      "starters": 1.5,
@@ -6031,7 +6037,7 @@
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 14.7,
-    "model_b": 11.3,
+    "model_b": 11.2,
     "games_played": [
      14,
      11
@@ -6086,14 +6092,14 @@
     ],
     "total_model": 154.6,
     "gap_a": 2.2,
-    "gap_b": -1.2,
+    "gap_b": -1.3,
     "gap_min": 2.2,
     "pick": "Illinois State Redbirds -12.5",
     "price": -104,
     "side": "home",
     "fair_line": -13.0,
     "playable_to": null,
-    "sim_cover": 0.518,
+    "sim_cover": 0.517,
     "history": {
      "adj": -0.22,
      "key": "CBB spread fav",
@@ -6905,7 +6911,7 @@
     "invalidation": []
    }
   ],
-  "n_past": 2258,
+  "n_past": 2259,
   "model_note": "BPI and an opponent-adjusted ratings model. Early season leans on preseason priors. Sides only."
  },
  {
