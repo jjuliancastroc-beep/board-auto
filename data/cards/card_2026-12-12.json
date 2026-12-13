@@ -20,7 +20,7 @@
     "away": "Denver Nuggets",
     "time": "Sat 8:30 PM CT",
     "start": "2026-12-13T02:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DEN -5.5",
     "home_line": 5.5,
     "home_line_open": 6.5,
@@ -157,7 +157,7 @@
     "away": "Atlanta Hawks",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "POR -1.5",
     "home_line": -1.5,
     "home_line_open": -1.5,
@@ -327,15 +327,15 @@
     "away": "Winthrop Eagles",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "USU -33.5",
     "home_line": -33.5,
     "home_line_open": -31.5,
     "spread_odds": [
      -116,
-     -105
+     -104
     ],
-    "total": 173.5,
+    "total": 174.5,
     "total_open": 171.5,
     "home_ml": null,
     "away_ml": null,
@@ -435,7 +435,7 @@
      "situational": 0.5,
      "our history": 0.14
     },
-    "total_gap": -2.5,
+    "total_gap": -3.5,
     "stake": 10,
     "now_says": "PAPER Winthrop Eagles +33.5 6.6",
     "learned": true,
@@ -449,18 +449,18 @@
     "away": "Sam Houston Bearkats",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
-    "line": "NEV -14.5",
-    "home_line": -14.5,
+    "book": "Draft Kings",
+    "line": "NEV -15.5",
+    "home_line": -15.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -111,
-     -109
+     -116,
+     -104
     ],
     "total": 153.5,
     "total_open": 153.5,
-    "home_ml": -1280,
-    "away_ml": 850,
+    "home_ml": -1360,
+    "away_ml": 900,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 10.7,
@@ -503,12 +503,14 @@
      4.8,
      16.6
     ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
+    "decision": "PAPER",
+    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.3 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
     "factors": [
      "Rest: Bearkats 3 day(s), Pack 3 day(s)",
-     "Line moved 1 pts toward Nevada Wolf Pack since open (-13.5 to -14.5 home)",
+     "Line moved 2 pts toward Nevada Wolf Pack since open (-13.5 to -15.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -516,24 +518,25 @@
      "Last 5 games point the other way (our side +4.8 a game, theirs +16.6)"
     ],
     "invalidation": [
+     "Line moves past +15.2",
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
     "total_model": 153.1,
-    "gap_a": -3.8,
-    "gap_b": -7.0,
-    "gap_min": 7.0,
-    "pick": "Sam Houston Bearkats +14.5",
-    "price": -111,
+    "gap_a": -4.8,
+    "gap_b": -8.0,
+    "gap_min": 4.8,
+    "pick": "Sam Houston Bearkats +15.5",
+    "price": -116,
     "side": "away",
     "fair_line": 9.1,
-    "playable_to": null,
-    "sim_cover": 0.688,
+    "playable_to": 15.2,
+    "sim_cover": 0.72,
     "history": {
      "adj": 0.14,
      "key": "CBB spread dog",
-     "w": 310,
+     "w": 311,
      "l": 238,
-     "text": "Our record on CBB spread dog: 310-238 (last 60 days, recent counts more) -> +0.14 to confidence"
+     "text": "Our record on CBB spread dog: 311-238 (last 60 days, recent counts more) -> +0.14 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -541,14 +544,14 @@
      "n": 464,
      "win": 0.515
     },
-    "models_agree": false,
-    "one_model": true,
+    "models_agree": true,
+    "one_model": false,
     "veto": false,
-    "conf": 6.1,
+    "conf": 6.3,
     "components": {
-     "efficiency": 0.77,
-     "veto": 1.5,
-     "models": 0.5,
+     "efficiency": 0.54,
+     "veto": 1.0,
+     "models": 1.5,
      "starters": 1.5,
      "coaching": 0.5,
      "against": 0.65,
@@ -556,7 +559,8 @@
      "situational": 0.5,
      "our history": 0.14
     },
-    "total_gap": -0.4
+    "total_gap": -0.4,
+    "stake": 0
    },
    {
     "id": "401920301",
@@ -566,7 +570,7 @@
     "away": "North Dakota Fighting Hawks",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CSUN -10.5",
     "home_line": -10.5,
     "home_line_open": -9.5,
@@ -574,7 +578,7 @@
      -111,
      -109
     ],
-    "total": 165.5,
+    "total": 166.5,
     "total_open": 164.5,
     "home_ml": -563,
     "away_ml": 430,
@@ -647,9 +651,9 @@
     "history": {
      "adj": 0.14,
      "key": "CBB spread dog",
-     "w": 310,
+     "w": 311,
      "l": 238,
-     "text": "Our record on CBB spread dog: 310-238 (last 60 days, recent counts more) -> +0.14 to confidence"
+     "text": "Our record on CBB spread dog: 311-238 (last 60 days, recent counts more) -> +0.14 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -672,7 +676,7 @@
      "situational": 0.5,
      "our history": 0.14
     },
-    "total_gap": -3.5
+    "total_gap": -4.5
    },
    {
     "id": "401909498",
@@ -682,7 +686,7 @@
     "away": "Gonzaga Bulldogs",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "CREI -1.5",
     "home_line": -1.5,
     "home_line_open": 1.5,
@@ -763,9 +767,9 @@
     "history": {
      "adj": 0.14,
      "key": "CBB spread dog",
-     "w": 310,
+     "w": 311,
      "l": 238,
-     "text": "Our record on CBB spread dog: 310-238 (last 60 days, recent counts more) -> +0.14 to confidence"
+     "text": "Our record on CBB spread dog: 311-238 (last 60 days, recent counts more) -> +0.14 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -798,7 +802,7 @@
     "away": "Santa Clara Broncos",
     "time": "Sat 10:59 PM CT",
     "start": "2026-12-13T04:59Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MUR -4.5",
     "home_line": -4.5,
     "home_line_open": -3.5,
@@ -879,9 +883,9 @@
     "history": {
      "adj": 0.14,
      "key": "CBB spread dog",
-     "w": 310,
+     "w": 311,
      "l": 238,
-     "text": "Our record on CBB spread dog: 310-238 (last 60 days, recent counts more) -> +0.14 to confidence"
+     "text": "Our record on CBB spread dog: 311-238 (last 60 days, recent counts more) -> +0.14 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -915,7 +919,7 @@
     "away": "SE Louisiana Lions",
     "time": "Sat 10:59 PM CT",
     "start": "2026-12-13T04:59Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "HAW -11.5",
     "home_line": -11.5,
     "home_line_open": -11.5,
@@ -994,9 +998,9 @@
     "history": {
      "adj": 0.14,
      "key": "CBB spread dog",
-     "w": 310,
+     "w": 311,
      "l": 238,
-     "text": "Our record on CBB spread dog: 310-238 (last 60 days, recent counts more) -> +0.14 to confidence"
+     "text": "Our record on CBB spread dog: 311-238 (last 60 days, recent counts more) -> +0.14 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -1021,78 +1025,6 @@
     },
     "total_gap": 9.6,
     "total_lean": "Over 136.5 (season scoring says 146.1) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401920140",
-    "sport": "CBB",
-    "game": "Whittier Poets @ Cal State Bakersfield Roadrunners",
-    "home": "Cal State Bakersfield Roadrunners",
-    "away": "Whittier Poets",
-    "time": "Sat 8:30 PM CT",
-    "start": "2026-12-13T02:30Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": 12.4,
-    "games_played": [
-     1,
-     9
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "5-4"
-    ],
-    "venue": "Icardo Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Peyton Guerrero",
-      "Sean Cervantes",
-      "Tochi Onyeador"
-     ],
-     [
-      "Jaden Alexander",
-      "Kjay Bradley"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     40,
-     7
-    ],
-    "form5": [
-     null,
-     -2.4
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Rest: Poets 40 day(s), Roadrunners 7 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [],
-    "total_model": 164.1
    }
   ],
   "n_past": 2157,
@@ -1109,7 +1041,7 @@
     "away": "Vancouver Canucks",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "LA -258",
     "home_line": -258.0,
     "home_line_open": -1.5,
@@ -1239,7 +1171,7 @@
     "away": "Nashville Predators",
     "time": "Sat 9:00 PM CT",
     "start": "2026-12-13T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "NSH -180",
     "home_line": 180.0,
     "home_line_open": 1.5,
