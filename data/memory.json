@@ -25,19 +25,19 @@
    "status": "proven loser"
   },
   "CBB dog under 10": {
-   "w": 152,
+   "w": 153,
    "l": 109,
-   "units": 25.81,
+   "units": 26.71,
    "be": 0.5301,
-   "shrunk": 0.5691,
+   "shrunk": 0.5705,
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
-   "w": 232,
+   "w": 233,
    "l": 189,
-   "units": 17.94,
+   "units": 18.83,
    "be": 0.5285,
-   "shrunk": 0.5456,
+   "shrunk": 0.5466,
    "status": "proven winner"
   },
   "CBB dog 20+": {
@@ -50,19 +50,19 @@
   },
   "CBB dog 10-20": {
    "w": 96,
-   "l": 90,
-   "units": -3.92,
+   "l": 91,
+   "units": -4.92,
    "be": 0.5271,
-   "shrunk": 0.5127,
+   "shrunk": 0.5105,
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
    "w": 92,
-   "l": 74,
-   "units": 9.25,
+   "l": 75,
+   "units": 8.25,
    "be": 0.5254,
-   "shrunk": 0.5417,
-   "status": "proven winner"
+   "shrunk": 0.5392,
+   "status": "learning"
   },
   "NHL ML fav": {
    "w": 80,
@@ -660,6 +660,13 @@
    "from": "learning",
    "to": "proven loser",
    "text": "NHL conf 6-6.9: 64-59 (52%, -8.5 units). Counted as 51.4% after the pull toward 50/50; break-even 54.6%. Now proven loser - cash picks of this kind drop to $10."
+  },
+  {
+   "date": "2026-12-13",
+   "what": "CBB conf 5.5-5.9",
+   "from": "proven winner",
+   "to": "learning",
+   "text": "CBB conf 5.5-5.9: 92-75 (55%, +8.2 units). Counted as 53.9% after the pull toward 50/50; break-even 52.5%. Now learning - back to watching."
   }
  ],
  "learned": {
@@ -990,87 +997,87 @@
    "strong": false
   },
   "NHL points higher": {
-   "n": 2915,
-   "hit": 0.4624,
-   "said": 0.466,
-   "gap": -0.0034,
+   "n": 2938,
+   "hit": 0.4612,
+   "said": 0.4659,
+   "gap": -0.0045,
    "status": "learning",
    "strong": false
   },
   "NHL points lower": {
-   "n": 2915,
-   "hit": 0.5376,
-   "said": 0.534,
-   "gap": 0.0034,
+   "n": 2938,
+   "hit": 0.5388,
+   "said": 0.5341,
+   "gap": 0.0045,
    "status": "learning",
    "strong": false
   },
   "NHL shots higher": {
-   "n": 2736,
-   "hit": 0.4806,
+   "n": 2755,
+   "hit": 0.4809,
    "said": 0.4937,
-   "gap": -0.0126,
+   "gap": -0.0123,
    "status": "learning",
    "strong": false
   },
   "NHL shots lower": {
-   "n": 2736,
-   "hit": 0.5194,
+   "n": 2755,
+   "hit": 0.5191,
    "said": 0.5063,
-   "gap": 0.0126,
+   "gap": 0.0123,
    "status": "learning",
    "strong": false
   },
   "NHL assists higher": {
-   "n": 2998,
-   "hit": 0.3372,
+   "n": 3020,
+   "hit": 0.3364,
    "said": 0.3544,
-   "gap": -0.0167,
+   "gap": -0.0174,
    "status": "learning",
    "strong": false
   },
   "NHL assists lower": {
-   "n": 2998,
-   "hit": 0.6628,
+   "n": 3020,
+   "hit": 0.6636,
    "said": 0.6456,
-   "gap": 0.0167,
+   "gap": 0.0174,
    "status": "learning",
    "strong": false
   },
   "NHL power_play_points higher": {
-   "n": 1640,
-   "hit": 0.2372,
+   "n": 1649,
+   "hit": 0.2359,
    "said": 0.2759,
-   "gap": -0.0365,
+   "gap": -0.0377,
    "status": "learning",
    "strong": false
   },
   "NHL power_play_points lower": {
-   "n": 1640,
-   "hit": 0.7628,
+   "n": 1649,
+   "hit": 0.7641,
    "said": 0.7241,
-   "gap": 0.0365,
+   "gap": 0.0377,
    "status": "learning",
    "strong": false
   },
   "NHL goals higher": {
-   "n": 2092,
-   "hit": 0.2586,
-   "said": 0.2725,
-   "gap": -0.0133,
+   "n": 2106,
+   "hit": 0.2588,
+   "said": 0.2726,
+   "gap": -0.0132,
    "status": "learning",
    "strong": false
   },
   "NHL goals lower": {
-   "n": 2092,
-   "hit": 0.7414,
-   "said": 0.7275,
-   "gap": 0.0133,
+   "n": 2106,
+   "hit": 0.7412,
+   "said": 0.7274,
+   "gap": 0.0132,
    "status": "learning",
    "strong": false
   },
   "NHL saves higher": {
-   "n": 328,
+   "n": 330,
    "hit": 0.4909,
    "said": 0.4999,
    "gap": -0.0069,
@@ -1078,7 +1085,7 @@
    "strong": false
   },
   "NHL saves lower": {
-   "n": 328,
+   "n": 330,
    "hit": 0.5091,
    "said": 0.5001,
    "gap": 0.0069,
@@ -1086,226 +1093,226 @@
    "strong": false
   },
   "NHL goals_against higher": {
-   "n": 328,
+   "n": 330,
    "hit": 0.4909,
-   "said": 0.4952,
-   "gap": -0.0033,
+   "said": 0.4951,
+   "gap": -0.0032,
    "status": "learning",
    "strong": false
   },
   "NHL goals_against lower": {
-   "n": 328,
+   "n": 330,
    "hit": 0.5091,
-   "said": 0.5048,
-   "gap": 0.0033,
+   "said": 0.5049,
+   "gap": 0.0032,
    "status": "learning",
    "strong": false
   },
   "NFL receiving_rec higher": {
-   "n": 631,
-   "hit": 0.4612,
-   "said": 0.4909,
-   "gap": -0.0257,
+   "n": 766,
+   "hit": 0.4713,
+   "said": 0.4894,
+   "gap": -0.016,
    "status": "learning",
    "strong": false
   },
   "NFL receiving_rec lower": {
-   "n": 631,
-   "hit": 0.5388,
-   "said": 0.5091,
-   "gap": 0.0257,
+   "n": 766,
+   "hit": 0.5287,
+   "said": 0.5106,
+   "gap": 0.016,
    "status": "learning",
    "strong": false
   },
   "NFL passing_comps higher": {
-   "n": 81,
-   "hit": 0.4568,
-   "said": 0.4979,
-   "gap": -0.0184,
+   "n": 99,
+   "hit": 0.4949,
+   "said": 0.4976,
+   "gap": -0.0013,
    "status": "learning",
    "strong": false
   },
   "NFL passing_comps lower": {
-   "n": 81,
-   "hit": 0.5432,
-   "said": 0.5021,
-   "gap": 0.0184,
+   "n": 99,
+   "hit": 0.5051,
+   "said": 0.5024,
+   "gap": 0.0013,
    "status": "learning",
    "strong": false
   },
   "NFL rushing_att higher": {
-   "n": 249,
-   "hit": 0.4378,
-   "said": 0.4983,
-   "gap": -0.0432,
+   "n": 304,
+   "hit": 0.4474,
+   "said": 0.4987,
+   "gap": -0.0386,
    "status": "learning",
    "strong": false
   },
   "NFL rushing_att lower": {
-   "n": 249,
-   "hit": 0.5622,
-   "said": 0.5017,
-   "gap": 0.0432,
+   "n": 304,
+   "hit": 0.5526,
+   "said": 0.5013,
+   "gap": 0.0386,
    "status": "learning",
    "strong": false
   },
   "NFL receiving_tgts higher": {
-   "n": 395,
-   "hit": 0.4278,
-   "said": 0.4703,
-   "gap": -0.0339,
+   "n": 474,
+   "hit": 0.4409,
+   "said": 0.4701,
+   "gap": -0.0241,
    "status": "learning",
    "strong": false
   },
   "NFL receiving_tgts lower": {
-   "n": 395,
-   "hit": 0.5722,
-   "said": 0.5297,
-   "gap": 0.0339,
+   "n": 474,
+   "hit": 0.5591,
+   "said": 0.5299,
+   "gap": 0.0241,
    "status": "learning",
    "strong": false
   },
   "NFL receiving_yds higher": {
-   "n": 631,
-   "hit": 0.5008,
-   "said": 0.4949,
-   "gap": 0.0051,
+   "n": 767,
+   "hit": 0.5046,
+   "said": 0.4947,
+   "gap": 0.0087,
    "status": "learning",
    "strong": false
   },
   "NFL receiving_yds lower": {
-   "n": 631,
-   "hit": 0.4992,
-   "said": 0.5051,
-   "gap": -0.0051,
+   "n": 767,
+   "hit": 0.4954,
+   "said": 0.5053,
+   "gap": -0.0087,
    "status": "learning",
    "strong": false
   },
   "NFL rushing_yds higher": {
-   "n": 259,
-   "hit": 0.4788,
-   "said": 0.4978,
-   "gap": -0.0137,
+   "n": 314,
+   "hit": 0.4745,
+   "said": 0.4984,
+   "gap": -0.0181,
    "status": "learning",
    "strong": false
   },
   "NFL rushing_yds lower": {
-   "n": 259,
-   "hit": 0.5212,
-   "said": 0.5022,
-   "gap": 0.0137,
+   "n": 314,
+   "hit": 0.5255,
+   "said": 0.5016,
+   "gap": 0.0181,
    "status": "learning",
    "strong": false
   },
   "NFL rush_rec_tds higher": {
-   "n": 96,
-   "hit": 0.4583,
-   "said": 0.417,
-   "gap": 0.0202,
+   "n": 99,
+   "hit": 0.4545,
+   "said": 0.4161,
+   "gap": 0.0191,
    "status": "learning",
    "strong": false
   },
   "NFL rush_rec_tds lower": {
-   "n": 96,
-   "hit": 0.5417,
-   "said": 0.583,
-   "gap": -0.0202,
+   "n": 99,
+   "hit": 0.5455,
+   "said": 0.5839,
+   "gap": -0.0191,
    "status": "learning",
    "strong": false
   },
   "NFL rush_rec_yds higher": {
-   "n": 168,
-   "hit": 0.506,
-   "said": 0.4994,
-   "gap": 0.0041,
+   "n": 205,
+   "hit": 0.4976,
+   "said": 0.4996,
+   "gap": -0.0014,
    "status": "learning",
    "strong": false
   },
   "NFL rush_rec_yds lower": {
-   "n": 168,
-   "hit": 0.494,
-   "said": 0.5006,
-   "gap": -0.0041,
+   "n": 205,
+   "hit": 0.5024,
+   "said": 0.5004,
+   "gap": 0.0014,
    "status": "learning",
    "strong": false
   },
   "NFL passing_tds higher": {
-   "n": 81,
-   "hit": 0.4568,
-   "said": 0.4743,
-   "gap": -0.0079,
+   "n": 99,
+   "hit": 0.4747,
+   "said": 0.472,
+   "gap": 0.0014,
    "status": "learning",
    "strong": false
   },
   "NFL passing_tds lower": {
-   "n": 81,
-   "hit": 0.5432,
-   "said": 0.5257,
-   "gap": 0.0079,
+   "n": 99,
+   "hit": 0.5253,
+   "said": 0.528,
+   "gap": -0.0014,
    "status": "learning",
    "strong": false
   },
   "NFL passing_yds higher": {
-   "n": 81,
-   "hit": 0.6173,
-   "said": 0.5,
-   "gap": 0.0525,
+   "n": 99,
+   "hit": 0.6061,
+   "said": 0.5001,
+   "gap": 0.0527,
    "status": "learning",
    "strong": false
   },
   "NFL passing_yds lower": {
-   "n": 81,
-   "hit": 0.3827,
-   "said": 0.5,
-   "gap": -0.0525,
+   "n": 99,
+   "hit": 0.3939,
+   "said": 0.4999,
+   "gap": -0.0527,
    "status": "learning",
    "strong": false
   },
   "NFL passing_att higher": {
-   "n": 81,
-   "hit": 0.4568,
-   "said": 0.499,
-   "gap": -0.0189,
+   "n": 99,
+   "hit": 0.4747,
+   "said": 0.4977,
+   "gap": -0.0114,
    "status": "learning",
    "strong": false
   },
   "NFL passing_att lower": {
-   "n": 81,
-   "hit": 0.5432,
-   "said": 0.501,
-   "gap": 0.0189,
+   "n": 99,
+   "hit": 0.5253,
+   "said": 0.5023,
+   "gap": 0.0114,
    "status": "learning",
    "strong": false
   },
   "NFL passing_and_rushing_yds higher": {
-   "n": 81,
-   "hit": 0.5679,
+   "n": 99,
+   "hit": 0.5657,
    "said": 0.5001,
-   "gap": 0.0303,
+   "gap": 0.0326,
    "status": "learning",
    "strong": false
   },
   "NFL passing_and_rushing_yds lower": {
-   "n": 81,
-   "hit": 0.4321,
+   "n": 99,
+   "hit": 0.4343,
    "said": 0.4999,
-   "gap": -0.0303,
+   "gap": -0.0326,
    "status": "learning",
    "strong": false
   },
   "NFL passing_ints higher": {
-   "n": 81,
-   "hit": 0.5309,
-   "said": 0.5047,
-   "gap": 0.0117,
+   "n": 99,
+   "hit": 0.5051,
+   "said": 0.4999,
+   "gap": 0.0025,
    "status": "learning",
    "strong": false
   },
   "NFL passing_ints lower": {
-   "n": 81,
-   "hit": 0.4691,
-   "said": 0.4953,
-   "gap": -0.0117,
+   "n": 99,
+   "hit": 0.4949,
+   "said": 0.5001,
+   "gap": -0.0025,
    "status": "learning",
    "strong": false
   },
@@ -1566,26 +1573,26 @@
    "strong": false
   },
   "NHL conf 5.5-5.9 leaned side": {
-   "n": 788,
-   "hit": 0.5749,
-   "said": 0.595,
-   "gap": -0.0179,
+   "n": 795,
+   "hit": 0.5748,
+   "said": 0.5951,
+   "gap": -0.018,
    "status": "learning",
    "strong": false
   },
   "NHL conf under 5.5 leaned side": {
-   "n": 10380,
-   "hit": 0.4096,
-   "said": 0.4121,
-   "gap": -0.0024,
+   "n": 10436,
+   "hit": 0.4091,
+   "said": 0.412,
+   "gap": -0.0029,
    "status": "learning",
    "strong": false
   },
   "NHL conf 6-6.9 leaned side": {
-   "n": 1324,
+   "n": 1333,
    "hit": 0.6594,
-   "said": 0.6383,
-   "gap": 0.0196,
+   "said": 0.6382,
+   "gap": 0.0198,
    "status": "learning",
    "strong": false
   },
@@ -1638,42 +1645,42 @@
    "strong": false
   },
   "NFL conf under 5.5 leaned side": {
-   "n": 2304,
-   "hit": 0.4848,
-   "said": 0.4855,
-   "gap": -0.0007,
+   "n": 2662,
+   "hit": 0.4917,
+   "said": 0.4862,
+   "gap": 0.0053,
    "status": "learning",
    "strong": false
   },
   "NFL conf 6-6.9 leaned side": {
-   "n": 275,
-   "hit": 0.5345,
-   "said": 0.511,
-   "gap": 0.0172,
-   "status": "learning",
-   "strong": false
-  },
-  "NFL conf 7-7.9 leaned side": {
-   "n": 113,
-   "hit": 0.4867,
-   "said": 0.5234,
-   "gap": -0.0194,
-   "status": "learning",
-   "strong": false
-  },
-  "NFL conf 5.5-5.9 leaned side": {
-   "n": 220,
-   "hit": 0.5273,
-   "said": 0.5147,
+   "n": 396,
+   "hit": 0.5253,
+   "said": 0.5145,
    "gap": 0.0086,
    "status": "learning",
    "strong": false
   },
+  "NFL conf 7-7.9 leaned side": {
+   "n": 170,
+   "hit": 0.4882,
+   "said": 0.5246,
+   "gap": -0.0229,
+   "status": "learning",
+   "strong": false
+  },
+  "NFL conf 5.5-5.9 leaned side": {
+   "n": 287,
+   "hit": 0.5436,
+   "said": 0.514,
+   "gap": 0.0219,
+   "status": "learning",
+   "strong": false
+  },
   "NHL conf 7-7.9 leaned side": {
-   "n": 516,
-   "hit": 0.7229,
-   "said": 0.6851,
-   "gap": 0.0316,
+   "n": 534,
+   "hit": 0.7172,
+   "said": 0.6848,
+   "gap": 0.0273,
    "status": "learning",
    "strong": false
   },
@@ -1694,18 +1701,18 @@
    "strong": false
   },
   "NFL conf 8+ leaned side": {
-   "n": 3,
-   "hit": 1.0,
-   "said": 0.5063,
-   "gap": 0.0144,
+   "n": 8,
+   "hit": 0.625,
+   "said": 0.504,
+   "gap": 0.009,
    "status": "learning",
    "strong": false
   },
   "NHL conf 8+ leaned side": {
-   "n": 4,
-   "hit": 0.75,
-   "said": 0.581,
-   "gap": 0.0065,
+   "n": 5,
+   "hit": 0.6,
+   "said": 0.5598,
+   "gap": 0.0019,
    "status": "learning",
    "strong": false
   },
@@ -1718,5 +1725,5 @@
    "strong": false
   }
  },
- "updated": "12/13 04:13 PM"
+ "updated": "12/13 04:38 PM"
 }
