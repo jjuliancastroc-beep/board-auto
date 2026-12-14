@@ -20,8 +20,8 @@
     ],
     "total": 37.5,
     "total_open": 44.5,
-    "home_ml": -286,
-    "away_ml": 234,
+    "home_ml": -285,
+    "away_ml": 233,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 5.1,
@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Steelers 8 day(s), Jaguars 8 day(s)",
      "Line moved 3 pts toward Jacksonville Jaguars since open (-3 to -6 home)",
-     "Kickoff forecast: wind 10 mph (gusts 10), 68F, rain chance 100%",
+     "Kickoff forecast: wind 6 mph (gusts 10), 66F, rain chance 46%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -110,11 +110,11 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 10.0,
-     "gust": 10.0,
-     "rain": 100,
-     "temp": 68,
-     "src": "NWS"
+     "wind": 6.5,
+     "gust": 10.5,
+     "rain": 46,
+     "temp": 66.5,
+     "src": "Open-Meteo"
     },
     "weather": {
      "text": "Cloudy",
@@ -182,12 +182,12 @@
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-15T01:00Z",
     "book": "Draft Kings",
-    "line": "MIA -8.5",
-    "home_line": 8.5,
+    "line": "MIA -7.5",
+    "home_line": 7.5,
     "home_line_open": 8.5,
     "spread_odds": [
-     -103,
-     -117
+     -116,
+     -105
     ],
     "total": 233.5,
     "total_open": 236.5,
@@ -258,15 +258,17 @@
      -4.0
     ],
     "decision": "PAPER",
-    "reason": "Both models agree, but confidence 6.1 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
     "flags": [
      "Chicago Bulls on a back-to-back"
     ],
     "factors": [
      "Rest: Heat 2 day(s), Bulls 1 day(s)",
+     "Line moved 1 pts toward Chicago Bulls since open (+8.5 to +7.5 home)",
      "Indoors - weather does not matter"
     ],
     "against": [
+     "Market moved away from this side since open",
      "Our side has less rest",
      "Last 5 games point the other way (our side -4.0 a game, theirs +3.4)"
     ],
@@ -275,15 +277,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 234.5,
-    "gap_a": 6.2,
-    "gap_b": 6.2,
-    "gap_min": 6.2,
-    "pick": "Chicago Bulls +8.5",
-    "price": -117,
+    "gap_a": 5.2,
+    "gap_b": 5.2,
+    "gap_min": 5.2,
+    "pick": "Chicago Bulls +7.5",
+    "price": -105,
     "side": "home",
     "fair_line": 2.3,
     "playable_to": 6.8,
-    "sim_cover": 0.69,
+    "sim_cover": 0.662,
     "history": {
      "adj": -0.12,
      "key": "NBA spread dog",
@@ -300,14 +302,14 @@
     "models_agree": true,
     "one_model": false,
     "veto": false,
-    "conf": 6.1,
+    "conf": 5.7,
     "components": {
-     "efficiency": 0.69,
+     "efficiency": 0.58,
      "veto": 1.5,
      "models": 1.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 0.3,
+     "against": 0.0,
      "price": 0.0,
      "situational": 0.2,
      "our history": -0.12
@@ -670,7 +672,7 @@
      -112,
      -108
     ],
-    "total": 225.5,
+    "total": 224.5,
     "total_open": 222.5,
     "home_ml": 163,
     "away_ml": -195,
@@ -808,7 +810,7 @@
      "situational": 0.5,
      "our history": -0.09
     },
-    "total_gap": -1.0
+    "total_gap": 0.0
    },
    {
     "id": "401910104",
@@ -823,13 +825,13 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -103,
-     -117
+     -108,
+     -112
     ],
-    "total": 212.5,
+    "total": 210.5,
     "total_open": 210.5,
-    "home_ml": -105,
-    "away_ml": -112,
+    "home_ml": 100,
+    "away_ml": -119,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -3.2,
@@ -911,7 +913,7 @@
     "gap_b": -1.9,
     "gap_min": 1.9,
     "pick": "Toronto Raptors -1.5",
-    "price": -103,
+    "price": -108,
     "side": "away",
     "fair_line": -3.3,
     "playable_to": null,
@@ -944,8 +946,8 @@
      "situational": 0.2,
      "our history": -0.09
     },
-    "total_gap": 6.3,
-    "total_lean": "Over 212.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.3,
+    "total_lean": "Over 210.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910110",
@@ -960,10 +962,10 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -105,
-     -115
+     100,
+     -121
     ],
-    "total": 223.5,
+    "total": 224.5,
     "total_open": 224.5,
     "home_ml": -101,
     "away_ml": -117,
@@ -1085,7 +1087,7 @@
     "gap_b": 8.2,
     "gap_min": 8.2,
     "pick": "Memphis Grizzlies +1.5",
-    "price": -115,
+    "price": -121,
     "side": "home",
     "fair_line": -7.0,
     "playable_to": -2.2,
@@ -1118,166 +1120,7 @@
      "situational": 0.5,
      "our history": -0.12
     },
-    "total_gap": 0.9
-   },
-   {
-    "id": "401910105",
-    "sport": "NBA",
-    "game": "Brooklyn Nets @ Detroit Pistons",
-    "home": "Detroit Pistons",
-    "away": "Brooklyn Nets",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "Draft Kings",
-    "line": "DET -8.5",
-    "home_line": -8.5,
-    "home_line_open": -8.5,
-    "spread_odds": [
-     -109,
-     -111
-    ],
-    "total": 213.5,
-    "total_open": 212.5,
-    "home_ml": -325,
-    "away_ml": 262,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 10.6,
-    "model_b": 6.9,
-    "games_played": [
-     24,
-     24
-    ],
-    "neutral": false,
-    "records": [
-     "8-16",
-     "15-9"
-    ],
-    "venue": "Little Caesars Arena",
-    "tv": "DAZN (YES)",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Paul Reed",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Javonte Green",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Jalen Duren",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Cade Cunningham",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Taurean Prince",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Grant Nelson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Moritz Wagner",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Nolan Traore",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Day'Ron Sharpe",
-      "Julius Randle"
-     ],
-     [
-      "Ausar Thompson",
-      "Cade Cunningham",
-      "Duncan Robinson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     1
-    ],
-    "form5": [
-     4.4,
-     2.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Brooklyn Nets on a back-to-back",
-     "Detroit Pistons on a back-to-back",
-     "Star Cade Cunningham (Detroit Pistons) Out"
-    ],
-    "factors": [
-     "Rest: Nets 1 day(s), Pistons 1 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 222.5,
-    "gap_a": 2.1,
-    "gap_b": -1.6,
-    "gap_min": 2.1,
-    "pick": "Detroit Pistons -8.5",
-    "price": -111,
-    "side": "home",
-    "fair_line": -8.8,
-    "playable_to": null,
-    "sim_cover": 0.508,
-    "history": {
-     "adj": -0.09,
-     "key": "NBA spread fav",
-     "w": 26,
-     "l": 29,
-     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.1,
-    "components": {
-     "efficiency": 0.24,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.09
-    },
-    "total_gap": 9.0,
-    "total_lean": "Over 213.5 (season scoring says 222.5) - WATCH only, totals have no past-games test yet"
+    "total_gap": -0.1
    },
    {
     "id": "401910114",
@@ -1288,14 +1131,14 @@
     "time": "Mon 9:00 PM CT",
     "start": "2026-12-15T03:00Z",
     "book": "Draft Kings",
-    "line": "LAL -7.5",
-    "home_line": -7.5,
+    "line": "LAL -6.5",
+    "home_line": -6.5,
     "home_line_open": -6.5,
     "spread_odds": [
-     -117,
-     -103
+     -105,
+     -116
     ],
-    "total": 228.5,
+    "total": 226.5,
     "total_open": 228.5,
     "home_ml": -265,
     "away_ml": 217,
@@ -1367,25 +1210,22 @@
     ],
     "factors": [
      "Rest: Pelicans 1 day(s), Lakers 4 day(s)",
-     "Line moved 1 pts toward Los Angeles Lakers since open (-6.5 to -7.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
+    "against": [],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 232.3,
-    "gap_a": 3.1,
-    "gap_b": -0.5,
-    "gap_min": 3.1,
-    "pick": "Los Angeles Lakers -7.5",
-    "price": -103,
+    "gap_a": 4.1,
+    "gap_b": 0.5,
+    "gap_min": 4.1,
+    "pick": "Los Angeles Lakers -6.5",
+    "price": -116,
     "side": "home",
     "fair_line": -8.8,
     "playable_to": null,
-    "sim_cover": 0.541,
+    "sim_cover": 0.572,
     "history": {
      "adj": -0.09,
      "key": "NBA spread fav",
@@ -1402,19 +1242,178 @@
     "models_agree": false,
     "one_model": false,
     "veto": false,
-    "conf": 3.9,
+    "conf": 4.3,
     "components": {
-     "efficiency": 0.34,
+     "efficiency": 0.45,
      "veto": 1.5,
      "models": 0.0,
      "starters": 0.75,
      "coaching": 0.5,
-     "against": 0.65,
+     "against": 1.0,
      "price": 0.0,
      "situational": 0.2,
      "our history": -0.09
     },
-    "total_gap": 3.8
+    "total_gap": 5.8
+   },
+   {
+    "id": "401910105",
+    "sport": "NBA",
+    "game": "Brooklyn Nets @ Detroit Pistons",
+    "home": "Detroit Pistons",
+    "away": "Brooklyn Nets",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-15T00:00Z",
+    "book": "Draft Kings",
+    "line": "DET -8.5",
+    "home_line": -8.5,
+    "home_line_open": -8.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 213.5,
+    "total_open": 212.5,
+    "home_ml": -325,
+    "away_ml": 262,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 10.6,
+    "model_b": 6.9,
+    "games_played": [
+     24,
+     24
+    ],
+    "neutral": false,
+    "records": [
+     "8-16",
+     "15-9"
+    ],
+    "venue": "Little Caesars Arena",
+    "tv": "DAZN (YES)",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Paul Reed",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Javonte Green",
+      "pos": "G",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Jalen Duren",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Cade Cunningham",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Taurean Prince",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Grant Nelson",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Moritz Wagner",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Nolan Traore",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Day'Ron Sharpe",
+      "Julius Randle"
+     ],
+     [
+      "Ausar Thompson",
+      "Cade Cunningham",
+      "Duncan Robinson"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     1
+    ],
+    "form5": [
+     4.4,
+     2.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [
+     "Brooklyn Nets on a back-to-back",
+     "Detroit Pistons on a back-to-back",
+     "Star Cade Cunningham (Detroit Pistons) Out"
+    ],
+    "factors": [
+     "Rest: Nets 1 day(s), Pistons 1 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 222.5,
+    "gap_a": 2.1,
+    "gap_b": -1.6,
+    "gap_min": 2.1,
+    "pick": "Detroit Pistons -8.5",
+    "price": -105,
+    "side": "home",
+    "fair_line": -8.8,
+    "playable_to": null,
+    "sim_cover": 0.508,
+    "history": {
+     "adj": -0.09,
+     "key": "NBA spread fav",
+     "w": 26,
+     "l": 29,
+     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.1,
+    "components": {
+     "efficiency": 0.24,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": -0.09
+    },
+    "total_gap": 9.0,
+    "total_lean": "Over 213.5 (season scoring says 222.5) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910111",
@@ -1454,6 +1453,11 @@
     "indoor": true,
     "inj_home": [],
     "inj_away": [
+     {
+      "player": "Andre Drummond",
+      "pos": "C",
+      "status": "Day-To-Day"
+     },
      {
       "player": "Jalen Brunson",
       "pos": "G",
@@ -1569,8 +1573,8 @@
     "home_line": -7.5,
     "home_line_open": -6.5,
     "spread_odds": [
-     -109,
-     -111
+     -114,
+     -106
     ],
     "total": 231.5,
     "total_open": 230.5,
@@ -1694,7 +1698,7 @@
     "gap_b": 3.0,
     "gap_min": 3.8,
     "pick": "Dallas Mavericks -7.5",
-    "price": -111,
+    "price": -106,
     "side": "home",
     "fair_line": -10.9,
     "playable_to": null,
@@ -2027,8 +2031,8 @@
     "home_line": -21.5,
     "home_line_open": -22.5,
     "spread_odds": [
-     -108,
-     -112
+     -111,
+     -109
     ],
     "total": 140.5,
     "total_open": 139.5,
@@ -2098,7 +2102,7 @@
     "gap_b": -11.4,
     "gap_min": 5.5,
     "pick": "Northern Colorado Bears +22.5",
-    "price": -108,
+    "price": -111,
     "side": "away",
     "fair_line": 13.1,
     "playable_to": 20.6,
@@ -2502,7 +2506,7 @@
      -113,
      -107
     ],
-    "total": 152.5,
+    "total": 153.5,
     "total_open": 153.5,
     "home_ml": 151,
     "away_ml": -183,
@@ -2601,7 +2605,7 @@
      "situational": 0.5,
      "our history": 0.11
     },
-    "total_gap": 5.2
+    "total_gap": 4.2
    },
    {
     "id": "401926737",
@@ -2619,7 +2623,7 @@
      -105,
      -115
     ],
-    "total": 131.5,
+    "total": 132.5,
     "total_open": 128.5,
     "home_ml": -452,
     "away_ml": 353,
@@ -2716,8 +2720,8 @@
      "situational": 0.5,
      "our history": -0.19
     },
-    "total_gap": 18.1,
-    "total_lean": "Over 131.5 (season scoring says 149.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 17.1,
+    "total_lean": "Over 132.5 (season scoring says 149.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401921737",
@@ -2735,7 +2739,7 @@
      -122,
      101
     ],
-    "total": 155.5,
+    "total": 154.5,
     "total_open": 151.5,
     "home_ml": -115,
     "away_ml": -105,
@@ -2834,7 +2838,7 @@
      "situational": 0.5,
      "our history": -0.19
     },
-    "total_gap": 0.7
+    "total_gap": 1.7
    },
    {
     "id": "401925945",
@@ -2852,7 +2856,7 @@
      -104,
      -117
     ],
-    "total": 145.5,
+    "total": 146.5,
     "total_open": 146.5,
     "home_ml": -134,
     "away_ml": 111,
@@ -2949,8 +2953,7 @@
      "situational": 0.5,
      "our history": -0.19
     },
-    "total_gap": 6.0,
-    "total_lean": "Over 145.5 (season scoring says 151.5) - WATCH only, totals have no past-games test yet"
+    "total_gap": 5.0
    },
    {
     "id": "401911527",
