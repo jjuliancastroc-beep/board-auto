@@ -91560,5 +91560,87 @@
   "review_log": [
    "12/14 12:05 PM: checked line and injuries - no change"
   ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910104",
+  "sport": "NBA",
+  "game": "Toronto Raptors @ Charlotte Hornets",
+  "home": "Charlotte Hornets",
+  "away": "Toronto Raptors",
+  "start": "2026-12-15T00:00Z",
+  "pick": "Toronto Raptors +1.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 5.5,
+  "components": {
+   "efficiency": 0.52,
+   "veto": 1.5,
+   "models": 1.5,
+   "starters": 0.75,
+   "coaching": 0.5,
+   "against": 0.65,
+   "price": 0.0,
+   "situational": 0.2,
+   "our history": -0.12
+  },
+  "gap_a": -4.7,
+  "gap_b": -4.9,
+  "gap_min": 4.7,
+  "price": -117,
+  "fair_line": -3.3,
+  "playable_to": 1.3,
+  "side": "away",
+  "home_line": -1.5,
+  "home_ml": -113,
+  "away_ml": -105,
+  "flags": [
+   "Toronto Raptors on a back-to-back",
+   "Star RJ Barrett (Toronto Raptors) Out"
+  ],
+  "against": [
+   "Our side has less rest"
+  ],
+  "invalidation": [
+   "Line moves past +1.3",
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Both models agree, but confidence 5.5 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+  "model_a": -3.2,
+  "model_b": -3.4,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "DraftKings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": -0.12,
+   "key": "NBA spread dog",
+   "w": 28,
+   "l": 27,
+   "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
+  },
+  "date": "2026-12-14",
+  "line_at_pick": "CHA -1.5",
+  "logged_at": "12:30",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/14 12:30 PM: checked line and injuries - no change"
+  ]
  }
 ]
