@@ -20,8 +20,8 @@
     ],
     "total": 37.5,
     "total_open": 44.5,
-    "home_ml": -284,
-    "away_ml": 233,
+    "home_ml": -279,
+    "away_ml": 229,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 5.1,
@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Steelers 8 day(s), Jaguars 8 day(s)",
      "Line moved 3 pts toward Jacksonville Jaguars since open (-3 to -6 home)",
-     "Kickoff forecast: wind 4 mph (gusts 9), 66F, rain chance 54%",
+     "Kickoff forecast: wind 5 mph (gusts 13), 66F, rain chance 66%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -110,10 +110,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 4.3,
-     "gust": 9.4,
-     "rain": 54,
-     "temp": 66.4,
+     "wind": 5.3,
+     "gust": 12.8,
+     "rain": 66,
+     "temp": 65.5,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -189,7 +189,7 @@
      -105,
      -116
     ],
-    "total": 233.5,
+    "total": 234.5,
     "total_open": 236.5,
     "home_ml": 243,
     "away_ml": -300,
@@ -301,7 +301,7 @@
      "situational": 0.2,
      "our history": -0.12
     },
-    "total_gap": 1.0,
+    "total_gap": 0.0,
     "stake": 0
    },
    {
@@ -481,7 +481,7 @@
      -117,
      -103
     ],
-    "total": 210.5,
+    "total": 211.5,
     "total_open": 210.5,
     "home_ml": -113,
     "away_ml": -105,
@@ -608,8 +608,8 @@
      "situational": 0.2,
      "our history": -0.12
     },
-    "total_gap": 8.3,
-    "total_lean": "Over 210.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet",
+    "total_gap": 7.3,
+    "total_lean": "Over 211.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet",
     "stake": 0
    },
    {
@@ -628,7 +628,7 @@
      -108,
      -112
     ],
-    "total": 223.5,
+    "total": 222.5,
     "total_open": 221.5,
     "home_ml": -120,
     "away_ml": 101,
@@ -777,7 +777,7 @@
      "situational": 0.5,
      "our history": -0.12
     },
-    "total_gap": 3.2
+    "total_gap": 4.2
    },
    {
     "id": "401910113",
@@ -792,13 +792,13 @@
     "home_line": 4.5,
     "home_line_open": 6.5,
     "spread_odds": [
-     -112,
-     -108
+     -108,
+     -112
     ],
     "total": 225.5,
     "total_open": 222.5,
-    "home_ml": 163,
-    "away_ml": -195,
+    "home_ml": 154,
+    "away_ml": -184,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -6.9,
@@ -829,6 +829,11 @@
     ],
     "inj_away": [
      {
+      "player": "Jaylen Clark",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
       "player": "Terrence Shannon Jr.",
       "pos": "G",
       "status": "Out"
@@ -842,11 +847,6 @@
       "player": "Joan Beringer",
       "pos": "F",
       "status": "Day-To-Day"
-     },
-     {
-      "player": "Jaylen Clark",
-      "pos": "G",
-      "status": "Out"
      },
      {
       "player": "Donte DiVincenzo",
@@ -900,7 +900,7 @@
     "gap_b": -3.0,
     "gap_min": 3.0,
     "pick": "Minnesota Timberwolves -4.5",
-    "price": -112,
+    "price": -108,
     "side": "away",
     "fair_line": -7.2,
     "playable_to": null,
@@ -1590,17 +1590,17 @@
     "time": "Mon 7:30 PM CT",
     "start": "2026-12-15T01:30Z",
     "book": "DraftKings",
-    "line": "HOU -4.5",
-    "home_line": -4.5,
+    "line": "HOU -3.5",
+    "home_line": -3.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -112,
-     -108
+     -111,
+     -109
     ],
-    "total": 213.5,
+    "total": 212.5,
     "total_open": 212.5,
-    "home_ml": -173,
-    "away_ml": 145,
+    "home_ml": -154,
+    "away_ml": 130,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 7.6,
@@ -1617,7 +1617,18 @@
     "venue": "Toyota Center (Houston)",
     "tv": "",
     "indoor": true,
-    "inj_home": [],
+    "inj_home": [
+     {
+      "player": "Alperen Sengun",
+      "pos": "C",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Fred VanVleet",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
     "inj_away": [
      {
       "player": "Miles McBride",
@@ -1663,20 +1674,19 @@
      5.4
     ],
     "decision": "PASS",
-    "reason": "Veto: Star Jalen Brunson (New York Knicks) Day-To-Day",
+    "reason": "Veto: Star Jalen Brunson (New York Knicks) Day-To-Day; Star Alperen Sengun (Houston Rockets) Day-To-Day",
     "flags": [
      "Houston Rockets on a back-to-back",
      "Star Jalen Brunson (New York Knicks) Day-To-Day",
+     "Star Alperen Sengun (Houston Rockets) Day-To-Day",
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
      "Rest: Knicks 2 day(s), Rockets 1 day(s)",
-     "Line moved 1 pts toward Houston Rockets since open (-3.5 to -4.5 home)",
      "Indoors - weather does not matter",
      "Last 5 games agree (our side +5.4 a game, theirs -3.0)"
     ],
     "against": [
-     "Market moved away from this side since open",
      "Our side has less rest"
     ],
     "invalidation": [
@@ -1684,17 +1694,18 @@
     ],
     "total_model": 221.6,
     "veto_sides": [
+     "game",
      "game"
     ],
-    "gap_a": 3.1,
-    "gap_b": 8.2,
-    "gap_min": 8.2,
-    "pick": "Houston Rockets -4.5",
-    "price": -108,
+    "gap_a": 4.1,
+    "gap_b": 9.2,
+    "gap_min": 9.2,
+    "pick": "Houston Rockets -3.5",
+    "price": -109,
     "side": "home",
     "fair_line": -10.2,
     "playable_to": null,
-    "sim_cover": 0.675,
+    "sim_cover": 0.703,
     "history": {
      "adj": -0.09,
      "key": "NBA spread fav",
@@ -1711,20 +1722,20 @@
     "models_agree": false,
     "one_model": true,
     "veto": true,
-    "conf": 3.1,
+    "conf": 2.8,
     "components": {
-     "efficiency": 0.91,
+     "efficiency": 1.0,
      "veto": 0.0,
      "models": 0.5,
-     "starters": 0.75,
+     "starters": 0.0,
      "coaching": 0.5,
-     "against": 0.3,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.2,
      "our history": -0.09
     },
-    "total_gap": 8.1,
-    "total_lean": "Over 213.5 (season scoring says 221.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 9.1,
+    "total_lean": "Over 212.5 (season scoring says 221.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910109",
@@ -2230,11 +2241,11 @@
     "playable_to": null,
     "sim_cover": 0.67,
     "history": {
-     "adj": 0.11,
+     "adj": 0.12,
      "key": "CBB spread dog",
-     "w": 317,
+     "w": 318,
      "l": 247,
-     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
+     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -2255,7 +2266,7 @@
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.11
+     "our history": 0.12
     },
     "total_gap": 1.2
    },
@@ -2342,11 +2353,11 @@
     "playable_to": null,
     "sim_cover": 0.603,
     "history": {
-     "adj": 0.11,
+     "adj": 0.12,
      "key": "CBB spread dog",
-     "w": 317,
+     "w": 318,
      "l": 247,
-     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
+     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -2367,7 +2378,7 @@
      "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.11
+     "our history": 0.12
     },
     "total_gap": 4.8
    },
@@ -2458,11 +2469,11 @@
     "playable_to": null,
     "sim_cover": 0.616,
     "history": {
-     "adj": 0.11,
+     "adj": 0.12,
      "key": "CBB spread dog",
-     "w": 317,
+     "w": 318,
      "l": 247,
-     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
+     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -2483,7 +2494,7 @@
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.11
+     "our history": 0.12
     },
     "total_gap": -2.0
    },
@@ -2575,11 +2586,11 @@
     "playable_to": null,
     "sim_cover": 0.558,
     "history": {
-     "adj": 0.11,
+     "adj": 0.12,
      "key": "CBB spread dog",
-     "w": 317,
+     "w": 318,
      "l": 247,
-     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
+     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -2600,7 +2611,7 @@
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.11
+     "our history": 0.12
     },
     "total_gap": 4.2
    },
@@ -2922,11 +2933,11 @@
     "playable_to": null,
     "sim_cover": 0.532,
     "history": {
-     "adj": 0.11,
+     "adj": 0.12,
      "key": "CBB spread dog",
-     "w": 317,
+     "w": 318,
      "l": 247,
-     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
+     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
     },
     "test_record": {
      "w": 239,
@@ -2947,7 +2958,7 @@
      "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
-     "our history": 0.11
+     "our history": 0.12
     },
     "total_gap": 5.0
    },
@@ -3648,126 +3659,6 @@
     "conf": 6.2,
     "components": {
      "efficiency": 0.78,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.06
-    }
-   },
-   {
-    "id": "401892926",
-    "sport": "NHL",
-    "game": "Buffalo Sabres @ Ottawa Senators",
-    "home": "Ottawa Senators",
-    "away": "Buffalo Sabres",
-    "time": "Mon 1:00 PM CT",
-    "start": "2026-12-14T19:00Z",
-    "book": "DraftKings",
-    "line": "OTT -155",
-    "home_line": -155.0,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -185,
-     154
-    ],
-    "total": 6.5,
-    "total_open": 6.5,
-    "home_ml": -155,
-    "away_ml": 130,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 0.8,
-    "model_b": 0.7,
-    "games_played": [
-     30,
-     33
-    ],
-    "neutral": false,
-    "records": [
-     "14-13-5",
-     "22-9-4"
-    ],
-    "venue": "Canadian Tire Centre",
-    "tv": "ESPN+, NHL Net, MSGB",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Tage Thompson",
-      "Zach Benson"
-     ],
-     [
-      "Tim Stutzle"
-     ]
-    ],
-    "goalies": [
-     "Colten Ellis",
-     "Samuel Ersson"
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     0.6,
-     2.4
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Sabres 2 day(s), Senators 2 day(s)",
-     "Line moved 153.5 pts toward Ottawa Senators since open (-1.5 to -155 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Colten Ellis (Sabres), Samuel Ersson (Senators)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past -167 (our fair price)"
-    ],
-    "total_model": 6.2,
-    "gap_a": 5.8,
-    "gap_b": 2.8,
-    "win_prob": [
-     0.374,
-     0.626
-    ],
-    "market_prob": [
-     0.417,
-     0.583
-    ],
-    "pick": "Ottawa Senators ML (-155)",
-    "price": -155,
-    "side": "home",
-    "gap_min": 5.8,
-    "fair_line": -167,
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": -0.06,
-     "key": "NHL ml",
-     "w": 105,
-     "l": 101,
-     "text": "Our record on NHL ml: 105-101 (last 60 days, recent counts more) -> -0.06 to confidence"
-    },
-    "conf": 6.0,
-    "components": {
-     "efficiency": 0.58,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
