@@ -755,7 +755,7 @@
     },
     "weather": {
      "text": "Partly sunny",
-     "temp": 72
+     "temp": 74
     },
     "total_model": 63.5,
     "gap_a": 4.2,
@@ -1761,7 +1761,7 @@
     },
     "weather": {
      "text": "Partly sunny",
-     "temp": 69
+     "temp": 66
     },
     "total_model": 57.4,
     "gap_a": 7.2,
@@ -3810,7 +3810,7 @@
     "wind": null,
     "weather": {
      "text": "Cloudy",
-     "temp": 74
+     "temp": 73
     },
     "total_model": 50.0,
     "gap_a": -0.4,
@@ -4181,7 +4181,7 @@
     },
     "weather": {
      "text": "Cloudy",
-     "temp": 70
+     "temp": 69
     },
     "total_model": 62.1,
     "gap_a": 1.8,
@@ -4785,7 +4785,7 @@
     },
     "weather": {
      "text": "Intermittent clouds",
-     "temp": 43
+     "temp": 42
     },
     "total_model": 42.5,
     "gap_a": 0.1,
@@ -4920,7 +4920,7 @@
     },
     "weather": {
      "text": "Intermittent clouds",
-     "temp": 59
+     "temp": 61
     },
     "total_model": 55.0,
     "gap_a": -0.6,
@@ -5520,6 +5520,150 @@
   "sport": "NBA",
   "games": [
    {
+    "id": "401910108",
+    "sport": "NBA",
+    "game": "Miami Heat @ Chicago Bulls",
+    "home": "Chicago Bulls",
+    "away": "Miami Heat",
+    "time": "Mon 7:00 PM CT",
+    "start": "2026-12-15T01:00Z",
+    "book": "DraftKings",
+    "line": "MIA -7.5",
+    "home_line": 7.5,
+    "home_line_open": 8.5,
+    "spread_odds": [
+     -112,
+     -108
+    ],
+    "total": 234.5,
+    "total_open": 236.5,
+    "home_ml": 242,
+    "away_ml": -298,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -2.3,
+    "model_b": -2.3,
+    "games_played": [
+     24,
+     24
+    ],
+    "neutral": false,
+    "records": [
+     "16-8",
+     "10-14"
+    ],
+    "venue": "United Center",
+    "tv": "",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Leonard Miller",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Norman Powell",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Caleb Wilson",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Pelle Larsson",
+      "pos": "G",
+      "status": "Day-To-Day"
+     }
+    ],
+    "stars": [
+     [
+      "Bam Adebayo",
+      "Davion Mitchell",
+      "Giannis Antetokounmpo"
+     ],
+     [
+      "Jalen Smith",
+      "Josh Giddey",
+      "Matas Buzelis"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     1
+    ],
+    "form5": [
+     3.4,
+     -4.0
+    ],
+    "decision": "PAPER",
+    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "flags": [
+     "Chicago Bulls on a back-to-back"
+    ],
+    "factors": [
+     "Rest: Heat 2 day(s), Bulls 1 day(s)",
+     "Line moved 1 pts toward Chicago Bulls since open (+8.5 to +7.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Our side has less rest",
+     "Last 5 games point the other way (our side -4.0 a game, theirs +3.4)"
+    ],
+    "invalidation": [
+     "Line moves past +6.8",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 234.5,
+    "gap_a": 5.2,
+    "gap_b": 5.2,
+    "gap_min": 5.2,
+    "pick": "Chicago Bulls +7.5",
+    "price": -108,
+    "side": "home",
+    "fair_line": 2.3,
+    "playable_to": 6.8,
+    "sim_cover": 0.662,
+    "history": {
+     "adj": -0.12,
+     "key": "NBA spread dog",
+     "w": 28,
+     "l": 27,
+     "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.7,
+    "components": {
+     "efficiency": 0.58,
+     "veto": 1.5,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.0,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": -0.12
+    },
+    "total_gap": 0.0,
+    "stake": 0
+   },
+   {
     "id": "401910112",
     "sport": "NBA",
     "game": "Atlanta Hawks @ Phoenix Suns",
@@ -5682,152 +5826,6 @@
      "our history": -0.12
     },
     "total_gap": 4.2
-   },
-   {
-    "id": "401910108",
-    "sport": "NBA",
-    "game": "Miami Heat @ Chicago Bulls",
-    "home": "Chicago Bulls",
-    "away": "Miami Heat",
-    "time": "Mon 7:00 PM CT",
-    "start": "2026-12-15T01:00Z",
-    "book": "DraftKings",
-    "line": "MIA -7.5",
-    "home_line": 7.5,
-    "home_line_open": 8.5,
-    "spread_odds": [
-     -112,
-     -108
-    ],
-    "total": 234.5,
-    "total_open": 236.5,
-    "home_ml": 242,
-    "away_ml": -298,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -2.3,
-    "model_b": -2.3,
-    "games_played": [
-     24,
-     24
-    ],
-    "neutral": false,
-    "records": [
-     "16-8",
-     "10-14"
-    ],
-    "venue": "United Center",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Leonard Miller",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Norman Powell",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Caleb Wilson",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Pelle Larsson",
-      "pos": "G",
-      "status": "Day-To-Day"
-     }
-    ],
-    "stars": [
-     [
-      "Bam Adebayo",
-      "Davion Mitchell",
-      "Giannis Antetokounmpo"
-     ],
-     [
-      "Jalen Smith",
-      "Josh Giddey",
-      "Matas Buzelis",
-      "Norman Powell"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     1
-    ],
-    "form5": [
-     3.4,
-     -4.0
-    ],
-    "decision": "WATCH",
-    "reason": "Both models agree, but confidence 4.9 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
-    "flags": [
-     "Chicago Bulls on a back-to-back",
-     "Star Norman Powell (Chicago Bulls) Out"
-    ],
-    "factors": [
-     "Rest: Heat 2 day(s), Bulls 1 day(s)",
-     "Line moved 1 pts toward Chicago Bulls since open (+8.5 to +7.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Our side has less rest",
-     "Last 5 games point the other way (our side -4.0 a game, theirs +3.4)"
-    ],
-    "invalidation": [
-     "Line moves past +6.8",
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 234.5,
-    "gap_a": 5.2,
-    "gap_b": 5.2,
-    "gap_min": 5.2,
-    "pick": "Chicago Bulls +7.5",
-    "price": -108,
-    "side": "home",
-    "fair_line": 2.3,
-    "playable_to": 6.8,
-    "sim_cover": 0.662,
-    "history": {
-     "adj": -0.12,
-     "key": "NBA spread dog",
-     "w": 28,
-     "l": 27,
-     "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.58,
-     "veto": 1.5,
-     "models": 1.5,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.0,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.12
-    },
-    "total_gap": 0.0,
-    "stake": 0
    },
    {
     "id": "401910106",
@@ -6521,6 +6519,7 @@
      [
       "Derik Queen",
       "Jeremiah Fears",
+      "Michael Porter Jr.",
       "Zion Williamson"
      ],
      [
@@ -6678,8 +6677,7 @@
     "stars": [
      [
       "Day'Ron Sharpe",
-      "Julius Randle",
-      "Michael Porter Jr."
+      "Julius Randle"
      ],
      [
       "Ausar Thompson",
@@ -6924,8 +6922,8 @@
     "home_line": -4.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -109,
-     -111
+     -112,
+     -108
     ],
     "total": 212.5,
     "total_open": 212.5,
@@ -7015,7 +7013,7 @@
     "gap_b": 8.2,
     "gap_min": 8.2,
     "pick": "Houston Rockets -4.5",
-    "price": -111,
+    "price": -108,
     "side": "home",
     "fair_line": -10.2,
     "playable_to": null,
@@ -7287,7 +7285,7 @@
      4.8
     ],
     "decision": "CASH",
-    "reason": "Learned play: graded 6.5 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.5 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "reason": "Locked as a main at 00:25. Learned play: graded 6.5 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.5 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
     "flags": [
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
@@ -7342,7 +7340,9 @@
     },
     "total_gap": 4.5,
     "stake": 10,
-    "learned": true
+    "now_says": "PAPER Northern Colorado Bears +22.5 6.5",
+    "learned": true,
+    "locked": true
    },
    {
     "id": "401921750",
@@ -7405,7 +7405,7 @@
      11.8
     ],
     "decision": "CASH",
-    "reason": "Learned play: graded 6.0 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "reason": "Locked as a main at 00:25. Learned play: graded 6.0 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
     "flags": [
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
@@ -7461,7 +7461,9 @@
     },
     "total_gap": 0.4,
     "stake": 10,
-    "learned": true
+    "now_says": "PAPER Stetson Hatters +30.5 6.0",
+    "learned": true,
+    "locked": true
    },
    {
     "id": "401922235",
@@ -7479,7 +7481,7 @@
      -115,
      -106
     ],
-    "total": 166.5,
+    "total": 167.5,
     "total_open": 165.5,
     "home_ml": 184,
     "away_ml": -225,
@@ -7578,7 +7580,7 @@
      "situational": 0.5,
      "our history": 0.11
     },
-    "total_gap": -3.1
+    "total_gap": -4.1
    },
    {
     "id": "401924924",
