@@ -10,7 +10,7 @@
     "away": "Pittsburgh Steelers",
     "time": "Mon 7:15 PM CT",
     "start": "2026-12-15T01:15Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "JAX -6",
     "home_line": -6.0,
     "home_line_open": -3.0,
@@ -20,8 +20,8 @@
     ],
     "total": 37.5,
     "total_open": 44.5,
-    "home_ml": -286,
-    "away_ml": 234,
+    "home_ml": -277,
+    "away_ml": 227,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 5.1,
@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Steelers 8 day(s), Jaguars 8 day(s)",
      "Line moved 3 pts toward Jacksonville Jaguars since open (-3 to -6 home)",
-     "Kickoff forecast: wind 4 mph (gusts 9), 66F, rain chance 43%",
+     "Kickoff forecast: wind 4 mph (gusts 9), 66F, rain chance 54%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -112,7 +112,7 @@
     "wind": {
      "wind": 4.3,
      "gust": 9.4,
-     "rain": 43,
+     "rain": 54,
      "temp": 66.4,
      "src": "Open-Meteo"
     },
@@ -181,7 +181,7 @@
     "away": "Miami Heat",
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-15T01:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MIA -8.5",
     "home_line": 8.5,
     "home_line_open": 8.5,
@@ -305,6 +305,166 @@
     "stake": 0
    },
    {
+    "id": "401910107",
+    "sport": "NBA",
+    "game": "Washington Wizards @ Boston Celtics",
+    "home": "Boston Celtics",
+    "away": "Washington Wizards",
+    "time": "Mon 6:30 PM CT",
+    "start": "2026-12-15T00:30Z",
+    "book": "Draft Kings",
+    "line": "BOS -7.5",
+    "home_line": -7.5,
+    "home_line_open": -11.5,
+    "spread_odds": [
+     -110,
+     -110
+    ],
+    "total": 213.5,
+    "total_open": 213.5,
+    "home_ml": -280,
+    "away_ml": 229,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 13.6,
+    "model_b": 12.5,
+    "games_played": [
+     25,
+     26
+    ],
+    "neutral": false,
+    "records": [
+     "9-16",
+     "17-8"
+    ],
+    "venue": "TD Garden",
+    "tv": "MNMT",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Mitchell Robinson",
+      "pos": "C",
+      "status": "Out"
+     },
+     {
+      "player": "Payton Pritchard",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Jayson Tatum",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Kyshawn George",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Tristan Vukcevic",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Justin Champagnie",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Jamir Watkins",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Anthony Davis",
+      "Trae Young"
+     ],
+     [
+      "Derrick White",
+      "Jayson Tatum",
+      "Neemias Queta",
+      "Paul George"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     1
+    ],
+    "form5": [
+     -3.6,
+     10.8
+    ],
+    "decision": "PAPER",
+    "reason": "Both models agree, but confidence 5.6 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "flags": [
+     "Boston Celtics on a back-to-back",
+     "Star Jayson Tatum (Boston Celtics) Out"
+    ],
+    "factors": [
+     "Rest: Wizards 2 day(s), Celtics 1 day(s)",
+     "Line moved 4 pts toward Washington Wizards since open (-11.5 to -7.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)",
+     "Last 5 games agree (our side +10.8 a game, theirs -3.6)"
+    ],
+    "against": [
+     "Our side has less rest"
+    ],
+    "invalidation": [
+     "Line moves past -8",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 218.5,
+    "gap_a": 6.1,
+    "gap_b": 5.0,
+    "gap_min": 5.0,
+    "pick": "Boston Celtics -7.5",
+    "price": -110,
+    "side": "home",
+    "fair_line": -13.0,
+    "playable_to": -8.0,
+    "sim_cover": 0.671,
+    "history": {
+     "adj": -0.09,
+     "key": "NBA spread fav",
+     "w": 26,
+     "l": 29,
+     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.6,
+    "components": {
+     "efficiency": 0.56,
+     "veto": 1.5,
+     "models": 1.5,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": -0.09
+    },
+    "total_gap": 5.0,
+    "stake": 0
+   },
+   {
     "id": "401910112",
     "sport": "NBA",
     "game": "Atlanta Hawks @ Phoenix Suns",
@@ -312,7 +472,7 @@
     "away": "Atlanta Hawks",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-15T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "PHX -1.5",
     "home_line": -1.5,
     "home_line_open": -2.5,
@@ -479,7 +639,7 @@
     "away": "Minnesota Timberwolves",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-15T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MIN -4.5",
     "home_line": 4.5,
     "home_line_open": 6.5,
@@ -628,143 +788,6 @@
     "total_gap": -1.0
    },
    {
-    "id": "401910104",
-    "sport": "NBA",
-    "game": "Toronto Raptors @ Charlotte Hornets",
-    "home": "Charlotte Hornets",
-    "away": "Toronto Raptors",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "TOR -1.5",
-    "home_line": 1.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 210.5,
-    "total_open": 210.5,
-    "home_ml": 100,
-    "away_ml": -119,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -3.2,
-    "model_b": -3.4,
-    "games_played": [
-     24,
-     23
-    ],
-    "neutral": false,
-    "records": [
-     "10-14",
-     "6-17"
-    ],
-    "venue": "Spectrum Center",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Kon Knueppel",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Collin Murray-Boyles",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Trayce Jackson-Davis",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Immanuel Quickley",
-      "Jakob Poeltl",
-      "RJ Barrett",
-      "Scottie Barnes"
-     ],
-     [
-      "Brandon Miller",
-      "Coby White",
-      "Moussa Diabate",
-      "Naz Reid"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     2
-    ],
-    "form5": [
-     -1.0,
-     -1.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Toronto Raptors on a back-to-back"
-    ],
-    "factors": [
-     "Rest: Raptors 1 day(s), Hornets 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Our side has less rest"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 218.8,
-    "gap_a": -1.7,
-    "gap_b": -1.9,
-    "gap_min": 1.9,
-    "pick": "Toronto Raptors -1.5",
-    "price": -108,
-    "side": "away",
-    "fair_line": -3.3,
-    "playable_to": null,
-    "sim_cover": 0.557,
-    "history": {
-     "adj": -0.09,
-     "key": "NBA spread fav",
-     "w": 26,
-     "l": 29,
-     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.5,
-    "components": {
-     "efficiency": 0.21,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.09
-    },
-    "total_gap": 8.3,
-    "total_lean": "Over 210.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401910110",
     "sport": "NBA",
     "game": "Golden State Warriors @ Memphis Grizzlies",
@@ -772,7 +795,7 @@
     "away": "Golden State Warriors",
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-15T01:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "GS -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -945,7 +968,7 @@
     "away": "New Orleans Pelicans",
     "time": "Mon 9:00 PM CT",
     "start": "2026-12-15T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "LAL -6.5",
     "home_line": -6.5,
     "home_line_open": -6.5,
@@ -1079,18 +1102,18 @@
     "away": "Brooklyn Nets",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DET -8.5",
     "home_line": -8.5,
     "home_line_open": -8.5,
     "spread_odds": [
-     -115,
-     -105
+     null,
+     null
     ],
     "total": 213.5,
     "total_open": 212.5,
-    "home_ml": -325,
-    "away_ml": 262,
+    "home_ml": null,
+    "away_ml": null,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 10.6,
@@ -1194,7 +1217,7 @@
     "gap_b": -1.6,
     "gap_min": 2.1,
     "pick": "Detroit Pistons -8.5",
-    "price": -105,
+    "price": -110,
     "side": "home",
     "fair_line": -8.8,
     "playable_to": null,
@@ -1231,6 +1254,149 @@
     "total_lean": "Over 213.5 (season scoring says 222.5) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401910104",
+    "sport": "NBA",
+    "game": "Toronto Raptors @ Charlotte Hornets",
+    "home": "Charlotte Hornets",
+    "away": "Toronto Raptors",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-15T00:00Z",
+    "book": "Draft Kings",
+    "line": "TOR -1.5",
+    "home_line": 1.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     -101,
+     -120
+    ],
+    "total": 210.5,
+    "total_open": 210.5,
+    "home_ml": -107,
+    "away_ml": -111,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -3.2,
+    "model_b": -3.4,
+    "games_played": [
+     24,
+     23
+    ],
+    "neutral": false,
+    "records": [
+     "10-14",
+     "6-17"
+    ],
+    "venue": "Spectrum Center",
+    "tv": "",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Kon Knueppel",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Collin Murray-Boyles",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "RJ Barrett",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Trayce Jackson-Davis",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Immanuel Quickley",
+      "Jakob Poeltl",
+      "RJ Barrett",
+      "Scottie Barnes"
+     ],
+     [
+      "Brandon Miller",
+      "Coby White",
+      "Moussa Diabate",
+      "Naz Reid"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     1,
+     2
+    ],
+    "form5": [
+     -1.0,
+     -1.0
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [
+     "Toronto Raptors on a back-to-back",
+     "Star RJ Barrett (Toronto Raptors) Out"
+    ],
+    "factors": [
+     "Rest: Raptors 1 day(s), Hornets 2 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Our side has less rest"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 218.8,
+    "gap_a": -1.7,
+    "gap_b": -1.9,
+    "gap_min": 1.9,
+    "pick": "Toronto Raptors -1.5",
+    "price": -101,
+    "side": "away",
+    "fair_line": -3.3,
+    "playable_to": null,
+    "sim_cover": 0.557,
+    "history": {
+     "adj": -0.09,
+     "key": "NBA spread fav",
+     "w": 26,
+     "l": 29,
+     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 3.7,
+    "components": {
+     "efficiency": 0.21,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.2,
+     "our history": -0.09
+    },
+    "total_gap": 8.3,
+    "total_lean": "Over 210.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401910106",
     "sport": "NBA",
     "game": "Philadelphia 76ers @ Orlando Magic",
@@ -1238,7 +1404,7 @@
     "away": "Philadelphia 76ers",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "PHI -2.5",
     "home_line": 2.5,
     "home_line_open": 2.5,
@@ -1418,7 +1584,7 @@
     "away": "New York Knicks",
     "time": "Mon 7:30 PM CT",
     "start": "2026-12-15T01:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "HOU -4.5",
     "home_line": -4.5,
     "home_line_open": -3.5,
@@ -1426,10 +1592,10 @@
      -112,
      -108
     ],
-    "total": 212.5,
+    "total": 213.5,
     "total_open": 212.5,
-    "home_ml": -179,
-    "away_ml": 150,
+    "home_ml": -173,
+    "away_ml": 145,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 7.6,
@@ -1552,8 +1718,8 @@
      "situational": 0.2,
      "our history": -0.09
     },
-    "total_gap": 9.1,
-    "total_lean": "Over 212.5 (season scoring says 221.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 8.1,
+    "total_lean": "Over 213.5 (season scoring says 221.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401910109",
@@ -1563,7 +1729,7 @@
     "away": "Milwaukee Bucks",
     "time": "Mon 7:00 PM CT",
     "start": "2026-12-15T01:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "DAL -7.5",
     "home_line": -7.5,
     "home_line_open": -6.5,
@@ -1722,175 +1888,6 @@
      "our history": -0.09
     },
     "total_gap": -3.7
-   },
-   {
-    "id": "401910107",
-    "sport": "NBA",
-    "game": "Washington Wizards @ Boston Celtics",
-    "home": "Boston Celtics",
-    "away": "Washington Wizards",
-    "time": "Mon 6:30 PM CT",
-    "start": "2026-12-15T00:30Z",
-    "book": "DraftKings",
-    "line": "BOS -8.5",
-    "home_line": -8.5,
-    "home_line_open": -11.5,
-    "spread_odds": [
-     -105,
-     -116
-    ],
-    "total": 214.5,
-    "total_open": 213.5,
-    "home_ml": -368,
-    "away_ml": 293,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 13.6,
-    "model_b": 12.5,
-    "games_played": [
-     25,
-     26
-    ],
-    "neutral": false,
-    "records": [
-     "9-16",
-     "17-8"
-    ],
-    "venue": "TD Garden",
-    "tv": "MNMT",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Jayson Tatum",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Neemias Queta",
-      "pos": "C",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Payton Pritchard",
-      "pos": "G",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Paul George",
-      "pos": "F",
-      "status": "Day-To-Day"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Kyshawn George",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Tristan Vukcevic",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Justin Champagnie",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jamir Watkins",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Anthony Davis",
-      "Trae Young"
-     ],
-     [
-      "Derrick White",
-      "Jayson Tatum",
-      "Neemias Queta",
-      "Paul George"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     1
-    ],
-    "form5": [
-     -3.6,
-     10.8
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Star Jayson Tatum (Boston Celtics) Out; Star Neemias Queta (Boston Celtics) Day-To-Day; Star Paul George (Boston Celtics) Day-To-Day",
-    "flags": [
-     "Boston Celtics on a back-to-back",
-     "Star Jayson Tatum (Boston Celtics) Out",
-     "Star Neemias Queta (Boston Celtics) Day-To-Day",
-     "Star Paul George (Boston Celtics) Day-To-Day"
-    ],
-    "factors": [
-     "Rest: Wizards 2 day(s), Celtics 1 day(s)",
-     "Line moved 3 pts toward Washington Wizards since open (-11.5 to -8.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +10.8 a game, theirs -3.6)"
-    ],
-    "against": [
-     "Our side has less rest"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 218.5,
-    "veto_sides": [
-     "game",
-     "game"
-    ],
-    "gap_a": 5.1,
-    "gap_b": 4.0,
-    "gap_min": 5.1,
-    "pick": "Boston Celtics -8.5",
-    "price": -116,
-    "side": "home",
-    "fair_line": -13.0,
-    "playable_to": null,
-    "sim_cover": 0.641,
-    "history": {
-     "adj": -0.09,
-     "key": "NBA spread fav",
-     "w": 26,
-     "l": 29,
-     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 2.3,
-    "components": {
-     "efficiency": 0.56,
-     "veto": 0.0,
-     "models": 0.5,
-     "starters": 0.0,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.09
-    },
-    "total_gap": 4.0
    }
   ],
   "n_past": 370,
@@ -1900,6 +1897,127 @@
   "sport": "CBB",
   "games": [
    {
+    "id": "401921750",
+    "sport": "CBB",
+    "game": "Stetson Hatters @ Cincinnati Bearcats",
+    "home": "Cincinnati Bearcats",
+    "away": "Stetson Hatters",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-15T00:00Z",
+    "book": "Draft Kings",
+    "line": "CIN -30.5",
+    "home_line": -30.5,
+    "home_line_open": -30.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 147.5,
+    "total_open": 144.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 25.7,
+    "model_b": 17.4,
+    "games_played": [
+     10,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "3-7",
+     "9-1"
+    ],
+    "venue": "Fifth Third Arena (OH)",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Collin Kuhl",
+      "Thiago Sucatzky"
+     ],
+     [
+      "Elijah Perryman",
+      "Tyler Tejada"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     9,
+     9
+    ],
+    "form5": [
+     -2.8,
+     11.8
+    ],
+    "decision": "CASH",
+    "reason": "Locked as a main at 00:25. Learned play: graded 6.0 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Hatters 9 day(s), Bearcats 9 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "One model is only barely past the bar",
+     "Last 5 games point the other way (our side -2.8 a game, theirs +11.8)"
+    ],
+    "invalidation": [
+     "Line moves past +30.2",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 147.9,
+    "gap_a": -4.8,
+    "gap_b": -13.1,
+    "gap_min": 4.8,
+    "pick": "Stetson Hatters +30.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 21.5,
+    "playable_to": 30.2,
+    "sim_cover": 0.793,
+    "history": {
+     "adj": 0.11,
+     "key": "CBB spread dog",
+     "w": 317,
+     "l": 247,
+     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 6.0,
+    "components": {
+     "efficiency": 0.54,
+     "veto": 1.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.11
+    },
+    "total_gap": 0.4,
+    "stake": 10,
+    "now_says": "PAPER Stetson Hatters +30.5 6.0",
+    "learned": true,
+    "locked": true
+   },
+   {
     "id": "401921730",
     "sport": "CBB",
     "game": "Northern Colorado Bears @ Stanford Cardinal",
@@ -1907,7 +2025,7 @@
     "away": "Northern Colorado Bears",
     "time": "Mon 9:00 PM CT",
     "start": "2026-12-15T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "STAN -21.5",
     "home_line": -21.5,
     "home_line_open": -22.5,
@@ -2030,7 +2148,7 @@
     "away": "Winthrop Eagles",
     "time": "Mon 7:30 PM CT",
     "start": "2026-12-15T01:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "WYO -21.5",
     "home_line": -21.5,
     "home_line_open": -20.5,
@@ -2137,51 +2255,53 @@
     "total_gap": 1.2
    },
    {
-    "id": "401921750",
+    "id": "401921737",
     "sport": "CBB",
-    "game": "Stetson Hatters @ Cincinnati Bearcats",
-    "home": "Cincinnati Bearcats",
-    "away": "Stetson Hatters",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "CIN -29.5",
-    "home_line": -29.5,
-    "home_line_open": -30.5,
+    "game": "Arizona State Sun Devils @ Oregon State Beavers",
+    "home": "Oregon State Beavers",
+    "away": "Arizona State Sun Devils",
+    "time": "Mon 9:00 PM CT",
+    "start": "2026-12-15T03:00Z",
+    "book": "Draft Kings",
+    "line": "ASU -1.5",
+    "home_line": 1.5,
+    "home_line_open": 1.5,
     "spread_odds": [
-     -104,
-     -116
+     105,
+     -127
     ],
-    "total": 147.5,
-    "total_open": 144.5,
-    "home_ml": null,
-    "away_ml": null,
+    "total": 154.5,
+    "total_open": 151.5,
+    "home_ml": -112,
+    "away_ml": -108,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
-    "model_a": 25.7,
-    "model_b": 17.4,
+    "model_a": 2.2,
+    "model_b": 5.9,
     "games_played": [
      10,
-     10
+     11
     ],
     "neutral": false,
     "records": [
-     "3-7",
-     "9-1"
+     "8-2",
+     "11-0"
     ],
-    "venue": "Fifth Third Arena (OH)",
-    "tv": "ESPN+",
+    "venue": "Gill Coliseum",
+    "tv": "CBSSN",
     "indoor": true,
     "inj_home": [],
     "inj_away": [],
     "stars": [
      [
-      "Collin Kuhl",
-      "Thiago Sucatzky"
+      "Dillan Shaw",
+      "Joel Foxwell",
+      "Paulius Murauskas"
      ],
      [
-      "Elijah Perryman",
-      "Tyler Tejada"
+      "Daniel Freitag",
+      "Josiah Lake II",
+      "Xavion Staton"
      ]
     ],
     "goalies": [
@@ -2189,40 +2309,37 @@
      null
     ],
     "rest": [
-     9,
-     9
+     6,
+     3
     ],
     "form5": [
-     -2.8,
-     11.8
+     7.2,
+     13.4
     ],
-    "decision": "CASH",
-    "reason": "Locked as a main at 00:25. Learned play: graded 6.0 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
-     "Rest: Hatters 9 day(s), Bearcats 9 day(s)",
-     "Line moved 1 pts toward Stetson Hatters since open (-30.5 to -29.5 home)",
-     "Indoors - weather does not matter"
+     "Rest: Devils 6 day(s), Beavers 3 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +13.4 a game, theirs +7.2)"
     ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -2.8 a game, theirs +11.8)"
-    ],
+    "against": [],
     "invalidation": [
      "Key starter news (CBB injury reports are thin - check before tip)"
     ],
-    "total_model": 147.9,
-    "gap_a": -3.8,
-    "gap_b": -12.1,
-    "gap_min": 12.1,
-    "pick": "Stetson Hatters +30.5",
-    "price": -104,
-    "side": "away",
-    "fair_line": 21.5,
-    "playable_to": 30.2,
-    "sim_cover": 0.766,
+    "total_model": 156.2,
+    "gap_a": 3.7,
+    "gap_b": 7.4,
+    "gap_min": 7.4,
+    "pick": "Oregon State Beavers +1.5",
+    "price": -127,
+    "side": "home",
+    "fair_line": -4.0,
+    "playable_to": null,
+    "sim_cover": 0.693,
     "history": {
      "adj": 0.11,
      "key": "CBB spread dog",
@@ -2239,23 +2356,19 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 6.0,
+    "conf": 5.9,
     "components": {
-     "efficiency": 0.54,
+     "efficiency": 0.82,
      "veto": 1.0,
-     "models": 1.5,
+     "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 0.3,
+     "against": 1.0,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.11
     },
-    "total_gap": 0.4,
-    "now_says": "WATCH Stetson Hatters +29.5 5.4",
-    "stake": 10,
-    "learned": true,
-    "locked": true
+    "total_gap": 1.7
    },
    {
     "id": "401926860",
@@ -2265,7 +2378,7 @@
     "away": "Towson Tigers",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "TOW -1.5",
     "home_line": 1.5,
     "home_line_open": 1.5,
@@ -2377,7 +2490,7 @@
     "away": "Charleston Cougars",
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-15T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "COFC -1.5",
     "home_line": 1.5,
     "home_line_open": -1.5,
@@ -2493,7 +2606,7 @@
     "away": "Santa Clara Broncos",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-15T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "SCU -3.5",
     "home_line": 3.5,
     "home_line_open": 4.5,
@@ -2610,7 +2723,7 @@
     "away": "Northwestern State Demons",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UTM -8.5",
     "home_line": -8.5,
     "home_line_open": -10.5,
@@ -2719,123 +2832,6 @@
     "total_lean": "Over 131.5 (season scoring says 149.6) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401921737",
-    "sport": "CBB",
-    "game": "Arizona State Sun Devils @ Oregon State Beavers",
-    "home": "Oregon State Beavers",
-    "away": "Arizona State Sun Devils",
-    "time": "Mon 9:00 PM CT",
-    "start": "2026-12-15T03:00Z",
-    "book": "DraftKings",
-    "line": "ORST -1.5",
-    "home_line": -1.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -126,
-     104
-    ],
-    "total": 154.5,
-    "total_open": 151.5,
-    "home_ml": -115,
-    "away_ml": -105,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 2.2,
-    "model_b": 5.9,
-    "games_played": [
-     10,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "8-2",
-     "11-0"
-    ],
-    "venue": "Gill Coliseum",
-    "tv": "CBSSN",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Dillan Shaw",
-      "Joel Foxwell",
-      "Paulius Murauskas"
-     ],
-     [
-      "Daniel Freitag",
-      "Josiah Lake II",
-      "Xavion Staton"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     6,
-     3
-    ],
-    "form5": [
-     7.2,
-     13.4
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Devils 6 day(s), Beavers 3 day(s)",
-     "Line moved 3 pts toward Oregon State Beavers since open (+1.5 to -1.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +13.4 a game, theirs +7.2)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 156.2,
-    "gap_a": 0.7,
-    "gap_b": 4.4,
-    "gap_min": 4.4,
-    "pick": "Oregon State Beavers -1.5",
-    "price": 104,
-    "side": "home",
-    "fair_line": -4.0,
-    "playable_to": null,
-    "sim_cover": 0.591,
-    "history": {
-     "adj": -0.19,
-     "key": "CBB spread fav",
-     "w": 32,
-     "l": 39,
-     "text": "Our record on CBB spread fav: 32-39 (last 60 days, recent counts more) -> -0.19 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.49,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.19
-    },
-    "total_gap": 1.7
-   },
-   {
     "id": "401925945",
     "sport": "CBB",
     "game": "Denver Pioneers @ Utah Tech Trailblazers",
@@ -2843,7 +2839,7 @@
     "away": "Denver Pioneers",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-15T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UTU -1.5",
     "home_line": -1.5,
     "home_line_open": -2.5,
@@ -2958,7 +2954,7 @@
     "away": "California Baptist Lancers",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-15T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "UCD -2.5",
     "home_line": -2.5,
     "home_line_open": -1.5,
@@ -3285,7 +3281,7 @@
     "away": "Edmonton Oilers",
     "time": "Mon 6:30 PM CT",
     "start": "2026-12-15T00:30Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "MTL -115",
     "home_line": -115.0,
     "home_line_open": -1.5,
@@ -3415,7 +3411,7 @@
     "away": "Utah Mammoth",
     "time": "Mon 8:00 PM CT",
     "start": "2026-12-15T02:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "COL -148",
     "home_line": -148.0,
     "home_line_open": -1.5,
@@ -3550,7 +3546,7 @@
     "away": "Vancouver Canucks",
     "time": "Mon 9:00 PM CT",
     "start": "2026-12-15T03:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "SJ -218",
     "home_line": -218.0,
     "home_line_open": -1.5,
@@ -3670,7 +3666,7 @@
     "away": "Buffalo Sabres",
     "time": "Mon 1:00 PM CT",
     "start": "2026-12-14T19:00Z",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "line": "OTT -155",
     "home_line": -155.0,
     "home_line_open": -1.5,
@@ -3790,18 +3786,18 @@
     "away": "Florida Panthers",
     "time": "Mon 6:00 PM CT",
     "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "FLA -125",
-    "home_line": 125.0,
+    "book": "Draft Kings",
+    "line": "FLA -122",
+    "home_line": 122.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     195,
-     -238
+     200,
+     -245
     ],
     "total": 5.5,
     "total_open": 5.5,
-    "home_ml": 105,
-    "away_ml": -125,
+    "home_ml": 102,
+    "away_ml": -122,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.4,
@@ -3830,11 +3826,6 @@
       "player": "Matthew Tkachuk",
       "pos": "LW",
       "status": "Out"
-     },
-     {
-      "player": "Lars Eller",
-      "pos": "C",
-      "status": "Day-To-Day"
      }
     ],
     "stars": [
@@ -3866,7 +3857,7 @@
     ],
     "factors": [
      "Rest: Panthers 2 day(s), Flyers 3 day(s)",
-     "Line moved 123.5 pts toward Florida Panthers since open (+1.5 to +125 home)",
+     "Line moved 120.5 pts toward Florida Panthers since open (+1.5 to +122 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Akira Schmid (Panthers), Joseph Woll (Flyers)"
     ],
@@ -3876,20 +3867,20 @@
      "Price moves past -160 (our fair price)"
     ],
     "total_model": 6.1,
-    "gap_a": -3.8,
-    "gap_b": -12.8,
+    "gap_a": -4.4,
+    "gap_b": -13.4,
     "win_prob": [
      0.615,
      0.385
     ],
     "market_prob": [
-     0.532,
-     0.468
+     0.526,
+     0.474
     ],
-    "pick": "Florida Panthers ML (-125)",
-    "price": -125,
+    "pick": "Florida Panthers ML (-122)",
+    "price": -122,
     "side": "away",
-    "gap_min": 12.8,
+    "gap_min": 13.4,
     "fair_line": -160,
     "models_agree": false,
     "one_model": true,
