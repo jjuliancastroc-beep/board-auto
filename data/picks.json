@@ -91237,9 +91237,10 @@
   "final": null,
   "close": null,
   "clv": null,
-  "review": "HOLD",
+  "review": "PULL",
   "review_log": [
-   "12/14 12:25 AM: checked line and injuries - no change"
+   "12/14 12:25 AM: checked line and injuries - no change",
+   "12/14 11:40 AM: PULL - goalie change: Panthers now Akira Schmid (was Jacob Markstrom)"
   ]
  },
  {
@@ -91319,6 +91320,85 @@
   "review": "HOLD",
   "review_log": [
    "12/14 12:25 AM: checked line and injuries - no change"
+  ]
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401892926",
+  "sport": "NHL",
+  "game": "Buffalo Sabres @ Ottawa Senators",
+  "home": "Ottawa Senators",
+  "away": "Buffalo Sabres",
+  "start": "2026-12-14T19:00Z",
+  "pick": "Ottawa Senators ML (-155)",
+  "decision": "WATCH",
+  "stake": null,
+  "conf": 6.0,
+  "components": {
+   "efficiency": 0.58,
+   "veto": 1.5,
+   "models": 0.5,
+   "starters": 1.5,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": -0.06
+  },
+  "gap_a": 5.8,
+  "gap_b": 2.8,
+  "gap_min": 5.8,
+  "price": -155,
+  "fair_line": -167,
+  "playable_to": null,
+  "side": "home",
+  "home_line": -155.0,
+  "home_ml": -155,
+  "away_ml": 130,
+  "flags": [],
+  "against": [],
+  "invalidation": [
+   "A different goalie starts for either team",
+   "Price moves past -167 (our fair price)"
+  ],
+  "reason": "Only one model clears the bar - never a bet by itself.",
+  "model_a": 0.8,
+  "model_b": 0.7,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 157,
+   "l": 175,
+   "n": 332,
+   "win": 0.473,
+   "units": -9.79,
+   "roi": -0.029
+  },
+  "tier": null,
+  "day": null,
+  "book": "DraftKings",
+  "goalies": [
+   "Colten Ellis",
+   "Samuel Ersson"
+  ],
+  "history": {
+   "adj": -0.06,
+   "key": "NHL ml",
+   "w": 105,
+   "l": 101,
+   "text": "Our record on NHL ml: 105-101 (last 60 days, recent counts more) -> -0.06 to confidence"
+  },
+  "date": "2026-12-14",
+  "line_at_pick": "OTT -155",
+  "logged_at": "11:40",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/14 11:40 AM: checked line and injuries - no change"
   ]
  }
 ]

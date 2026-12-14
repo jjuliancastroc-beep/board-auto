@@ -102,7 +102,7 @@
     "factors": [
      "Rest: Steelers 8 day(s), Jaguars 8 day(s)",
      "Line moved 3 pts toward Jacksonville Jaguars since open (-3 to -6 home)",
-     "Kickoff forecast: wind 6 mph (gusts 10), 66F, rain chance 43%",
+     "Kickoff forecast: wind 4 mph (gusts 9), 66F, rain chance 43%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -110,10 +110,10 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 6.5,
-     "gust": 10.5,
+     "wind": 4.3,
+     "gust": 9.4,
      "rain": 43,
-     "temp": 66.5,
+     "temp": 66.4,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -189,7 +189,7 @@
      -105,
      -116
     ],
-    "total": 232.5,
+    "total": 233.5,
     "total_open": 236.5,
     "home_ml": 243,
     "away_ml": -300,
@@ -221,13 +221,7 @@
       "status": "Out"
      }
     ],
-    "inj_away": [
-     {
-      "player": "Pelle Larsson",
-      "pos": "G",
-      "status": "Day-To-Day"
-     }
-    ],
+    "inj_away": [],
     "stars": [
      [
       "Bam Adebayo",
@@ -307,7 +301,7 @@
      "situational": 0.2,
      "our history": -0.12
     },
-    "total_gap": 2.0,
+    "total_gap": 1.0,
     "stake": 0
    },
    {
@@ -478,177 +472,6 @@
     "total_gap": 3.2
    },
    {
-    "id": "401910106",
-    "sport": "NBA",
-    "game": "Philadelphia 76ers @ Orlando Magic",
-    "home": "Orlando Magic",
-    "away": "Philadelphia 76ers",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "PHI -1.5",
-    "home_line": 1.5,
-    "home_line_open": 2.5,
-    "spread_odds": [
-     -117,
-     -103
-    ],
-    "total": 210.5,
-    "total_open": 210.5,
-    "home_ml": 113,
-    "away_ml": -134,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 2.0,
-    "model_b": 8.5,
-    "games_played": [
-     26,
-     23
-    ],
-    "neutral": false,
-    "records": [
-     "18-8",
-     "12-11"
-    ],
-    "venue": "Kia Center",
-    "tv": "NBCSN",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Franz Wagner",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Izaiyah Nelson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Noah Penda",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jonathan Isaac",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Paolo Banchero",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Dominick Barlow",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Jaylen Brown",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Dean Wade",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Ariel Hukporti",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jaylen Brown",
-      "Joel Embiid",
-      "LeBron James",
-      "Tyrese Maxey"
-     ],
-     [
-      "Anthony Black",
-      "Desmond Bane",
-      "Franz Wagner",
-      "Wendell Carter Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -4.4,
-     8.2
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "Star Jaylen Brown (Philadelphia 76ers) Out",
-     "Star Franz Wagner (Orlando Magic) Out",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: 76ers 2 day(s), Magic 2 day(s)",
-     "Line moved 1 pts toward Orlando Magic since open (+2.5 to +1.5 home)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +8.2 a game, theirs -4.4)"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 220.3,
-    "gap_a": 3.5,
-    "gap_b": 10.0,
-    "gap_min": 10.0,
-    "pick": "Orlando Magic +1.5",
-    "price": -103,
-    "side": "home",
-    "fair_line": -5.3,
-    "playable_to": null,
-    "sim_cover": 0.706,
-    "history": {
-     "adj": -0.12,
-     "key": "NBA spread dog",
-     "w": 28,
-     "l": 27,
-     "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 4.0,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 0.0,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.12
-    },
-    "total_gap": 9.8,
-    "total_lean": "Over 210.5 (season scoring says 220.3) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401910113",
     "sport": "NBA",
     "game": "Minnesota Timberwolves @ Utah Jazz",
@@ -664,7 +487,7 @@
      -112,
      -108
     ],
-    "total": 224.5,
+    "total": 225.5,
     "total_open": 222.5,
     "home_ml": 163,
     "away_ml": -195,
@@ -802,7 +625,7 @@
      "situational": 0.5,
      "our history": -0.09
     },
-    "total_gap": 0.0
+    "total_gap": -1.0
    },
    {
     "id": "401910104",
@@ -1408,6 +1231,186 @@
     "total_lean": "Over 213.5 (season scoring says 222.5) - WATCH only, totals have no past-games test yet"
    },
    {
+    "id": "401910106",
+    "sport": "NBA",
+    "game": "Philadelphia 76ers @ Orlando Magic",
+    "home": "Orlando Magic",
+    "away": "Philadelphia 76ers",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-15T00:00Z",
+    "book": "DraftKings",
+    "line": "PHI -2.5",
+    "home_line": 2.5,
+    "home_line_open": 2.5,
+    "spread_odds": [
+     -104,
+     -116
+    ],
+    "total": 210.5,
+    "total_open": 210.5,
+    "home_ml": 112,
+    "away_ml": -133,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 2.0,
+    "model_b": 8.5,
+    "games_played": [
+     26,
+     23
+    ],
+    "neutral": false,
+    "records": [
+     "18-8",
+     "12-11"
+    ],
+    "venue": "Kia Center",
+    "tv": "NBCSN",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Franz Wagner",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Izaiyah Nelson",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Noah Penda",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Jonathan Isaac",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Paolo Banchero",
+      "pos": "F",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Joel Embiid",
+      "pos": "C",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Dominick Barlow",
+      "pos": "F",
+      "status": "Day-To-Day"
+     },
+     {
+      "player": "Jaylen Brown",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Dean Wade",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Ariel Hukporti",
+      "pos": "C",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Jaylen Brown",
+      "Joel Embiid",
+      "LeBron James",
+      "Tyrese Maxey"
+     ],
+     [
+      "Anthony Black",
+      "Desmond Bane",
+      "Franz Wagner",
+      "Wendell Carter Jr."
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     -4.4,
+     8.2
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Star Joel Embiid (Philadelphia 76ers) Day-To-Day; Star Jaylen Brown (Philadelphia 76ers) Out; Star Franz Wagner (Orlando Magic) Out",
+    "flags": [
+     "Star Joel Embiid (Philadelphia 76ers) Day-To-Day",
+     "Star Jaylen Brown (Philadelphia 76ers) Out",
+     "Star Franz Wagner (Orlando Magic) Out",
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: 76ers 2 day(s), Magic 2 day(s)",
+     "Indoors - weather does not matter",
+     "Last 5 games agree (our side +8.2 a game, theirs -4.4)"
+    ],
+    "against": [
+     "One model is only barely past the bar"
+    ],
+    "invalidation": [
+     "Line moves past +2.5",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 220.3,
+    "veto_sides": [
+     "game"
+    ],
+    "gap_a": 4.5,
+    "gap_b": 11.0,
+    "gap_min": 4.5,
+    "pick": "Orlando Magic +2.5",
+    "price": -116,
+    "side": "home",
+    "fair_line": -5.3,
+    "playable_to": 2.5,
+    "sim_cover": 0.733,
+    "history": {
+     "adj": -0.12,
+     "key": "NBA spread dog",
+     "w": 28,
+     "l": 27,
+     "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 3.5,
+    "components": {
+     "efficiency": 0.5,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 0.0,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.12
+    },
+    "total_gap": 9.8,
+    "total_lean": "Over 210.5 (season scoring says 220.3) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401910111",
     "sport": "NBA",
     "game": "New York Knicks @ Houston Rockets",
@@ -1622,11 +1625,6 @@
     ],
     "inj_away": [
      {
-      "player": "Kasparas Jakucionis",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
       "player": "Gary Trent Jr.",
       "pos": "G",
       "status": "Day-To-Day"
@@ -1738,13 +1736,13 @@
     "home_line": -8.5,
     "home_line_open": -11.5,
     "spread_odds": [
-     -107,
-     -112
+     -105,
+     -116
     ],
     "total": 214.5,
     "total_open": 213.5,
-    "home_ml": -378,
-    "away_ml": 300,
+    "home_ml": -368,
+    "away_ml": 293,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 13.6,
@@ -1762,6 +1760,11 @@
     "tv": "MNMT",
     "indoor": true,
     "inj_home": [
+     {
+      "player": "Jayson Tatum",
+      "pos": "F",
+      "status": "Out"
+     },
      {
       "player": "Neemias Queta",
       "pos": "C",
@@ -1806,6 +1809,7 @@
       "Trae Young"
      ],
      [
+      "Derrick White",
       "Jayson Tatum",
       "Neemias Queta",
       "Paul George"
@@ -1824,9 +1828,10 @@
      10.8
     ],
     "decision": "PASS",
-    "reason": "Veto: Star Neemias Queta (Boston Celtics) Day-To-Day; Star Paul George (Boston Celtics) Day-To-Day",
+    "reason": "Veto: Star Jayson Tatum (Boston Celtics) Out; Star Neemias Queta (Boston Celtics) Day-To-Day; Star Paul George (Boston Celtics) Day-To-Day",
     "flags": [
      "Boston Celtics on a back-to-back",
+     "Star Jayson Tatum (Boston Celtics) Out",
      "Star Neemias Queta (Boston Celtics) Day-To-Day",
      "Star Paul George (Boston Celtics) Day-To-Day"
     ],
@@ -1852,7 +1857,7 @@
     "gap_b": 4.0,
     "gap_min": 5.1,
     "pick": "Boston Celtics -8.5",
-    "price": -112,
+    "price": -116,
     "side": "home",
     "fair_line": -13.0,
     "playable_to": null,
@@ -3538,144 +3543,6 @@
     "stake": 0
    },
    {
-    "id": "401892927",
-    "sport": "NHL",
-    "game": "Florida Panthers @ Philadelphia Flyers",
-    "home": "Philadelphia Flyers",
-    "away": "Florida Panthers",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "FLA -135",
-    "home_line": 135.0,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     185,
-     -225
-    ],
-    "total": 5.5,
-    "total_open": 5.5,
-    "home_ml": 114,
-    "away_ml": -135,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -0.4,
-    "model_b": -0.9,
-    "games_played": [
-     30,
-     30
-    ],
-    "neutral": false,
-    "records": [
-     "20-10-3",
-     "11-17-6"
-    ],
-    "venue": "Xfinity Mobile Arena",
-    "tv": "ESPN+, Scripps Sports, NBC Sports Phil",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Porter Martone",
-      "pos": "RW",
-      "status": "Day-To-Day"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Lars Eller",
-      "pos": "C",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Matthew Tkachuk",
-      "pos": "LW",
-      "status": "Day-To-Day"
-     }
-    ],
-    "stars": [
-     [
-      "Brady Tkachuk",
-      "Matthew Tkachuk"
-     ],
-     [
-      "Jamie Drysdale",
-      "Matvei Michkov"
-     ]
-    ],
-    "goalies": [
-     "Jacob Markstrom",
-     "Joseph Woll"
-    ],
-    "rest": [
-     2,
-     3
-    ],
-    "form5": [
-     1.2,
-     0.0
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Panthers 2 day(s), Flyers 3 day(s)",
-     "Line moved 133.5 pts toward Florida Panthers since open (+1.5 to +135 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Jacob Markstrom (Panthers), Joseph Woll (Flyers)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past -160 (our fair price)"
-    ],
-    "total_model": 6.1,
-    "gap_a": -1.9,
-    "gap_b": -10.9,
-    "win_prob": [
-     0.615,
-     0.385
-    ],
-    "market_prob": [
-     0.551,
-     0.449
-    ],
-    "pick": "Florida Panthers ML (-135)",
-    "price": -135,
-    "side": "away",
-    "gap_min": 10.9,
-    "fair_line": -160,
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": -0.06,
-     "key": "NHL ml",
-     "w": 105,
-     "l": 101,
-     "text": "Our record on NHL ml: 105-101 (last 60 days, recent counts more) -> -0.06 to confidence"
-    },
-    "conf": 6.4,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.06
-    }
-   },
-   {
     "id": "401892930",
     "sport": "NHL",
     "game": "Vancouver Canucks @ San Jose Sharks",
@@ -3804,17 +3671,17 @@
     "time": "Mon 1:00 PM CT",
     "start": "2026-12-14T19:00Z",
     "book": "DraftKings",
-    "line": "OTT -175",
-    "home_line": -175.0,
+    "line": "OTT -155",
+    "home_line": -155.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     -175,
-     145
+     -185,
+     154
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": -175,
-    "away_ml": 145,
+    "home_ml": -155,
+    "away_ml": 130,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.8,
@@ -3844,7 +3711,7 @@
     ],
     "goalies": [
      "Colten Ellis",
-     "Linus Ullmark"
+     "Samuel Ersson"
     ],
     "rest": [
      2,
@@ -3854,14 +3721,14 @@
      0.6,
      2.4
     ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
     "flags": [],
     "factors": [
      "Rest: Sabres 2 day(s), Senators 2 day(s)",
-     "Line moved 173.5 pts toward Ottawa Senators since open (-1.5 to -175 home)",
+     "Line moved 153.5 pts toward Ottawa Senators since open (-1.5 to -155 home)",
      "Indoors - weather does not matter",
-     "Probable goalies: Colten Ellis (Sabres), Linus Ullmark (Senators)"
+     "Probable goalies: Colten Ellis (Sabres), Samuel Ersson (Senators)"
     ],
     "against": [],
     "invalidation": [
@@ -3869,23 +3736,23 @@
      "Price moves past -167 (our fair price)"
     ],
     "total_model": 6.2,
-    "gap_a": 3.2,
-    "gap_b": 0.2,
+    "gap_a": 5.8,
+    "gap_b": 2.8,
     "win_prob": [
      0.374,
      0.626
     ],
     "market_prob": [
-     0.391,
-     0.609
+     0.417,
+     0.583
     ],
-    "pick": "Ottawa Senators ML (-175)",
-    "price": -175,
+    "pick": "Ottawa Senators ML (-155)",
+    "price": -155,
     "side": "home",
-    "gap_min": 3.2,
+    "gap_min": 5.8,
     "fair_line": -167,
     "models_agree": false,
-    "one_model": false,
+    "one_model": true,
     "veto": false,
     "test_record": {
      "w": 157,
@@ -3902,11 +3769,151 @@
      "l": 101,
      "text": "Our record on NHL ml: 105-101 (last 60 days, recent counts more) -> -0.06 to confidence"
     },
-    "conf": 5.3,
+    "conf": 6.0,
     "components": {
-     "efficiency": 0.32,
+     "efficiency": 0.58,
      "veto": 1.5,
-     "models": 0.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.06
+    }
+   },
+   {
+    "id": "401892927",
+    "sport": "NHL",
+    "game": "Florida Panthers @ Philadelphia Flyers",
+    "home": "Philadelphia Flyers",
+    "away": "Florida Panthers",
+    "time": "Mon 6:00 PM CT",
+    "start": "2026-12-15T00:00Z",
+    "book": "DraftKings",
+    "line": "FLA -125",
+    "home_line": 125.0,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     195,
+     -238
+    ],
+    "total": 5.5,
+    "total_open": 5.5,
+    "home_ml": 105,
+    "away_ml": -125,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": -0.4,
+    "model_b": -0.9,
+    "games_played": [
+     30,
+     30
+    ],
+    "neutral": false,
+    "records": [
+     "20-10-3",
+     "11-17-6"
+    ],
+    "venue": "Xfinity Mobile Arena",
+    "tv": "ESPN+, Scripps Sports, NBC Sports Phil",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Porter Martone",
+      "pos": "RW",
+      "status": "Day-To-Day"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Matthew Tkachuk",
+      "pos": "LW",
+      "status": "Out"
+     },
+     {
+      "player": "Lars Eller",
+      "pos": "C",
+      "status": "Day-To-Day"
+     }
+    ],
+    "stars": [
+     [
+      "Brady Tkachuk",
+      "Seth Jones"
+     ],
+     [
+      "Jamie Drysdale",
+      "Matvei Michkov"
+     ]
+    ],
+    "goalies": [
+     "Akira Schmid",
+     "Joseph Woll"
+    ],
+    "rest": [
+     2,
+     3
+    ],
+    "form5": [
+     1.2,
+     0.0
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "A model is 12+ win-chance points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Panthers 2 day(s), Flyers 3 day(s)",
+     "Line moved 123.5 pts toward Florida Panthers since open (+1.5 to +125 home)",
+     "Indoors - weather does not matter",
+     "Probable goalies: Akira Schmid (Panthers), Joseph Woll (Flyers)"
+    ],
+    "against": [],
+    "invalidation": [
+     "A different goalie starts for either team",
+     "Price moves past -160 (our fair price)"
+    ],
+    "total_model": 6.1,
+    "gap_a": -3.8,
+    "gap_b": -12.8,
+    "win_prob": [
+     0.615,
+     0.385
+    ],
+    "market_prob": [
+     0.532,
+     0.468
+    ],
+    "pick": "Florida Panthers ML (-125)",
+    "price": -125,
+    "side": "away",
+    "gap_min": 12.8,
+    "fair_line": -160,
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "test_record": {
+     "w": 157,
+     "l": 175,
+     "n": 332,
+     "win": 0.473,
+     "units": -9.79,
+     "roi": -0.029
+    },
+    "history": {
+     "adj": -0.06,
+     "key": "NHL ml",
+     "w": 105,
+     "l": 101,
+     "text": "Our record on NHL ml: 105-101 (last 60 days, recent counts more) -> -0.06 to confidence"
+    },
+    "conf": 5.9,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 1.0,
+     "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
      "against": 1.0,
