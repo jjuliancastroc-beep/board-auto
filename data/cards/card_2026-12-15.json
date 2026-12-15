@@ -274,17 +274,17 @@
     "time": "Tue 10:00 PM CT",
     "start": "2026-12-16T04:00Z",
     "book": "DraftKings",
-    "line": "DEN -1.5",
-    "home_line": 1.5,
+    "line": "DEN -2.5",
+    "home_line": 2.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -113,
-     -107
+     -104,
+     -116
     ],
-    "total": 233.5,
+    "total": 234.5,
     "total_open": 230.5,
-    "home_ml": 105,
-    "away_ml": -124,
+    "home_ml": 109,
+    "away_ml": -129,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 6.1,
@@ -364,14 +364,16 @@
      -10.2
     ],
     "decision": "PAPER",
-    "reason": "Both models agree, but confidence 5.5 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
     "flags": [
      "Star Damian Lillard (Portland Trail Blazers) Out",
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
      "Rest: Nuggets 3 day(s), Blazers 3 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Denver Nuggets since open (+1.5 to +2.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
      "Last 5 games point the other way (our side -10.2 a game, theirs -5.4)"
@@ -381,15 +383,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 228.0,
-    "gap_a": 7.6,
-    "gap_b": 6.6,
-    "gap_min": 6.6,
-    "pick": "Portland Trail Blazers +1.5",
-    "price": -107,
+    "gap_a": 8.6,
+    "gap_b": 7.6,
+    "gap_min": 7.6,
+    "pick": "Portland Trail Blazers +2.5",
+    "price": -116,
     "side": "home",
     "fair_line": -5.6,
     "playable_to": -0.6,
-    "sim_cover": 0.715,
+    "sim_cover": 0.742,
     "history": {
      "adj": -0.09,
      "key": "NBA spread dog",
@@ -406,9 +408,9 @@
     "models_agree": true,
     "one_model": false,
     "veto": false,
-    "conf": 5.5,
+    "conf": 5.7,
     "components": {
-     "efficiency": 0.73,
+     "efficiency": 0.84,
      "veto": 1.0,
      "models": 1.5,
      "starters": 0.75,
@@ -418,7 +420,8 @@
      "situational": 0.5,
      "our history": -0.09
     },
-    "total_gap": -5.5,
+    "total_gap": -6.5,
+    "total_lean": "Under 234.5 (season scoring says 228.0) - WATCH only, totals have no past-games test yet",
     "stake": 0
    },
    {
@@ -581,6 +584,127 @@
   "sport": "CBB",
   "games": [
    {
+    "id": "401920909",
+    "sport": "CBB",
+    "game": "Delaware Blue Hens @ Duquesne Dukes",
+    "home": "Duquesne Dukes",
+    "away": "Delaware Blue Hens",
+    "time": "Tue 6:00 PM CT",
+    "start": "2026-12-16T00:00Z",
+    "book": "DraftKings",
+    "line": "DUQ -8.5",
+    "home_line": -8.5,
+    "home_line_open": -7.5,
+    "spread_odds": [
+     -115,
+     -105
+    ],
+    "total": 135.5,
+    "total_open": 134.5,
+    "home_ml": -357,
+    "away_ml": 284,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 3.6,
+    "model_b": 1.8,
+    "games_played": [
+     11,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "7-4",
+     "8-3"
+    ],
+    "venue": "UPMC Cooper Fieldhouse",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Chuck Bailey III",
+      "DeShawn Harris-Smith",
+      "Kachi Nzeh"
+     ],
+     [
+      "Kerem Konan",
+      "Yoav Berman"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     5,
+     3
+    ],
+    "form5": [
+     4.6,
+     11.4
+    ],
+    "decision": "CASH",
+    "reason": "Locked as a main at 00:13. Learned play: graded 6.8 (under the usual bar), but CBB dog under 10 is 154-110 (+26.6 units) on the Board - 57.0% after the pull toward 50/50 vs 53.0% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.8 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [],
+    "factors": [
+     "Rest: Hens 5 day(s), Dukes 3 day(s)",
+     "Line moved 1 pts toward Duquesne Dukes since open (-7.5 to -8.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +4.6 a game, theirs +11.4)"
+    ],
+    "invalidation": [
+     "Line moves past +8.1",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 140.0,
+    "gap_a": -4.9,
+    "gap_b": -6.7,
+    "gap_min": 4.9,
+    "pick": "Delaware Blue Hens +8.5",
+    "price": -115,
+    "side": "away",
+    "fair_line": 2.7,
+    "playable_to": 8.1,
+    "sim_cover": 0.701,
+    "history": {
+     "adj": 0.13,
+     "key": "CBB spread dog",
+     "w": 320,
+     "l": 247,
+     "text": "Our record on CBB spread dog: 320-247 (last 60 days, recent counts more) -> +0.13 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 6.8,
+    "components": {
+     "efficiency": 0.54,
+     "veto": 1.5,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.13
+    },
+    "total_gap": 4.5,
+    "stake": 10,
+    "now_says": "PAPER Delaware Blue Hens +8.5 6.8",
+    "learned": true,
+    "locked": true
+   },
+   {
     "id": "401911258",
     "sport": "CBB",
     "game": "Florida A&M Rattlers @ Saint Louis Billikens",
@@ -720,7 +844,7 @@
      -115,
      -106
     ],
-    "total": 146.5,
+    "total": 144.5,
     "total_open": 145.5,
     "home_ml": null,
     "away_ml": null,
@@ -820,7 +944,7 @@
      "situational": 0.5,
      "our history": 0.14
     },
-    "total_gap": -1.2,
+    "total_gap": 0.8,
     "stake": 0
    },
    {
@@ -1187,13 +1311,13 @@
     "home_line": -1.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -118,
-     -102
+     -112,
+     -108
     ],
     "total": 137.5,
     "total_open": 134.5,
-    "home_ml": -119,
-    "away_ml": -101,
+    "home_ml": -123,
+    "away_ml": 102,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 0.4,
@@ -1253,7 +1377,7 @@
     "gap_b": -4.7,
     "gap_min": 4.7,
     "pick": "Pacific Tigers +1.5",
-    "price": -118,
+    "price": -112,
     "side": "away",
     "fair_line": -1.4,
     "playable_to": null,
@@ -1405,120 +1529,6 @@
     "total_lean": "Over 140.5 (season scoring says 147.4) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401924885",
-    "sport": "CBB",
-    "game": "Siena Saints @ Monmouth Hawks",
-    "home": "Monmouth Hawks",
-    "away": "Siena Saints",
-    "time": "Tue 4:00 PM CT",
-    "start": "2026-12-15T22:00Z",
-    "book": "DraftKings",
-    "line": "SIE -6.5",
-    "home_line": 6.5,
-    "home_line_open": 6.5,
-    "spread_odds": [
-     -115,
-     -105
-    ],
-    "total": 169.5,
-    "total_open": 166.5,
-    "home_ml": 237,
-    "away_ml": -293,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 0.1,
-    "model_b": -6.1,
-    "games_played": [
-     12,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "9-3",
-     "1-10"
-    ],
-    "venue": "Hackensack Meridian Athletic Center",
-    "tv": "FloSports",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Pace Prosser",
-      "Tim Ibukunoluwa"
-     ],
-     [
-      "Stefanos Spartalis",
-      "Torrey Brooks Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     2
-    ],
-    "form5": [
-     10.6,
-     -12.0
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Saints 3 day(s), Hawks 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -12.0 a game, theirs +10.6)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 157.0,
-    "gap_a": 6.6,
-    "gap_b": 0.4,
-    "gap_min": 6.6,
-    "pick": "Monmouth Hawks +6.5",
-    "price": -105,
-    "side": "home",
-    "fair_line": 3.0,
-    "playable_to": null,
-    "sim_cover": 0.624,
-    "history": {
-     "adj": 0.14,
-     "key": "CBB spread dog",
-     "w": 322,
-     "l": 247,
-     "text": "Our record on CBB spread dog: 322-247 (last 60 days, recent counts more) -> +0.14 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 6.0,
-    "components": {
-     "efficiency": 0.73,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.14
-    },
-    "total_gap": -12.5,
-    "total_lean": "Under 169.5 (season scoring says 157.0) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401922512",
     "sport": "CBB",
     "game": "Indiana State Sycamores @ UIC Flames",
@@ -1630,124 +1640,6 @@
      "our history": 0.14
     },
     "total_gap": 1.7
-   },
-   {
-    "id": "401920909",
-    "sport": "CBB",
-    "game": "Delaware Blue Hens @ Duquesne Dukes",
-    "home": "Duquesne Dukes",
-    "away": "Delaware Blue Hens",
-    "time": "Tue 6:00 PM CT",
-    "start": "2026-12-16T00:00Z",
-    "book": "DraftKings",
-    "line": "DUQ -7.5",
-    "home_line": -7.5,
-    "home_line_open": -7.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 135.5,
-    "total_open": 134.5,
-    "home_ml": -357,
-    "away_ml": 284,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 3.6,
-    "model_b": 1.8,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "7-4",
-     "8-3"
-    ],
-    "venue": "UPMC Cooper Fieldhouse",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Chuck Bailey III",
-      "DeShawn Harris-Smith",
-      "Kachi Nzeh"
-     ],
-     [
-      "Kerem Konan",
-      "Yoav Berman"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     3
-    ],
-    "form5": [
-     4.6,
-     11.4
-    ],
-    "decision": "CASH",
-    "reason": "Locked as a main at 00:13. Learned play: graded 6.8 (under the usual bar), but CBB dog under 10 is 154-110 (+26.6 units) on the Board - 57.0% after the pull toward 50/50 vs 53.0% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.8 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
-    "flags": [],
-    "factors": [
-     "Rest: Hens 5 day(s), Dukes 3 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +4.6 a game, theirs +11.4)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 140.0,
-    "gap_a": -3.9,
-    "gap_b": -5.7,
-    "gap_min": 5.7,
-    "pick": "Delaware Blue Hens +8.5",
-    "price": -108,
-    "side": "away",
-    "fair_line": 2.7,
-    "playable_to": 8.1,
-    "sim_cover": 0.669,
-    "history": {
-     "adj": 0.13,
-     "key": "CBB spread dog",
-     "w": 320,
-     "l": 247,
-     "text": "Our record on CBB spread dog: 320-247 (last 60 days, recent counts more) -> +0.13 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 6.8,
-    "components": {
-     "efficiency": 0.54,
-     "veto": 1.5,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.13
-    },
-    "total_gap": 4.5,
-    "now_says": "WATCH Delaware Blue Hens +7.5 5.9",
-    "stake": 10,
-    "learned": true,
-    "locked": true
    },
    {
     "id": "401920375",
@@ -2446,6 +2338,124 @@
     "total_gap": 3.2
    },
    {
+    "id": "401924885",
+    "sport": "CBB",
+    "game": "Siena Saints @ Monmouth Hawks",
+    "home": "Monmouth Hawks",
+    "away": "Siena Saints",
+    "time": "Tue 4:00 PM CT",
+    "start": "2026-12-15T22:00Z",
+    "book": "DraftKings",
+    "line": "SIE -7.5",
+    "home_line": 7.5,
+    "home_line_open": 6.5,
+    "spread_odds": [
+     -106,
+     -114
+    ],
+    "total": 169.5,
+    "total_open": 166.5,
+    "home_ml": 237,
+    "away_ml": -293,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.1,
+    "model_b": -6.1,
+    "games_played": [
+     12,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "9-3",
+     "1-10"
+    ],
+    "venue": "Hackensack Meridian Athletic Center",
+    "tv": "FloSports",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Pace Prosser",
+      "Tim Ibukunoluwa"
+     ],
+     [
+      "Stefanos Spartalis",
+      "Torrey Brooks Jr."
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     2
+    ],
+    "form5": [
+     10.6,
+     -12.0
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Saints 3 day(s), Hawks 2 day(s)",
+     "Line moved 1 pts toward Siena Saints since open (+6.5 to +7.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -12.0 a game, theirs +10.6)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 157.0,
+    "gap_a": 7.6,
+    "gap_b": 1.4,
+    "gap_min": 7.6,
+    "pick": "Monmouth Hawks +7.5",
+    "price": -114,
+    "side": "home",
+    "fair_line": 3.0,
+    "playable_to": null,
+    "sim_cover": 0.658,
+    "history": {
+     "adj": 0.14,
+     "key": "CBB spread dog",
+     "w": 322,
+     "l": 247,
+     "text": "Our record on CBB spread dog: 322-247 (last 60 days, recent counts more) -> +0.14 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 5.6,
+    "components": {
+     "efficiency": 0.84,
+     "veto": 1.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.14
+    },
+    "total_gap": -12.5,
+    "total_lean": "Under 169.5 (season scoring says 157.0) - WATCH only, totals have no past-games test yet"
+   },
+   {
     "id": "401909767",
     "sport": "CBB",
     "game": "Cal Poly Mustangs @ Colorado Buffaloes",
@@ -2800,126 +2810,6 @@
     "total_lean": "Over 133.5 (season scoring says 142.3) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401920689",
-    "sport": "CBB",
-    "game": "Delaware State Hornets @ UConn Huskies",
-    "home": "UConn Huskies",
-    "away": "Delaware State Hornets",
-    "time": "Tue 6:00 PM CT",
-    "start": "2026-12-16T00:00Z",
-    "book": "DraftKings",
-    "line": "CONN -42.5",
-    "home_line": -42.5,
-    "home_line_open": -42.5,
-    "spread_odds": [
-     null,
-     -104
-    ],
-    "total": 139.5,
-    "total_open": 139.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 35.0,
-    "model_b": 14.3,
-    "games_played": [
-     12,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "5-7",
-     "7-3"
-    ],
-    "venue": "PeoplesBank Arena",
-    "tv": "truTV",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Anthony Parker",
-      "Joshua Obiora",
-      "Nasir Muhammad"
-     ],
-     [
-      "Braylon Mullins",
-      "Colben Landrew",
-      "Silas Demary Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     3,
-     3
-    ],
-    "form5": [
-     3.4,
-     6.2
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Hornets 3 day(s), Huskies 3 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "One model is only barely past the bar"
-    ],
-    "invalidation": [
-     "Line moves past +39.5",
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 147.1,
-    "gap_a": -7.5,
-    "gap_b": -28.2,
-    "gap_min": 7.5,
-    "pick": "Delaware State Hornets +42.5",
-    "price": -110,
-    "side": "away",
-    "fair_line": 24.6,
-    "playable_to": 39.5,
-    "sim_cover": 0.948,
-    "history": {
-     "adj": 0.14,
-     "key": "CBB spread dog",
-     "w": 322,
-     "l": 247,
-     "text": "Our record on CBB spread dog: 322-247 (last 60 days, recent counts more) -> +0.14 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": true,
-    "conf": 5.6,
-    "components": {
-     "efficiency": 0.84,
-     "veto": 0.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.14
-    },
-    "total_gap": 7.6,
-    "total_lean": "Over 139.5 (season scoring says 147.1) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401928798",
     "sport": "CBB",
     "game": "Sam Houston Bearkats @ Omaha Mavericks",
@@ -2935,10 +2825,10 @@
      -110,
      -110
     ],
-    "total": 148.5,
+    "total": 149.5,
     "total_open": 149.5,
-    "home_ml": 184,
-    "away_ml": -225,
+    "home_ml": 191,
+    "away_ml": -234,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -6.5,
@@ -3032,7 +2922,7 @@
      "situational": 0.5,
      "our history": 0.14
     },
-    "total_gap": 2.6
+    "total_gap": 1.6
    },
    {
     "id": "401926110",
@@ -3047,8 +2937,8 @@
     "home_line": -7.5,
     "home_line_open": -6.5,
     "spread_odds": [
-     -110,
-     -110
+     -106,
+     -114
     ],
     "total": 143.5,
     "total_open": 147.5,
@@ -3113,7 +3003,7 @@
     "gap_b": -1.5,
     "gap_min": 1.5,
     "pick": "Northern Kentucky Norse +7.5",
-    "price": -110,
+    "price": -106,
     "side": "away",
     "fair_line": 6.6,
     "playable_to": null,
@@ -3148,6 +3038,128 @@
     },
     "total_gap": 7.1,
     "total_lean": "Over 143.5 (season scoring says 150.6) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401920689",
+    "sport": "CBB",
+    "game": "Delaware State Hornets @ UConn Huskies",
+    "home": "UConn Huskies",
+    "away": "Delaware State Hornets",
+    "time": "Tue 6:00 PM CT",
+    "start": "2026-12-16T00:00Z",
+    "book": "DraftKings",
+    "line": "CONN -41.5",
+    "home_line": -41.5,
+    "home_line_open": -42.5,
+    "spread_odds": [
+     -106,
+     -114
+    ],
+    "total": 139.5,
+    "total_open": 139.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 35.0,
+    "model_b": 14.3,
+    "games_played": [
+     12,
+     10
+    ],
+    "neutral": false,
+    "records": [
+     "5-7",
+     "7-3"
+    ],
+    "venue": "PeoplesBank Arena",
+    "tv": "truTV",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Anthony Parker",
+      "Joshua Obiora",
+      "Nasir Muhammad"
+     ],
+     [
+      "Braylon Mullins",
+      "Colben Landrew",
+      "Silas Demary Jr."
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     3,
+     3
+    ],
+    "form5": [
+     3.4,
+     6.2
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
+    "factors": [
+     "Rest: Hornets 3 day(s), Huskies 3 day(s)",
+     "Line moved 1 pts toward Delaware State Hornets since open (-42.5 to -41.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "One model is only barely past the bar"
+    ],
+    "invalidation": [
+     "Line moves past +39.5",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 147.1,
+    "gap_a": -6.5,
+    "gap_b": -27.2,
+    "gap_min": 6.5,
+    "pick": "Delaware State Hornets +41.5",
+    "price": -106,
+    "side": "away",
+    "fair_line": 24.6,
+    "playable_to": 39.5,
+    "sim_cover": 0.937,
+    "history": {
+     "adj": 0.14,
+     "key": "CBB spread dog",
+     "w": 322,
+     "l": 247,
+     "text": "Our record on CBB spread dog: 322-247 (last 60 days, recent counts more) -> +0.14 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 5.2,
+    "components": {
+     "efficiency": 0.73,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.14
+    },
+    "total_gap": 7.6,
+    "total_lean": "Over 139.5 (season scoring says 147.1) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401917574",
@@ -3393,8 +3405,8 @@
     ],
     "total": 151.5,
     "total_open": 150.5,
-    "home_ml": -193,
-    "away_ml": 158,
+    "home_ml": -200,
+    "away_ml": 164,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 2.1,
@@ -4096,7 +4108,7 @@
      -116,
      -104
     ],
-    "total": 150.5,
+    "total": 149.5,
     "total_open": 151.5,
     "home_ml": -122,
     "away_ml": 101,
@@ -4195,7 +4207,7 @@
      "situational": 0.5,
      "our history": -0.19
     },
-    "total_gap": 0.4
+    "total_gap": 1.4
    },
    {
     "id": "401917943",
@@ -4669,73 +4681,6 @@
      "our history": 0.14
     },
     "total_gap": -1.5
-   },
-   {
-    "id": "401919854",
-    "sport": "CBB",
-    "game": "Regis College Pride @ Stonehill Skyhawks",
-    "home": "Stonehill Skyhawks",
-    "away": "Regis College Pride",
-    "time": "Tue 10:00 AM CT",
-    "start": "2026-12-15T16:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": null,
-    "games_played": [
-     0,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "5-6"
-    ],
-    "venue": "Merkert Gymnasium",
-    "tv": "NESN, NEC Front Row",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [],
-     [
-      "Devon Arlington",
-      "Eli Greenberg",
-      "Jack Medalie"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     null,
-     3
-    ],
-    "form5": [
-     null,
-     2.0
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": []
    },
    {
     "id": "401929361",
@@ -5863,17 +5808,17 @@
     "time": "Tue 6:00 PM CT",
     "start": "2026-12-16T00:00Z",
     "book": "DraftKings",
-    "line": "TB -135",
-    "home_line": 135.0,
+    "line": "TB -130",
+    "home_line": 130.0,
     "home_line_open": 1.5,
     "spread_odds": [
-     190,
-     -230
+     195,
+     -238
     ],
     "total": 5.5,
     "total_open": 6.5,
-    "home_ml": 114,
-    "away_ml": -135,
+    "home_ml": 110,
+    "away_ml": -130,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.5,
@@ -5893,20 +5838,19 @@
     "inj_home": [],
     "inj_away": [
      {
-      "player": "Nikita Kucherov",
-      "pos": "RW",
-      "status": "Day-To-Day"
-     },
-     {
       "player": "Anthony Cirelli",
       "pos": "C",
       "status": "Day-To-Day"
+     },
+     {
+      "player": "Nikita Kucherov",
+      "pos": "RW",
+      "status": "Out"
      }
     ],
     "stars": [
      [
-      "Jake Guentzel",
-      "Nikita Kucherov"
+      "Jake Guentzel"
      ],
      [
       "Erik Karlsson",
@@ -5932,7 +5876,7 @@
     ],
     "factors": [
      "Rest: Lightning 2 day(s), Penguins 3 day(s)",
-     "Line moved 133.5 pts toward Tampa Bay Lightning since open (+1.5 to +135 home)",
+     "Line moved 128.5 pts toward Tampa Bay Lightning since open (+1.5 to +130 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Andrei Vasilevskiy (Lightning), Arturs Silovs (Penguins)"
     ],
@@ -5942,20 +5886,20 @@
      "Price moves past -136 (our fair price)"
     ],
     "total_model": 6.3,
-    "gap_a": -3.1,
-    "gap_b": 28.7,
+    "gap_a": -3.9,
+    "gap_b": 27.9,
     "win_prob": [
      0.423,
      0.577
     ],
     "market_prob": [
-     0.551,
-     0.449
+     0.543,
+     0.457
     ],
-    "pick": "Pittsburgh Penguins ML (+114)",
-    "price": 114,
+    "pick": "Pittsburgh Penguins ML (+110)",
+    "price": 110,
     "side": "home",
-    "gap_min": 28.7,
+    "gap_min": 27.9,
     "fair_line": -136,
     "models_agree": false,
     "one_model": true,
@@ -6392,8 +6336,8 @@
     "home_line": 115.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     null,
-     -270
+     210,
+     -258
     ],
     "total": 6.5,
     "total_open": 6.5,
@@ -6647,7 +6591,7 @@
     "time": "Tue 8:00 PM CT",
     "start": "2026-12-16T02:00Z",
     "book": "DraftKings",
-    "line": "UTAH -125",
+    "line": "UTAH -120",
     "home_line": null,
     "home_line_open": -1.5,
     "spread_odds": [
@@ -6656,8 +6600,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": -125,
-    "away_ml": 105,
+    "home_ml": -120,
+    "away_ml": 100,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.2,
@@ -6721,20 +6665,20 @@
      "Price moves past -160 (our fair price)"
     ],
     "total_model": 6.4,
-    "gap_a": 0.7,
-    "gap_b": 15.9,
+    "gap_a": 1.8,
+    "gap_b": 17.0,
     "win_prob": [
      0.384,
      0.616
     ],
     "market_prob": [
-     0.468,
-     0.532
+     0.478,
+     0.522
     ],
-    "pick": "Utah Mammoth ML (-125)",
-    "price": -125,
+    "pick": "Utah Mammoth ML (-120)",
+    "price": -120,
     "side": "home",
-    "gap_min": 15.9,
+    "gap_min": 17.0,
     "fair_line": -160,
     "models_agree": false,
     "one_model": true,
