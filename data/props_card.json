@@ -2767,11 +2767,14 @@
     "start": "2026-12-16T00:00:00Z",
     "time": "Tue 6:00 PM CT",
     "added_at": "00:13",
-    "status": "OPEN",
+    "status": "PULL",
     "odds": "-102",
     "mult": 1.0,
     "stake": 15,
-    "placed": false
+    "placed": false,
+    "line_now": 17.5,
+    "pull_why": "Line moved to 17.5, past playable 18",
+    "pulled_at": "16:41"
    },
    {
     "id": "2026-12-15|5292602|points",
@@ -2857,6 +2860,63 @@
     "added_at": "13:20",
     "placed": false,
     "why": "Anchor Kevin Overton Lower 9.5 Points (6.0) + leg Jayden Ross Lower 1.5 3-pointers made (6.2). Different games, one confident pick. Pays 3.12x on Underdog."
+   },
+   {
+    "name": "Prop parlay 2",
+    "legs": [
+     {
+      "id": "2026-12-15|5177275|points",
+      "pick": "Adam Clark Lower 14.5 Points",
+      "player": "Adam Clark",
+      "sport": "CBB",
+      "game": "Youngstown State Penguins @ Ole Miss Rebels",
+      "event_id": "401920754",
+      "stat": "points",
+      "side": "lower",
+      "line": 14.5,
+      "p": 0.53,
+      "mkt": 0.471,
+      "edge": 5.9,
+      "conf": 7.1,
+      "playable_to": 15.5,
+      "start": "2026-12-16T00:00:00Z",
+      "time": "Tue 6:00 PM CT",
+      "added_at": "16:41",
+      "status": "OPEN",
+      "odds": "+102",
+      "mult": 1.05
+     },
+     {
+      "id": "2026-12-15|5144522|three_points_made",
+      "pick": "Maximo Adams Lower 1.5 3-pointers made",
+      "player": "Maximo Adams",
+      "sport": "CBB",
+      "game": "North Carolina Tar Heels @ NC State Wolfpack",
+      "event_id": "401912713",
+      "stat": "three_points_made",
+      "side": "lower",
+      "line": 1.5,
+      "p": 0.573,
+      "mkt": 0.512,
+      "edge": 6.1,
+      "conf": 5.5,
+      "playable_to": 1.5,
+      "start": "2026-12-16T00:00:00Z",
+      "time": "Tue 6:00 PM CT",
+      "added_at": "16:41",
+      "status": "OPEN",
+      "odds": "-117",
+      "mult": 1.0
+     }
+    ],
+    "stake": 15,
+    "chance": 0.304,
+    "pays": 3.15,
+    "need": 0.317,
+    "status": "OPEN",
+    "added_at": "16:41",
+    "placed": false,
+    "why": "Anchor Adam Clark Lower 14.5 Points (7.1) + leg Maximo Adams Lower 1.5 3-pointers made (5.5). Different games, one confident pick. Pays 3.15x on Underdog."
    }
   ]
  }
