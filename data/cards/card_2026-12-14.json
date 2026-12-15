@@ -20,8 +20,8 @@
     ],
     "total": 37.5,
     "total_open": 44.5,
-    "home_ml": -265,
-    "away_ml": 218,
+    "home_ml": -255,
+    "away_ml": 210,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": 5.1,
@@ -40,6 +40,11 @@
     "indoor": false,
     "inj_home": [
      {
+      "player": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "status": "Out"
+     },
+     {
       "player": "CJ Williams",
       "pos": "WR",
       "status": "Out"
@@ -47,11 +52,6 @@
      {
       "player": "Albert Regis",
       "pos": "DT",
-      "status": "Out"
-     },
-     {
-      "player": "Chris Rodriguez Jr.",
-      "pos": "RB",
       "status": "Out"
      },
      {
@@ -77,8 +77,13 @@
     ],
     "inj_away": [
      {
-      "player": "Donte Kent",
-      "pos": "CB",
+      "player": "Drew Allar",
+      "pos": "QB",
+      "status": "Out"
+     },
+     {
+      "player": "Gabriel Rubio",
+      "pos": "DE",
       "status": "Out"
      },
      {
@@ -87,14 +92,24 @@
       "status": "Out"
      },
      {
+      "player": "Kaden Wetjen",
+      "pos": "WR",
+      "status": "Out"
+     },
+     {
       "player": "Brandin Echols",
       "pos": "CB",
       "status": "Out"
      },
      {
-      "player": "Rico Dowdle",
+      "player": "Eli Heidenreich",
       "pos": "RB",
-      "status": "Questionable"
+      "status": "Out"
+     },
+     {
+      "player": "Donte Kent",
+      "pos": "CB",
+      "status": "Out"
      }
     ],
     "stars": [
@@ -122,12 +137,14 @@
      6.8
     ],
     "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
+    "reason": "Veto: QB Drew Allar (Pittsburgh Steelers) Out - QB rule: no bet on this game until settled",
+    "flags": [
+     "QB Drew Allar (Pittsburgh Steelers) Out - QB rule: no bet on this game until settled"
+    ],
     "factors": [
      "Rest: Steelers 8 day(s), Jaguars 8 day(s)",
      "Line moved 2.5 pts toward Jacksonville Jaguars since open (-3 to -5.5 home)",
-     "Kickoff forecast: wind 8 mph (gusts 10), 65F, rain chance 79%"
+     "Kickoff forecast: wind 8 mph (gusts 10), 65F, rain chance 81%"
     ],
     "against": [
      "Market moved away from this side since open"
@@ -138,7 +155,7 @@
     "wind": {
      "wind": 8.5,
      "gust": 10.3,
-     "rain": 79,
+     "rain": 81,
      "temp": 64.6,
      "src": "Open-Meteo"
     },
@@ -147,6 +164,9 @@
      "temp": 68
     },
     "total_model": 42.4,
+    "veto_sides": [
+     "game"
+    ],
     "gap_a": -0.4,
     "gap_b": 0.6,
     "gap_min": 0.6,
@@ -171,13 +191,13 @@
     },
     "models_agree": false,
     "one_model": false,
-    "veto": false,
-    "conf": 4.5,
+    "veto": true,
+    "conf": 2.2,
     "components": {
      "efficiency": 0.11,
-     "veto": 1.5,
+     "veto": 0.0,
      "models": 0.0,
-     "starters": 1.5,
+     "starters": 0.75,
      "coaching": 0.5,
      "against": 0.65,
      "price": 0.0,
@@ -215,7 +235,7 @@
      -112,
      -107
     ],
-    "total": 233.5,
+    "total": 234.5,
     "total_open": 236.5,
     "home_ml": 269,
     "away_ml": -335,
@@ -327,7 +347,167 @@
      "situational": 0.2,
      "our history": -0.12
     },
-    "total_gap": 1.0,
+    "total_gap": 0.0,
+    "stake": 0
+   },
+   {
+    "id": "401910110",
+    "sport": "NBA",
+    "game": "Golden State Warriors @ Memphis Grizzlies",
+    "home": "Memphis Grizzlies",
+    "away": "Golden State Warriors",
+    "time": "Mon 7:00 PM CT",
+    "start": "2026-12-15T01:00Z",
+    "book": "DraftKings",
+    "line": "GS -1.5",
+    "home_line": 1.5,
+    "home_line_open": 1.5,
+    "spread_odds": [
+     -102,
+     -119
+    ],
+    "total": 224.5,
+    "total_open": 224.5,
+    "home_ml": -106,
+    "away_ml": -111,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 7.2,
+    "model_b": 6.7,
+    "games_played": [
+     24,
+     26
+    ],
+    "neutral": false,
+    "records": [
+     "14-10",
+     "17-9"
+    ],
+    "venue": "FedExForum",
+    "tv": "DAZN MEM",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Karim Lopez",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Ty Jerome",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Cameron Boozer",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "GG Jackson",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Richie Saunders",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Moses Moody",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Jimmy Butler III",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Kristaps Porzingis",
+      "pos": "C",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Draymond Green",
+      "Stephen Curry",
+      "Yaxel Lendeborg"
+     ],
+     [
+      "Cam Spencer",
+      "Cedric Coward",
+      "Ty Jerome"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     6.8,
+     2.4
+    ],
+    "decision": "PAPER",
+    "reason": "Both models agree, but confidence 6.0 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "flags": [
+     "Star Ty Jerome (Memphis Grizzlies) Out",
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Warriors 2 day(s), Grizzlies 2 day(s)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [],
+    "invalidation": [
+     "Line moves past -2.2",
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 224.4,
+    "gap_a": 8.7,
+    "gap_b": 8.2,
+    "gap_min": 8.2,
+    "pick": "Memphis Grizzlies +1.5",
+    "price": -119,
+    "side": "home",
+    "fair_line": -7.0,
+    "playable_to": -2.2,
+    "sim_cover": 0.751,
+    "history": {
+     "adj": -0.12,
+     "key": "NBA spread dog",
+     "w": 28,
+     "l": 27,
+     "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 6.0,
+    "components": {
+     "efficiency": 0.91,
+     "veto": 1.0,
+     "models": 1.5,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": -0.12
+    },
+    "total_gap": -0.1,
     "stake": 0
    },
    {
@@ -499,8 +679,8 @@
     "home_line": -1.5,
     "home_line_open": -2.5,
     "spread_odds": [
-     -108,
-     -112
+     -112,
+     -108
     ],
     "total": 222.5,
     "total_open": 221.5,
@@ -527,6 +707,11 @@
       "player": "Luke Kennard",
       "pos": "G",
       "status": "Out"
+     },
+     {
+      "player": "Koa Peat",
+      "pos": "F",
+      "status": "Day-To-Day"
      },
      {
       "player": "Khaman Maluach",
@@ -618,7 +803,7 @@
     "gap_b": -7.9,
     "gap_min": 7.9,
     "pick": "Atlanta Hawks +1.5",
-    "price": -108,
+    "price": -112,
     "side": "away",
     "fair_line": -3.8,
     "playable_to": null,
@@ -654,173 +839,6 @@
     "total_gap": 4.2
    },
    {
-    "id": "401910106",
-    "sport": "NBA",
-    "game": "Philadelphia 76ers @ Orlando Magic",
-    "home": "Orlando Magic",
-    "away": "Philadelphia 76ers",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "PHI -2.5",
-    "home_line": 2.5,
-    "home_line_open": 2.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 211.5,
-    "total_open": 210.5,
-    "home_ml": 109,
-    "away_ml": -129,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 2.0,
-    "model_b": 8.5,
-    "games_played": [
-     26,
-     23
-    ],
-    "neutral": false,
-    "records": [
-     "18-8",
-     "12-11"
-    ],
-    "venue": "Kia Center",
-    "tv": "NBCSN",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Franz Wagner",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Izaiyah Nelson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Noah Penda",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Jonathan Isaac",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Paolo Banchero",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Jaylen Brown",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Dean Wade",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Ariel Hukporti",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Jaylen Brown",
-      "Joel Embiid",
-      "LeBron James",
-      "Tyrese Maxey"
-     ],
-     [
-      "Anthony Black",
-      "Desmond Bane",
-      "Franz Wagner",
-      "Wendell Carter Jr."
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -4.4,
-     8.2
-    ],
-    "decision": "WATCH",
-    "reason": "Both models agree, but confidence 4.5 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
-    "flags": [
-     "Star Jaylen Brown (Philadelphia 76ers) Out",
-     "Star Franz Wagner (Orlando Magic) Out",
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: 76ers 2 day(s), Magic 2 day(s)",
-     "Indoors - weather does not matter",
-     "Last 5 games agree (our side +8.2 a game, theirs -4.4)"
-    ],
-    "against": [
-     "One model is only barely past the bar"
-    ],
-    "invalidation": [
-     "Line moves past +2.5",
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 220.3,
-    "gap_a": 4.5,
-    "gap_b": 11.0,
-    "gap_min": 4.5,
-    "pick": "Orlando Magic +2.5",
-    "price": -112,
-    "side": "home",
-    "fair_line": -5.3,
-    "playable_to": 2.5,
-    "sim_cover": 0.733,
-    "history": {
-     "adj": -0.12,
-     "key": "NBA spread dog",
-     "w": 28,
-     "l": 27,
-     "text": "Our record on NBA spread dog: 28-27 (last 60 days, recent counts more) -> -0.12 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.5,
-    "components": {
-     "efficiency": 0.5,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 0.0,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.12
-    },
-    "total_gap": 8.8,
-    "total_lean": "Over 211.5 (season scoring says 220.3) - WATCH only, totals have no past-games test yet",
-    "stake": 0
-   },
-   {
     "id": "401910113",
     "sport": "NBA",
     "game": "Minnesota Timberwolves @ Utah Jazz",
@@ -836,7 +854,7 @@
      -107,
      -113
     ],
-    "total": 228.5,
+    "total": 229.5,
     "total_open": 222.5,
     "home_ml": 168,
     "away_ml": -202,
@@ -974,7 +992,7 @@
      "situational": 0.5,
      "our history": -0.09
     },
-    "total_gap": -4.0
+    "total_gap": -5.0
    },
    {
     "id": "401910109",
@@ -1137,165 +1155,6 @@
     "total_gap": -4.7
    },
    {
-    "id": "401910105",
-    "sport": "NBA",
-    "game": "Brooklyn Nets @ Detroit Pistons",
-    "home": "Detroit Pistons",
-    "away": "Brooklyn Nets",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "DET -8.5",
-    "home_line": -8.5,
-    "home_line_open": -8.5,
-    "spread_odds": [
-     -105,
-     -115
-    ],
-    "total": 213.5,
-    "total_open": 212.5,
-    "home_ml": -357,
-    "away_ml": 285,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 10.6,
-    "model_b": 6.9,
-    "games_played": [
-     24,
-     24
-    ],
-    "neutral": false,
-    "records": [
-     "8-16",
-     "15-9"
-    ],
-    "venue": "Little Caesars Arena",
-    "tv": "DAZN (YES)",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Jalen Duren",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Javonte Green",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Paul Reed",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Cade Cunningham",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Taurean Prince",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Trey Murphy III",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Moritz Wagner",
-      "pos": "C",
-      "status": "Out"
-     },
-     {
-      "player": "Nolan Traore",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Day'Ron Sharpe",
-      "Julius Randle"
-     ],
-     [
-      "Ausar Thompson",
-      "Cade Cunningham",
-      "Duncan Robinson"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     1
-    ],
-    "form5": [
-     4.4,
-     2.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Brooklyn Nets on a back-to-back",
-     "Detroit Pistons on a back-to-back",
-     "Star Cade Cunningham (Detroit Pistons) Out"
-    ],
-    "factors": [
-     "Rest: Nets 1 day(s), Pistons 1 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 222.5,
-    "gap_a": 2.1,
-    "gap_b": -1.6,
-    "gap_min": 2.1,
-    "pick": "Detroit Pistons -8.5",
-    "price": -115,
-    "side": "home",
-    "fair_line": -8.8,
-    "playable_to": null,
-    "sim_cover": 0.508,
-    "history": {
-     "adj": -0.09,
-     "key": "NBA spread fav",
-     "w": 26,
-     "l": 29,
-     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.1,
-    "components": {
-     "efficiency": 0.24,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.09
-    },
-    "total_gap": 9.0,
-    "total_lean": "Over 213.5 (season scoring says 222.5) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401910111",
     "sport": "NBA",
     "game": "New York Knicks @ Houston Rockets",
@@ -1308,13 +1167,13 @@
     "home_line": -2.5,
     "home_line_open": -3.5,
     "spread_odds": [
-     -112,
-     -108
+     -106,
+     -114
     ],
     "total": 216.5,
     "total_open": 212.5,
-    "home_ml": -134,
-    "away_ml": 113,
+    "home_ml": -135,
+    "away_ml": 114,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 7.6,
@@ -1348,11 +1207,6 @@
       "player": "Miles McBride",
       "pos": "G",
       "status": "Out"
-     },
-     {
-      "player": "Andre Drummond",
-      "pos": "C",
-      "status": "Day-To-Day"
      },
      {
       "player": "Jordan Clarkson",
@@ -1411,7 +1265,7 @@
     "gap_b": 10.2,
     "gap_min": 5.1,
     "pick": "Houston Rockets -2.5",
-    "price": -108,
+    "price": -114,
     "side": "home",
     "fair_line": -10.2,
     "playable_to": -3.1,
@@ -1588,319 +1442,6 @@
     },
     "total_gap": 6.8,
     "total_lean": "Over 225.5 (season scoring says 232.3) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401910104",
-    "sport": "NBA",
-    "game": "Toronto Raptors @ Charlotte Hornets",
-    "home": "Charlotte Hornets",
-    "away": "Toronto Raptors",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "TOR -1.5",
-    "home_line": 1.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -101,
-     -120
-    ],
-    "total": 211.5,
-    "total_open": 210.5,
-    "home_ml": -108,
-    "away_ml": -110,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -3.2,
-    "model_b": -3.4,
-    "games_played": [
-     24,
-     23
-    ],
-    "neutral": false,
-    "records": [
-     "10-14",
-     "6-17"
-    ],
-    "venue": "Spectrum Center",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Kon Knueppel",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Collin Murray-Boyles",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "RJ Barrett",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Trayce Jackson-Davis",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Immanuel Quickley",
-      "Jakob Poeltl",
-      "RJ Barrett",
-      "Scottie Barnes"
-     ],
-     [
-      "Brandon Miller",
-      "Coby White",
-      "Moussa Diabate",
-      "Naz Reid"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     1,
-     2
-    ],
-    "form5": [
-     -1.0,
-     -1.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [
-     "Toronto Raptors on a back-to-back",
-     "Star RJ Barrett (Toronto Raptors) Out"
-    ],
-    "factors": [
-     "Rest: Raptors 1 day(s), Hornets 2 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Our side has less rest"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 218.8,
-    "gap_a": -1.7,
-    "gap_b": -1.9,
-    "gap_min": 1.9,
-    "pick": "Toronto Raptors -1.5",
-    "price": -101,
-    "side": "away",
-    "fair_line": -3.3,
-    "playable_to": null,
-    "sim_cover": 0.557,
-    "history": {
-     "adj": -0.09,
-     "key": "NBA spread fav",
-     "w": 26,
-     "l": 29,
-     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 3.7,
-    "components": {
-     "efficiency": 0.21,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.2,
-     "our history": -0.09
-    },
-    "total_gap": 7.3,
-    "total_lean": "Over 211.5 (season scoring says 218.8) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401910110",
-    "sport": "NBA",
-    "game": "Golden State Warriors @ Memphis Grizzlies",
-    "home": "Memphis Grizzlies",
-    "away": "Golden State Warriors",
-    "time": "Mon 7:00 PM CT",
-    "start": "2026-12-15T01:00Z",
-    "book": "DraftKings",
-    "line": "MEM -1.5",
-    "home_line": -1.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     -121,
-     100
-    ],
-    "total": 224.5,
-    "total_open": 224.5,
-    "home_ml": -110,
-    "away_ml": -107,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 7.2,
-    "model_b": 6.7,
-    "games_played": [
-     24,
-     26
-    ],
-    "neutral": false,
-    "records": [
-     "14-10",
-     "17-9"
-    ],
-    "venue": "FedExForum",
-    "tv": "DAZN MEM",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Karim Lopez",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Ty Jerome",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Cameron Boozer",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "GG Jackson",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Richie Saunders",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Draymond Green",
-      "pos": "F",
-      "status": "Day-To-Day"
-     },
-     {
-      "player": "Moses Moody",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Jimmy Butler III",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Kristaps Porzingis",
-      "pos": "C",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Draymond Green",
-      "Stephen Curry",
-      "Yaxel Lendeborg"
-     ],
-     [
-      "Cam Spencer",
-      "Cedric Coward",
-      "Ty Jerome"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     6.8,
-     2.4
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Star Draymond Green (Golden State Warriors) Day-To-Day; Star Ty Jerome (Memphis Grizzlies) Out",
-    "flags": [
-     "Star Draymond Green (Golden State Warriors) Day-To-Day",
-     "Star Ty Jerome (Memphis Grizzlies) Out"
-    ],
-    "factors": [
-     "Rest: Warriors 2 day(s), Grizzlies 2 day(s)",
-     "Line moved 3 pts toward Memphis Grizzlies since open (+1.5 to -1.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open"
-    ],
-    "invalidation": [
-     "Line moves past -2.2",
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 224.4,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": 5.7,
-    "gap_b": 5.2,
-    "gap_min": 5.2,
-    "pick": "Memphis Grizzlies -1.5",
-    "price": 100,
-    "side": "home",
-    "fair_line": -7.0,
-    "playable_to": -2.2,
-    "sim_cover": 0.669,
-    "history": {
-     "adj": -0.09,
-     "key": "NBA spread fav",
-     "w": 26,
-     "l": 29,
-     "text": "Our record on NBA spread fav: 26-29 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": true,
-    "one_model": false,
-    "veto": true,
-    "conf": 3.6,
-    "components": {
-     "efficiency": 0.58,
-     "veto": 0.0,
-     "models": 1.5,
-     "starters": 0.0,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.09
-    },
-    "total_gap": -0.1
    }
   ],
   "n_past": 370,
@@ -1909,6 +1450,122 @@
  {
   "sport": "CBB",
   "games": [
+   {
+    "id": "401924924",
+    "sport": "CBB",
+    "game": "Winthrop Eagles @ Wyoming Cowboys",
+    "home": "Wyoming Cowboys",
+    "away": "Winthrop Eagles",
+    "time": "Mon 7:30 PM CT",
+    "start": "2026-12-15T01:30Z",
+    "book": "DraftKings",
+    "line": "WYO -22.5",
+    "home_line": -22.5,
+    "home_line_open": -20.5,
+    "spread_odds": [
+     -112,
+     -108
+    ],
+    "total": 162.5,
+    "total_open": 155.5,
+    "home_ml": -3800,
+    "away_ml": 1860,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 17.4,
+    "model_b": 15.9,
+    "games_played": [
+     12,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "3-9",
+     "8-3"
+    ],
+    "venue": "Arena-Auditorium",
+    "tv": "MW+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Keshawn Fisher",
+      "Seifeldin Hendawy"
+     ],
+     [
+      "Nasir Meyer"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     3
+    ],
+    "form5": [
+     4.6,
+     10.4
+    ],
+    "decision": "PAPER",
+    "reason": "Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.8 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
+    "flags": [],
+    "factors": [
+     "Rest: Eagles 2 day(s), Cowboys 3 day(s)",
+     "Line moved 2 pts toward Wyoming Cowboys since open (-20.5 to -22.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side +4.6 a game, theirs +10.4)"
+    ],
+    "invalidation": [
+     "Line moves past +21.9",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 162.7,
+    "gap_a": -5.1,
+    "gap_b": -6.6,
+    "gap_min": 5.1,
+    "pick": "Winthrop Eagles +22.5",
+    "price": -112,
+    "side": "away",
+    "fair_line": 16.7,
+    "playable_to": 21.9,
+    "sim_cover": 0.702,
+    "history": {
+     "adj": 0.12,
+     "key": "CBB spread dog",
+     "w": 318,
+     "l": 247,
+     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": false,
+    "conf": 6.8,
+    "components": {
+     "efficiency": 0.57,
+     "veto": 1.5,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.12
+    },
+    "total_gap": 0.2,
+    "stake": 0
+   },
    {
     "id": "401921730",
     "sport": "CBB",
@@ -2033,120 +1690,6 @@
     "locked": true
    },
    {
-    "id": "401924924",
-    "sport": "CBB",
-    "game": "Winthrop Eagles @ Wyoming Cowboys",
-    "home": "Wyoming Cowboys",
-    "away": "Winthrop Eagles",
-    "time": "Mon 7:30 PM CT",
-    "start": "2026-12-15T01:30Z",
-    "book": "DraftKings",
-    "line": "WYO -21.5",
-    "home_line": -21.5,
-    "home_line_open": -20.5,
-    "spread_odds": [
-     -105,
-     -115
-    ],
-    "total": 162.5,
-    "total_open": 155.5,
-    "home_ml": -3800,
-    "away_ml": 1860,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 17.4,
-    "model_b": 15.9,
-    "games_played": [
-     12,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "3-9",
-     "8-3"
-    ],
-    "venue": "Arena-Auditorium",
-    "tv": "MW+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Keshawn Fisher",
-      "Seifeldin Hendawy"
-     ],
-     [
-      "Nasir Meyer"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     3
-    ],
-    "form5": [
-     4.6,
-     10.4
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Eagles 2 day(s), Cowboys 3 day(s)",
-     "Line moved 1 pts toward Wyoming Cowboys since open (-20.5 to -21.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +4.6 a game, theirs +10.4)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 162.7,
-    "gap_a": -4.1,
-    "gap_b": -5.6,
-    "gap_min": 5.6,
-    "pick": "Winthrop Eagles +21.5",
-    "price": -105,
-    "side": "away",
-    "fair_line": 16.7,
-    "playable_to": null,
-    "sim_cover": 0.67,
-    "history": {
-     "adj": 0.12,
-     "key": "CBB spread dog",
-     "w": 318,
-     "l": 247,
-     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.9,
-    "components": {
-     "efficiency": 0.62,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.12
-    },
-    "total_gap": 0.2
-   },
-   {
     "id": "401921737",
     "sport": "CBB",
     "game": "Arizona State Sun Devils @ Oregon State Beavers",
@@ -2159,13 +1702,13 @@
     "home_line": 1.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     106,
-     -128
+     100,
+     -121
     ],
     "total": 156.5,
     "total_open": 151.5,
-    "home_ml": -108,
-    "away_ml": -112,
+    "home_ml": -104,
+    "away_ml": -116,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 2.2,
@@ -2227,7 +1770,7 @@
     "gap_b": 7.4,
     "gap_min": 7.4,
     "pick": "Oregon State Beavers +1.5",
-    "price": -128,
+    "price": -121,
     "side": "home",
     "fair_line": -4.0,
     "playable_to": null,
@@ -2261,239 +1804,6 @@
      "our history": 0.12
     },
     "total_gap": -0.3
-   },
-   {
-    "id": "401921750",
-    "sport": "CBB",
-    "game": "Stetson Hatters @ Cincinnati Bearcats",
-    "home": "Cincinnati Bearcats",
-    "away": "Stetson Hatters",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "CIN -29.5",
-    "home_line": -29.5,
-    "home_line_open": -30.5,
-    "spread_odds": [
-     -110,
-     -110
-    ],
-    "total": 146.5,
-    "total_open": 144.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 25.7,
-    "model_b": 17.4,
-    "games_played": [
-     10,
-     10
-    ],
-    "neutral": false,
-    "records": [
-     "3-7",
-     "9-1"
-    ],
-    "venue": "Fifth Third Arena (OH)",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Collin Kuhl",
-      "Thiago Sucatzky"
-     ],
-     [
-      "Elijah Perryman",
-      "Tyler Tejada"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     9,
-     9
-    ],
-    "form5": [
-     -2.8,
-     11.8
-    ],
-    "decision": "CASH",
-    "reason": "Locked as a main at 00:25. Learned play: graded 6.0 (under the usual bar), but CBB dog 20+ is 67-46 (+14.7 units) on the Board - 56.4% after the pull toward 50/50 vs 52.5% break-even. Smaller stake ($10) because the grade is lower. Both models agree, but CBB is a paper sport until you graduate it ('approve CBB'); confidence 6.0 is under 7.0. Past-games test for this kind of pick: 51.5% over 464.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Hatters 9 day(s), Bearcats 9 day(s)",
-     "Line moved 1 pts toward Stetson Hatters since open (-30.5 to -29.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -2.8 a game, theirs +11.8)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 147.9,
-    "gap_a": -3.8,
-    "gap_b": -12.1,
-    "gap_min": 12.1,
-    "pick": "Stetson Hatters +30.5",
-    "price": -110,
-    "side": "away",
-    "fair_line": 21.5,
-    "playable_to": 30.2,
-    "sim_cover": 0.766,
-    "history": {
-     "adj": 0.11,
-     "key": "CBB spread dog",
-     "w": 317,
-     "l": 247,
-     "text": "Our record on CBB spread dog: 317-247 (last 60 days, recent counts more) -> +0.11 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 6.0,
-    "components": {
-     "efficiency": 0.54,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.11
-    },
-    "total_gap": 1.4,
-    "now_says": "WATCH Stetson Hatters +29.5 5.4",
-    "stake": 10,
-    "learned": true,
-    "locked": true
-   },
-   {
-    "id": "401926860",
-    "sport": "CBB",
-    "game": "Towson Tigers @ Howard Bison",
-    "home": "Howard Bison",
-    "away": "Towson Tigers",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "TOW -1.5",
-    "home_line": 1.5,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     101,
-     -122
-    ],
-    "total": 138.5,
-    "total_open": 137.5,
-    "home_ml": -101,
-    "away_ml": -119,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 1.5,
-    "model_b": 1.2,
-    "games_played": [
-     10,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "6-4",
-     "6-5"
-    ],
-    "venue": "Burr Gymnasium",
-    "tv": "",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Alex Atkinson",
-      "Christian Doerr",
-      "Jaquan Womack"
-     ],
-     [
-      "Cam Gillus",
-      "Cedric Taylor III"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     12,
-     4
-    ],
-    "form5": [
-     2.8,
-     4.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Tigers 12 day(s), Bison 4 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 141.3,
-    "gap_a": 3.0,
-    "gap_b": 2.7,
-    "gap_min": 3.0,
-    "pick": "Howard Bison +1.5",
-    "price": -122,
-    "side": "home",
-    "fair_line": -1.4,
-    "playable_to": null,
-    "sim_cover": 0.603,
-    "history": {
-     "adj": 0.12,
-     "key": "CBB spread dog",
-     "w": 318,
-     "l": 247,
-     "text": "Our record on CBB spread dog: 318-247 (last 60 days, recent counts more) -> +0.12 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.5,
-    "components": {
-     "efficiency": 0.34,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.12
-    },
-    "total_gap": 2.8
    },
    {
     "id": "401920764",
@@ -2729,122 +2039,6 @@
     "total_gap": 4.2
    },
    {
-    "id": "401926737",
-    "sport": "CBB",
-    "game": "Northwestern State Demons @ UT Martin Skyhawks",
-    "home": "UT Martin Skyhawks",
-    "away": "Northwestern State Demons",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "UTM -9.5",
-    "home_line": -9.5,
-    "home_line_open": -10.5,
-    "spread_odds": [
-     -112,
-     -108
-    ],
-    "total": 131.5,
-    "total_open": 128.5,
-    "home_ml": -469,
-    "away_ml": 365,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 9.4,
-    "model_b": 10.6,
-    "games_played": [
-     10,
-     12
-    ],
-    "neutral": false,
-    "records": [
-     "4-6",
-     "8-4"
-    ],
-    "venue": "Kathleen and Tom Elam Center",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Isaiah Vick",
-      "Kai Simpson"
-     ],
-     [
-      "Davi Remagen",
-      "Nikas Stuknys",
-      "Sasha Savkov"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     6,
-     5
-    ],
-    "form5": [
-     4.4,
-     10.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Demons 6 day(s), Skyhawks 5 day(s)",
-     "Line moved 1 pts toward Northwestern State Demons since open (-10.5 to -9.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)",
-     "Last 5 games agree (our side +10.6 a game, theirs +4.4)"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 149.6,
-    "gap_a": -0.1,
-    "gap_b": 1.1,
-    "gap_min": 1.1,
-    "pick": "UT Martin Skyhawks -9.5",
-    "price": -108,
-    "side": "home",
-    "fair_line": -10.0,
-    "playable_to": null,
-    "sim_cover": 0.518,
-    "history": {
-     "adj": -0.19,
-     "key": "CBB spread fav",
-     "w": 32,
-     "l": 39,
-     "text": "Our record on CBB spread fav: 32-39 (last 60 days, recent counts more) -> -0.19 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.9,
-    "components": {
-     "efficiency": 0.13,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.19
-    },
-    "total_gap": 18.1,
-    "total_lean": "Over 131.5 (season scoring says 149.6) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401925945",
     "sport": "CBB",
     "game": "Denver Pioneers @ Utah Tech Trailblazers",
@@ -2860,7 +2054,7 @@
      -102,
      -118
     ],
-    "total": 147.5,
+    "total": 148.5,
     "total_open": 146.5,
     "home_ml": -135,
     "away_ml": 112,
@@ -2957,7 +2151,7 @@
      "situational": 0.5,
      "our history": -0.19
     },
-    "total_gap": 4.0
+    "total_gap": 3.0
    },
    {
     "id": "401911527",
@@ -2972,13 +2166,13 @@
     "home_line": -2.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -106,
-     -114
+     -112,
+     -108
     ],
     "total": 143.5,
     "total_open": 140.5,
-    "home_ml": -155,
-    "away_ml": 128,
+    "home_ml": -149,
+    "away_ml": 124,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 4.1,
@@ -3040,7 +2234,7 @@
     "gap_b": 3.8,
     "gap_min": 3.8,
     "pick": "UC Davis Aggies -2.5",
-    "price": -114,
+    "price": -108,
     "side": "home",
     "fair_line": -5.2,
     "playable_to": null,
@@ -3663,141 +2857,6 @@
     "components": {
      "efficiency": 0.78,
      "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.07
-    }
-   },
-   {
-    "id": "401892927",
-    "sport": "NHL",
-    "game": "Florida Panthers @ Philadelphia Flyers",
-    "home": "Philadelphia Flyers",
-    "away": "Florida Panthers",
-    "time": "Mon 6:00 PM CT",
-    "start": "2026-12-15T00:00Z",
-    "book": "DraftKings",
-    "line": "FLA -122",
-    "home_line": 122.0,
-    "home_line_open": 1.5,
-    "spread_odds": [
-     200,
-     -245
-    ],
-    "total": 5.5,
-    "total_open": 5.5,
-    "home_ml": 102,
-    "away_ml": -122,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": -0.4,
-    "model_b": -0.9,
-    "games_played": [
-     30,
-     30
-    ],
-    "neutral": false,
-    "records": [
-     "20-10-3",
-     "11-17-6"
-    ],
-    "venue": "Xfinity Mobile Arena",
-    "tv": "ESPN+, Scripps Sports, NBC Sports Phil",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Porter Martone",
-      "pos": "RW",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Matthew Tkachuk",
-      "pos": "LW",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Brady Tkachuk",
-      "Seth Jones"
-     ],
-     [
-      "Jamie Drysdale",
-      "Matvei Michkov"
-     ]
-    ],
-    "goalies": [
-     "Akira Schmid",
-     "Joseph Woll"
-    ],
-    "rest": [
-     2,
-     3
-    ],
-    "form5": [
-     1.2,
-     0.0
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 12+ win-chance points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Panthers 2 day(s), Flyers 3 day(s)",
-     "Line moved 120.5 pts toward Florida Panthers since open (+1.5 to +122 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Akira Schmid (Panthers), Joseph Woll (Flyers)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past -160 (our fair price)"
-    ],
-    "total_model": 6.1,
-    "gap_a": -4.4,
-    "gap_b": -13.4,
-    "win_prob": [
-     0.615,
-     0.385
-    ],
-    "market_prob": [
-     0.526,
-     0.474
-    ],
-    "pick": "Florida Panthers ML (-122)",
-    "price": -122,
-    "side": "away",
-    "gap_min": 13.4,
-    "fair_line": -160,
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": -0.07,
-     "key": "NHL ml",
-     "w": 105,
-     "l": 102,
-     "text": "Our record on NHL ml: 105-102 (last 60 days, recent counts more) -> -0.07 to confidence"
-    },
-    "conf": 5.9,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
