@@ -2944,6 +2944,30 @@
     "mult": 1.0,
     "stake": 15,
     "placed": false
+   },
+   {
+    "id": "2026-12-16|4895746|points",
+    "pick": "Jayden Reid Lower 17.5 Points",
+    "player": "Jayden Reid",
+    "sport": "CBB",
+    "game": "Memphis Tigers @ Texas Longhorns",
+    "event_id": "401906873",
+    "stat": "points",
+    "side": "lower",
+    "line": 17.5,
+    "p": 0.556,
+    "mkt": 0.498,
+    "edge": 5.8,
+    "conf": 5.5,
+    "playable_to": null,
+    "start": "2026-12-17T02:00:00Z",
+    "time": "Wed 8:00 PM CT",
+    "added_at": "02:12",
+    "status": "OPEN",
+    "odds": "-110",
+    "mult": 1.0,
+    "stake": 15,
+    "placed": false
    }
   ],
   "parlays": [
@@ -2990,19 +3014,22 @@
       "start": "2026-12-17T00:00:00Z",
       "time": "Wed 6:00 PM CT",
       "added_at": "00:07",
-      "status": "OPEN",
+      "status": "PULL",
       "odds": "-127",
-      "mult": 0.91
+      "mult": 0.91,
+      "pull_why": "Our numbers flipped to the other side (Will Riley Higher 9.5 Pts+Reb+Ast)",
+      "pulled_at": "02:12"
      }
     ],
     "stake": 15,
     "chance": 0.302,
     "pays": 2.73,
     "need": 0.366,
-    "status": "OPEN",
+    "status": "PULL",
     "added_at": "00:07",
     "placed": false,
-    "why": "Anchor Sonny Wilson Lower 16.5 Points (5.5) + leg Will Riley Lower 9.5 Pts+Reb+Ast (6.6). Different games, one confident pick. Pays 2.73x on Underdog."
+    "why": "Anchor Sonny Wilson Lower 16.5 Points (5.5) + leg Will Riley Lower 9.5 Pts+Reb+Ast (6.6). Different games, one confident pick. Pays 2.73x on Underdog.",
+    "pull_why": "Our numbers flipped to the other side (Will Riley Higher 9.5 Pts+Reb+Ast)"
    },
    {
     "name": "Prop parlay 2",
@@ -3025,10 +3052,11 @@
       "start": "2026-12-17T01:00:00Z",
       "time": "Wed 7:00 PM CT",
       "added_at": "00:32",
-      "status": "OPEN",
+      "status": "PULL",
       "odds": "-159",
       "mult": 0.82,
-      "thin": "Thinner now: our chance 61% vs Underdog's 58% (was 61% vs 58%). Still our side, so not pulled."
+      "pull_why": "Now a pass: No sportsbook has this line to compare with, and our own number has not beaten Underdog's - no call.",
+      "pulled_at": "02:12"
      },
      {
       "id": "2026-12-16|3134916|pts_rebs_asts",
@@ -3064,7 +3092,7 @@
     "added_at": "00:32",
     "placed": false,
     "why": "Two leans, no PLAY anchor (your parlay rule): Zach LaVine Higher 2.5 Rebounds (7.8) + Jordan McLaughlin Lower 9.5 Pts+Reb+Ast (6.9). Different games. Pays 2.46x on Underdog.",
-    "pull_why": "Line came off Underdog's board - he may be out or limited"
+    "pull_why": "Now a pass: No sportsbook has this line to compare with, and our own number has not beaten Underdog's - no call."
    }
   ]
  }
