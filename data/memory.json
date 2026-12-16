@@ -146,11 +146,11 @@
   },
   "NBA dog under 10": {
    "w": 26,
-   "l": 26,
-   "units": -2.55,
-   "be": 0.5267,
-   "shrunk": 0.5,
-   "status": "learning"
+   "l": 27,
+   "units": -3.55,
+   "be": 0.5268,
+   "shrunk": 0.4951,
+   "status": "proven loser"
   },
   "CFB conf 7-7.9": {
    "w": 6,
@@ -234,10 +234,10 @@
   },
   "NBA conf 5.5-5.9": {
    "w": 19,
-   "l": 18,
-   "units": -0.73,
-   "be": 0.5229,
-   "shrunk": 0.5057,
+   "l": 19,
+   "units": -1.73,
+   "be": 0.5231,
+   "shrunk": 0.5,
    "status": "learning"
   },
   "CFB conf 8+": {
@@ -716,6 +716,13 @@
    "from": "proven loser",
    "to": "learning",
    "text": "CFB dog 10-20: 17-17 (50%, -1.5 units). Counted as 50.0% after the pull toward 50/50; break-even 52.4%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-12-16",
+   "what": "NBA dog under 10",
+   "from": "learning",
+   "to": "proven loser",
+   "text": "NBA dog under 10: 26-27 (49%, -3.5 units). Counted as 49.5% after the pull toward 50/50; break-even 52.7%. Now proven loser - cash picks of this kind drop to $10."
   }
  ],
  "learned": {
@@ -1774,5 +1781,5 @@
    "strong": false
   }
  },
- "updated": "12/16 12:57 AM"
+ "updated": "12/16 01:22 AM"
 }
