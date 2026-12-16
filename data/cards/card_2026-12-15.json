@@ -20,13 +20,13 @@
     "away": "Denver Nuggets",
     "time": "Tue 10:00 PM CT",
     "start": "2026-12-16T04:00Z",
-    "book": "Draft Kings",
-    "line": "DEN -3.5",
-    "home_line": 3.5,
+    "book": "DraftKings",
+    "line": "DEN -2.5",
+    "home_line": 2.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -103,
-     -117
+     -113,
+     -107
     ],
     "total": 235.5,
     "total_open": 230.5,
@@ -111,14 +111,14 @@
      -10.2
     ],
     "decision": "PAPER",
-    "reason": "Both models agree, but confidence 5.8 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
     "flags": [
      "Star Damian Lillard (Portland Trail Blazers) Out",
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
      "Rest: Nuggets 3 day(s), Blazers 3 day(s)",
-     "Line moved 2 pts toward Denver Nuggets since open (+1.5 to +3.5 home)",
+     "Line moved 1 pts toward Denver Nuggets since open (+1.5 to +2.5 home)",
      "Indoors - weather does not matter",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
@@ -130,15 +130,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 228.0,
-    "gap_a": 9.6,
-    "gap_b": 8.6,
-    "gap_min": 8.6,
-    "pick": "Portland Trail Blazers +3.5",
-    "price": -117,
+    "gap_a": 8.6,
+    "gap_b": 7.6,
+    "gap_min": 7.6,
+    "pick": "Portland Trail Blazers +2.5",
+    "price": -107,
     "side": "home",
     "fair_line": -5.6,
     "playable_to": -0.6,
-    "sim_cover": 0.767,
+    "sim_cover": 0.742,
     "history": {
      "adj": -0.09,
      "key": "NBA spread dog",
@@ -155,9 +155,9 @@
     "models_agree": true,
     "one_model": false,
     "veto": false,
-    "conf": 5.8,
+    "conf": 5.7,
     "components": {
-     "efficiency": 0.96,
+     "efficiency": 0.84,
      "veto": 1.0,
      "models": 1.5,
      "starters": 0.75,
@@ -186,13 +186,13 @@
     "away": "Austin Peay Governors",
     "time": "Tue 9:00 PM CT",
     "start": "2026-12-16T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "SEA -14.5",
     "home_line": -14.5,
     "home_line_open": -14.5,
     "spread_odds": [
-     -109,
-     -111
+     -105,
+     -115
     ],
     "total": 147.5,
     "total_open": 145.5,
@@ -256,7 +256,7 @@
     "gap_b": -3.3,
     "gap_min": 3.3,
     "pick": "Austin Peay Governors +14.5",
-    "price": -109,
+    "price": -105,
     "side": "away",
     "fair_line": 12.5,
     "playable_to": null,
@@ -297,136 +297,7 @@
  },
  {
   "sport": "NHL",
-  "games": [
-   {
-    "id": "401892941",
-    "sport": "NHL",
-    "game": "Washington Capitals @ Dallas Stars",
-    "home": "Dallas Stars",
-    "away": "Washington Capitals",
-    "time": "Tue 8:30 PM CT",
-    "start": "2026-12-16T02:30Z",
-    "book": "Draft Kings",
-    "line": "DAL -118",
-    "home_line": -118.0,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -245,
-     200
-    ],
-    "total": 5.5,
-    "total_open": 6.5,
-    "home_ml": -118,
-    "away_ml": -102,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 0.4,
-    "model_b": -0.2,
-    "games_played": [
-     28,
-     28
-    ],
-    "neutral": false,
-    "records": [
-     "17-13-0",
-     "20-9-2"
-    ],
-    "venue": "American Airlines Center",
-    "tv": "TNT, truTV, MNMT",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Tyler Myers",
-      "pos": "D",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [],
-    "stars": [
-     [
-      "Alex Tuch",
-      "Cole Hutson"
-     ],
-     [
-      "Jason Robertson",
-      "Mikko Rantanen"
-     ]
-    ],
-    "goalies": [
-     "Logan Thompson",
-     "Jake Oettinger"
-    ],
-    "rest": [
-     3,
-     3
-    ],
-    "form5": [
-     2.0,
-     2.2
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [],
-    "factors": [
-     "Rest: Capitals 3 day(s), Stars 3 day(s)",
-     "Line moved 116.5 pts toward Dallas Stars since open (-1.5 to -118 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Logan Thompson (Capitals), Jake Oettinger (Stars)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past +107 (our fair price)"
-    ],
-    "total_model": 6.6,
-    "gap_a": 5.9,
-    "gap_b": -6.1,
-    "win_prob": [
-     0.483,
-     0.517
-    ],
-    "market_prob": [
-     0.483,
-     0.517
-    ],
-    "pick": "Washington Capitals ML (-102)",
-    "price": -102,
-    "side": "away",
-    "gap_min": 6.1,
-    "fair_line": 107,
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": -0.1,
-     "key": "NHL ml",
-     "w": 106,
-     "l": 105,
-     "text": "Our record on NHL ml: 106-105 (last 60 days, recent counts more) -> -0.10 to confidence"
-    },
-    "conf": 6.0,
-    "components": {
-     "efficiency": 0.61,
-     "veto": 1.5,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.1
-    }
-   }
-  ],
-  "n_past": 492,
-  "model_note": "Ratings model (goal margin) and last-10 form turned into win chances vs the moneyline. Checks probable starting goalies and back-to-backs. Tracking only."
+  "games": [],
+  "note": "No games today."
  }
 ]
