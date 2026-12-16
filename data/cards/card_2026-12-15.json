@@ -20,13 +20,13 @@
     "away": "Denver Nuggets",
     "time": "Tue 10:00 PM CT",
     "start": "2026-12-16T04:00Z",
-    "book": "DraftKings",
-    "line": "DEN -1.5",
-    "home_line": 1.5,
+    "book": "Draft Kings",
+    "line": "DEN -2.5",
+    "home_line": 2.5,
     "home_line_open": 1.5,
     "spread_odds": [
-     -114,
-     -106
+     -106,
+     -114
     ],
     "total": 234.5,
     "total_open": 230.5,
@@ -106,14 +106,16 @@
      -10.2
     ],
     "decision": "PAPER",
-    "reason": "Both models agree, but confidence 5.5 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+    "reason": "Both models agree, but confidence 5.7 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
     "flags": [
      "Star Damian Lillard (Portland Trail Blazers) Out",
      "A model is 7+ points from the market - re-check warning, not a reason to bet"
     ],
     "factors": [
      "Rest: Nuggets 3 day(s), Blazers 3 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Denver Nuggets since open (+1.5 to +2.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [
      "Last 5 games point the other way (our side -10.2 a game, theirs -5.4)"
@@ -123,15 +125,15 @@
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 228.0,
-    "gap_a": 7.6,
-    "gap_b": 6.6,
-    "gap_min": 6.6,
-    "pick": "Portland Trail Blazers +1.5",
-    "price": -106,
+    "gap_a": 8.6,
+    "gap_b": 7.6,
+    "gap_min": 7.6,
+    "pick": "Portland Trail Blazers +2.5",
+    "price": -114,
     "side": "home",
     "fair_line": -5.6,
     "playable_to": -0.6,
-    "sim_cover": 0.715,
+    "sim_cover": 0.742,
     "history": {
      "adj": -0.09,
      "key": "NBA spread dog",
@@ -148,9 +150,9 @@
     "models_agree": true,
     "one_model": false,
     "veto": false,
-    "conf": 5.5,
+    "conf": 5.7,
     "components": {
-     "efficiency": 0.73,
+     "efficiency": 0.84,
      "veto": 1.0,
      "models": 1.5,
      "starters": 0.75,
