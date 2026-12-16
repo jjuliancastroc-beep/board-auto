@@ -25,51 +25,51 @@
    "status": "proven loser"
   },
   "CBB dog under 10": {
-   "w": 157,
+   "w": 158,
    "l": 110,
-   "units": 29.16,
-   "be": 0.5302,
-   "shrunk": 0.5741,
+   "units": 30.02,
+   "be": 0.5303,
+   "shrunk": 0.5755,
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
-   "w": 238,
+   "w": 241,
    "l": 189,
-   "units": 23.26,
+   "units": 25.98,
    "be": 0.5285,
-   "shrunk": 0.5514,
+   "shrunk": 0.5542,
    "status": "proven winner"
   },
   "CBB dog 20+": {
-   "w": 70,
-   "l": 46,
-   "units": 17.35,
-   "be": 0.5248,
-   "shrunk": 0.5723,
+   "w": 72,
+   "l": 48,
+   "units": 17.15,
+   "be": 0.5249,
+   "shrunk": 0.5706,
    "status": "proven winner"
   },
   "CBB dog 10-20": {
-   "w": 97,
-   "l": 91,
-   "units": -4.02,
+   "w": 98,
+   "l": 92,
+   "units": -4.08,
    "be": 0.5271,
-   "shrunk": 0.5126,
+   "shrunk": 0.5125,
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
-   "w": 96,
-   "l": 76,
-   "units": 10.9,
+   "w": 97,
+   "l": 79,
+   "units": 8.79,
    "be": 0.5255,
-   "shrunk": 0.545,
-   "status": "proven winner"
+   "shrunk": 0.5398,
+   "status": "learning"
   },
   "NHL ML fav": {
-   "w": 81,
-   "l": 59,
-   "units": -8.39,
-   "be": 0.6097,
-   "shrunk": 0.5579,
+   "w": 83,
+   "l": 61,
+   "units": -9.37,
+   "be": 0.6104,
+   "shrunk": 0.5567,
    "status": "proven loser"
   },
   "NHL conf 7-7.9": {
@@ -81,27 +81,27 @@
    "status": "proven loser"
   },
   "NHL conf 6-6.9": {
-   "w": 66,
-   "l": 65,
-   "units": -13.33,
-   "be": 0.5494,
-   "shrunk": 0.5028,
+   "w": 67,
+   "l": 66,
+   "units": -13.93,
+   "be": 0.5517,
+   "shrunk": 0.5027,
    "status": "proven loser"
   },
   "NHL conf 5.5-5.9": {
-   "w": 25,
-   "l": 22,
-   "units": -3.36,
-   "be": 0.5637,
-   "shrunk": 0.5155,
+   "w": 27,
+   "l": 23,
+   "units": -2.65,
+   "be": 0.562,
+   "shrunk": 0.52,
    "status": "proven loser"
   },
   "NHL ML dog": {
-   "w": 25,
+   "w": 26,
    "l": 46,
-   "units": -11.57,
-   "be": 0.4264,
-   "shrunk": 0.4132,
+   "units": -10.47,
+   "be": 0.4271,
+   "shrunk": 0.418,
    "status": "learning"
   },
   "NBA fav": {
@@ -688,12 +688,19 @@
    "from": "proven loser",
    "to": "learning",
    "text": "NBA dog under 10: 26-25 (51%, -1.6 units). Counted as 50.5% after the pull toward 50/50; break-even 52.7%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-12-15",
+   "what": "CBB conf 5.5-5.9",
+   "from": "proven winner",
+   "to": "learning",
+   "text": "CBB conf 5.5-5.9: 97-79 (55%, +8.8 units). Counted as 54.0% after the pull toward 50/50; break-even 52.5%. Now learning - back to watching."
   }
  ],
  "learned": {
-  "w": 24,
+  "w": 25,
   "l": 21,
-  "units": 1.29
+  "units": 2.15
  },
  "paused_until": null,
  "props": {
@@ -778,82 +785,82 @@
    "strong": false
   },
   "CFB passing_tds higher": {
-   "n": 154,
-   "hit": 0.4286,
-   "said": 0.4899,
-   "gap": -0.0372,
+   "n": 155,
+   "hit": 0.4323,
+   "said": 0.4897,
+   "gap": -0.0349,
    "status": "learning",
    "strong": false
   },
   "CFB passing_tds lower": {
-   "n": 154,
-   "hit": 0.5714,
-   "said": 0.5101,
-   "gap": 0.0372,
+   "n": 155,
+   "hit": 0.5677,
+   "said": 0.5103,
+   "gap": 0.0349,
    "status": "learning",
    "strong": false
   },
   "CFB passing_yds higher": {
-   "n": 157,
-   "hit": 0.4713,
+   "n": 158,
+   "hit": 0.4747,
    "said": 0.5001,
-   "gap": -0.0175,
+   "gap": -0.0155,
    "status": "learning",
    "strong": false
   },
   "CFB passing_yds lower": {
-   "n": 157,
-   "hit": 0.5287,
+   "n": 158,
+   "hit": 0.5253,
    "said": 0.4999,
-   "gap": 0.0175,
+   "gap": 0.0155,
    "status": "learning",
    "strong": false
   },
   "CFB rushing_yds higher": {
-   "n": 317,
-   "hit": 0.4511,
+   "n": 320,
+   "hit": 0.45,
    "said": 0.4998,
-   "gap": -0.037,
+   "gap": -0.038,
    "status": "learning",
    "strong": false
   },
   "CFB rushing_yds lower": {
-   "n": 317,
-   "hit": 0.5489,
+   "n": 320,
+   "hit": 0.55,
    "said": 0.5002,
-   "gap": 0.037,
+   "gap": 0.038,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_yds higher": {
-   "n": 528,
-   "hit": 0.5057,
+   "n": 535,
+   "hit": 0.5103,
    "said": 0.5003,
-   "gap": 0.0046,
+   "gap": 0.0084,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_yds lower": {
-   "n": 528,
-   "hit": 0.4943,
+   "n": 535,
+   "hit": 0.4897,
    "said": 0.4997,
-   "gap": -0.0046,
+   "gap": -0.0084,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_rec higher": {
-   "n": 370,
-   "hit": 0.4649,
-   "said": 0.4877,
-   "gap": -0.018,
+   "n": 377,
+   "hit": 0.4721,
+   "said": 0.4875,
+   "gap": -0.0121,
    "status": "learning",
    "strong": false
   },
   "CFB receiving_rec lower": {
-   "n": 370,
-   "hit": 0.5351,
-   "said": 0.5123,
-   "gap": 0.018,
+   "n": 377,
+   "hit": 0.5279,
+   "said": 0.5125,
+   "gap": 0.0121,
    "status": "learning",
    "strong": false
   },
@@ -1570,26 +1577,26 @@
    "strong": false
   },
   "CFB conf 6-6.9 leaned side": {
-   "n": 64,
-   "hit": 0.4219,
-   "said": 0.5229,
-   "gap": -0.0394,
+   "n": 65,
+   "hit": 0.4308,
+   "said": 0.523,
+   "gap": -0.0363,
    "status": "learning",
    "strong": false
   },
   "CFB conf 5.5-5.9 leaned side": {
-   "n": 83,
-   "hit": 0.506,
-   "said": 0.5108,
-   "gap": -0.0022,
+   "n": 84,
+   "hit": 0.5119,
+   "said": 0.5107,
+   "gap": 0.0006,
    "status": "learning",
    "strong": false
   },
   "CFB conf under 5.5 leaned side": {
-   "n": 1283,
-   "hit": 0.4871,
-   "said": 0.4941,
-   "gap": -0.0065,
+   "n": 1300,
+   "hit": 0.4908,
+   "said": 0.494,
+   "gap": -0.003,
    "status": "learning",
    "strong": false
   },
@@ -1746,5 +1753,5 @@
    "strong": false
   }
  },
- "updated": "12/15 08:51 PM"
+ "updated": "12/15 09:17 PM"
 }
