@@ -20,8 +20,8 @@
     ],
     "total": 50.5,
     "total_open": 47.5,
-    "home_ml": 423,
-    "away_ml": -562,
+    "home_ml": 422,
+    "away_ml": -560,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -10.0,
@@ -117,7 +117,7 @@
     "factors": [
      "Rest: 49ers 4 day(s), Chargers 4 day(s)",
      "Line moved 12.5 pts toward San Francisco 49ers since open (-2.5 to +10 home)",
-     "Kickoff forecast: wind 5 mph (gusts 5), 70F, rain chance 0%",
+     "Kickoff forecast: wind 4 mph (gusts 7), 64F, rain chance 0%",
      "Last 5 games agree (our side +11.8 a game, theirs -2.0)"
     ],
     "against": [
@@ -127,11 +127,11 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 5.0,
-     "gust": 5.0,
+     "wind": 4.5,
+     "gust": 6.7,
      "rain": 0,
-     "temp": 70,
-     "src": "NWS"
+     "temp": 64.2,
+     "src": "Open-Meteo"
     },
     "weather": {
      "text": "Mostly clear",
@@ -203,7 +203,7 @@
     "home_line_open": -5.5,
     "spread_odds": [
      -117,
-     -103
+     -104
     ],
     "total": 224.5,
     "total_open": 224.5,
@@ -254,6 +254,11 @@
     ],
     "inj_away": [
      {
+      "player": "Sergio de Larrea",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
       "player": "Tobi Lawal",
       "pos": "F",
       "status": "Day-To-Day"
@@ -270,11 +275,6 @@
      },
      {
       "player": "P.J. Washington",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Sergio de Larrea",
       "pos": "F",
       "status": "Out"
      },
@@ -414,17 +414,17 @@
      {
       "player": "Rui Hachimura",
       "pos": "F",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Derrick Jones Jr.",
       "pos": "F",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Kris Dunn",
       "pos": "G",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Spencer Jones",
@@ -557,8 +557,8 @@
     ],
     "total": 227.5,
     "total_open": 225.5,
-    "home_ml": 119,
-    "away_ml": -141,
+    "home_ml": 113,
+    "away_ml": -134,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": -0.4,
@@ -737,7 +737,7 @@
      -106,
      -115
     ],
-    "total": 144.5,
+    "total": 143.5,
     "total_open": 146.5,
     "home_ml": -295,
     "away_ml": 238,
@@ -834,7 +834,125 @@
      "situational": 0.5,
      "our history": 0.12
     },
-    "total_gap": 0.3
+    "total_gap": 1.3
+   },
+   {
+    "id": "401920927",
+    "sport": "CBB",
+    "game": "Mount St. Mary's Mountaineers @ Nebraska Cornhuskers",
+    "home": "Nebraska Cornhuskers",
+    "away": "Mount St. Mary's Mountaineers",
+    "time": "Thu 6:00 PM CT",
+    "start": "2026-12-18T00:00Z",
+    "book": "DraftKings",
+    "line": "NEB -35.5",
+    "home_line": -35.5,
+    "home_line_open": -33.5,
+    "spread_odds": [
+     -114,
+     -106
+    ],
+    "total": 143.5,
+    "total_open": 145.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 32.3,
+    "model_b": 25.8,
+    "games_played": [
+     11,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "3-8",
+     "10-1"
+    ],
+    "venue": "Pinnacle Bank Arena",
+    "tv": "BTN",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Abdou Khadre Kebe",
+      "Redd Thompson Jr."
+     ],
+     [
+      "Damon Wilkinson",
+      "Pryce Sandfort",
+      "Taj DeGourville"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     5
+    ],
+    "form5": [
+     -9.4,
+     12.2
+    ],
+    "decision": "WATCH",
+    "reason": "Only one model clears the bar - never a bet by itself.",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet"
+    ],
+    "factors": [
+     "Rest: Mountaineers 2 day(s), Cornhuskers 5 day(s)",
+     "Line moved 2 pts toward Nebraska Cornhuskers since open (-33.5 to -35.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "Last 5 games point the other way (our side -9.4 a game, theirs +12.2)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 147.0,
+    "gap_a": -3.2,
+    "gap_b": -9.7,
+    "gap_min": 9.7,
+    "pick": "Mount St. Mary's Mountaineers +35.5",
+    "price": -114,
+    "side": "away",
+    "fair_line": 29.1,
+    "playable_to": null,
+    "sim_cover": 0.721,
+    "history": {
+     "adj": 0.12,
+     "key": "CBB spread dog",
+     "w": 342,
+     "l": 266,
+     "text": "Our record on CBB spread dog: 342-266 (last 60 days, recent counts more) -> +0.12 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": true,
+    "veto": false,
+    "conf": 5.8,
+    "components": {
+     "efficiency": 1.0,
+     "veto": 1.0,
+     "models": 0.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.65,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.12
+    },
+    "total_gap": 3.5
    },
    {
     "id": "401921172",
@@ -955,124 +1073,6 @@
     "total_gap": -0.9
    },
    {
-    "id": "401920927",
-    "sport": "CBB",
-    "game": "Mount St. Mary's Mountaineers @ Nebraska Cornhuskers",
-    "home": "Nebraska Cornhuskers",
-    "away": "Mount St. Mary's Mountaineers",
-    "time": "Thu 6:00 PM CT",
-    "start": "2026-12-18T00:00Z",
-    "book": "DraftKings",
-    "line": "NEB -34.5",
-    "home_line": -34.5,
-    "home_line_open": -33.5,
-    "spread_odds": [
-     -108,
-     -112
-    ],
-    "total": 143.5,
-    "total_open": 145.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 32.3,
-    "model_b": 25.8,
-    "games_played": [
-     11,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "3-8",
-     "10-1"
-    ],
-    "venue": "Pinnacle Bank Arena",
-    "tv": "BTN",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Abdou Khadre Kebe",
-      "Redd Thompson Jr."
-     ],
-     [
-      "Damon Wilkinson",
-      "Pryce Sandfort",
-      "Taj DeGourville"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     5
-    ],
-    "form5": [
-     -9.4,
-     12.2
-    ],
-    "decision": "WATCH",
-    "reason": "Only one model clears the bar - never a bet by itself.",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Mountaineers 2 day(s), Cornhuskers 5 day(s)",
-     "Line moved 1 pts toward Nebraska Cornhuskers since open (-33.5 to -34.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -9.4 a game, theirs +12.2)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 147.0,
-    "gap_a": -2.2,
-    "gap_b": -8.7,
-    "gap_min": 8.7,
-    "pick": "Mount St. Mary's Mountaineers +34.5",
-    "price": -108,
-    "side": "away",
-    "fair_line": 29.1,
-    "playable_to": null,
-    "sim_cover": 0.689,
-    "history": {
-     "adj": 0.12,
-     "key": "CBB spread dog",
-     "w": 342,
-     "l": 266,
-     "text": "Our record on CBB spread dog: 342-266 (last 60 days, recent counts more) -> +0.12 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": false,
-    "conf": 5.7,
-    "components": {
-     "efficiency": 0.97,
-     "veto": 1.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.12
-    },
-    "total_gap": 3.5
-   },
-   {
     "id": "401925634",
     "sport": "CBB",
     "game": "Coppin State Eagles @ Liberty Flames",
@@ -1088,7 +1088,7 @@
      -106,
      -114
     ],
-    "total": 135.5,
+    "total": 134.5,
     "total_open": 134.5,
     "home_ml": -5200,
     "away_ml": 2200,
@@ -1185,8 +1185,8 @@
      "situational": 0.5,
      "our history": 0.12
     },
-    "total_gap": 10.6,
-    "total_lean": "Over 135.5 (season scoring says 146.1) - WATCH only, totals have no past-games test yet"
+    "total_gap": 11.6,
+    "total_lean": "Over 134.5 (season scoring says 146.1) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401920730",
@@ -2351,73 +2351,6 @@
     "total_lean": "Over 143.5 (season scoring says 149.6) - WATCH only, totals have no past-games test yet"
    },
    {
-    "id": "401921179",
-    "sport": "CBB",
-    "game": "Judson Eagles @ IU Indianapolis Jaguars",
-    "home": "IU Indianapolis Jaguars",
-    "away": "Judson Eagles",
-    "time": "Thu 1:00 PM CT",
-    "start": "2026-12-17T19:00Z",
-    "book": null,
-    "line": null,
-    "home_line": null,
-    "home_line_open": null,
-    "spread_odds": [
-     null,
-     null
-    ],
-    "total": null,
-    "total_open": null,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": null,
-    "model_b": null,
-    "games_played": [
-     0,
-     12
-    ],
-    "neutral": false,
-    "records": [
-     null,
-     "6-6"
-    ],
-    "venue": "James T. Morris Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [],
-     [
-      "Billy Smith",
-      "Gus Etchison",
-      "Kameron Tinsley"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     null,
-     5
-    ],
-    "form5": [
-     null,
-     -8.4
-    ],
-    "decision": "PASS",
-    "reason": "Missing line or a model number - no call.",
-    "flags": [],
-    "factors": [
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": []
-   },
-   {
     "id": "401928792",
     "sport": "CBB",
     "game": "Southwest Mustangs @ New Mexico State Aggies",
@@ -3140,8 +3073,8 @@
     "time": "Thu 7:00 PM CT",
     "start": "2026-12-18T01:00Z",
     "book": "DraftKings",
-    "line": "EDM -115",
-    "home_line": -115.0,
+    "line": "EDM -118",
+    "home_line": -118.0,
     "home_line_open": -1.5,
     "spread_odds": [
      -278,
@@ -3149,8 +3082,8 @@
     ],
     "total": 5.5,
     "total_open": 6.5,
-    "home_ml": -115,
-    "away_ml": -105,
+    "home_ml": -118,
+    "away_ml": -102,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 0.5,
@@ -3207,7 +3140,7 @@
     "flags": [],
     "factors": [
      "Rest: Stars 2 day(s), Oilers 3 day(s)",
-     "Line moved 113.5 pts toward Edmonton Oilers since open (-1.5 to -115 home)",
+     "Line moved 116.5 pts toward Edmonton Oilers since open (-1.5 to -118 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Casey DeSmith (Stars), Devon Levi (Oilers)"
     ],
@@ -3217,20 +3150,20 @@
      "Price moves past -118 (our fair price)"
     ],
     "total_model": 6.0,
-    "gap_a": 8.2,
-    "gap_b": -2.0,
+    "gap_a": 7.5,
+    "gap_b": -2.6,
     "win_prob": [
      0.458,
      0.542
     ],
     "market_prob": [
-     0.489,
-     0.511
+     0.483,
+     0.517
     ],
-    "pick": "Edmonton Oilers ML (-115)",
-    "price": -115,
+    "pick": "Edmonton Oilers ML (-118)",
+    "price": -118,
     "side": "home",
-    "gap_min": 8.2,
+    "gap_min": 7.5,
     "fair_line": -118,
     "models_agree": false,
     "one_model": true,
@@ -3252,7 +3185,7 @@
     },
     "conf": 6.2,
     "components": {
-     "efficiency": 0.82,
+     "efficiency": 0.75,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
@@ -3405,8 +3338,8 @@
     "time": "Thu 6:00 PM CT",
     "start": "2026-12-18T00:00Z",
     "book": "DraftKings",
-    "line": "WSH -198",
-    "home_line": -198.0,
+    "line": "WSH -185",
+    "home_line": -185.0,
     "home_line_open": -1.5,
     "spread_odds": [
      -162,
@@ -3414,8 +3347,8 @@
     ],
     "total": 6.5,
     "total_open": 6.5,
-    "home_ml": -198,
-    "away_ml": 164,
+    "home_ml": -185,
+    "away_ml": 154,
     "model_a_name": "Ratings",
     "model_b_name": "Last 10",
     "model_a": 1.0,
@@ -3480,7 +3413,7 @@
     ],
     "factors": [
      "Rest: Wings 2 day(s), Capitals 2 day(s)",
-     "Line moved 196.5 pts toward Washington Capitals since open (-1.5 to -198 home)",
+     "Line moved 183.5 pts toward Washington Capitals since open (-1.5 to -185 home)",
      "Indoors - weather does not matter",
      "Probable goalies: Michal Postava (Wings), Logan Thompson (Capitals)"
     ],
@@ -3490,20 +3423,20 @@
      "Price moves past -381 (our fair price)"
     ],
     "total_model": 6.5,
-    "gap_a": 3.3,
-    "gap_b": 27.8,
+    "gap_a": 4.7,
+    "gap_b": 29.2,
     "win_prob": [
      0.208,
      0.792
     ],
     "market_prob": [
-     0.363,
-     0.637
+     0.378,
+     0.622
     ],
-    "pick": "Washington Capitals ML (-198)",
-    "price": -198,
+    "pick": "Washington Capitals ML (-185)",
+    "price": -185,
     "side": "home",
-    "gap_min": 27.8,
+    "gap_min": 29.2,
     "fair_line": -381,
     "models_agree": false,
     "one_model": true,
