@@ -26,42 +26,42 @@
   },
   "CBB dog under 10": {
    "w": 159,
-   "l": 112,
-   "units": 28.9,
-   "be": 0.5304,
-   "shrunk": 0.5732,
+   "l": 115,
+   "units": 25.9,
+   "be": 0.5303,
+   "shrunk": 0.5679,
    "status": "proven winner"
   },
   "CBB conf 6-6.9": {
-   "w": 244,
-   "l": 193,
-   "units": 24.68,
-   "be": 0.5285,
-   "shrunk": 0.5524,
+   "w": 247,
+   "l": 199,
+   "units": 21.42,
+   "be": 0.5284,
+   "shrunk": 0.5484,
    "status": "proven winner"
   },
   "CBB dog 20+": {
-   "w": 75,
-   "l": 52,
-   "units": 15.88,
+   "w": 78,
+   "l": 55,
+   "units": 15.62,
    "be": 0.5247,
-   "shrunk": 0.565,
+   "shrunk": 0.5628,
    "status": "proven winner"
   },
   "CBB dog 10-20": {
-   "w": 98,
-   "l": 93,
-   "units": -5.08,
-   "be": 0.527,
-   "shrunk": 0.5104,
+   "w": 99,
+   "l": 94,
+   "units": -5.21,
+   "be": 0.5271,
+   "shrunk": 0.5103,
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
-   "w": 99,
-   "l": 82,
-   "units": 7.58,
+   "w": 101,
+   "l": 84,
+   "units": 7.35,
    "be": 0.5255,
-   "shrunk": 0.5368,
+   "shrunk": 0.5362,
    "status": "learning"
   },
   "NHL ML fav": {
@@ -106,10 +106,10 @@
   },
   "NBA fav": {
    "w": 27,
-   "l": 31,
-   "units": -6.47,
-   "be": 0.5233,
-   "shrunk": 0.4815,
+   "l": 32,
+   "units": -7.47,
+   "be": 0.5235,
+   "shrunk": 0.4771,
    "status": "proven loser"
   },
   "NBA conf 6-6.9": {
@@ -129,11 +129,11 @@
    "status": "learning"
   },
   "CBB fav": {
-   "w": 33,
-   "l": 40,
-   "units": -9.8,
-   "be": 0.5245,
-   "shrunk": 0.4715,
+   "w": 34,
+   "l": 42,
+   "units": -10.9,
+   "be": 0.5242,
+   "shrunk": 0.4683,
    "status": "proven loser"
   },
   "CFB dog 10-20": {
@@ -146,10 +146,10 @@
   },
   "NBA dog under 10": {
    "w": 26,
-   "l": 27,
-   "units": -3.55,
-   "be": 0.5268,
-   "shrunk": 0.4951,
+   "l": 28,
+   "units": -4.55,
+   "be": 0.527,
+   "shrunk": 0.4904,
    "status": "proven loser"
   },
   "CFB conf 7-7.9": {
@@ -234,11 +234,11 @@
   },
   "NBA conf 5.5-5.9": {
    "w": 19,
-   "l": 19,
-   "units": -1.73,
-   "be": 0.5231,
-   "shrunk": 0.5,
-   "status": "learning"
+   "l": 21,
+   "units": -3.73,
+   "be": 0.5238,
+   "shrunk": 0.4889,
+   "status": "proven loser"
   },
   "CFB conf 8+": {
    "w": 0,
@@ -258,10 +258,10 @@
   },
   "CBB conf under 5.5": {
    "w": 3,
-   "l": 5,
-   "units": -2.19,
-   "be": 0.5206,
-   "shrunk": 0.4828,
+   "l": 6,
+   "units": -3.19,
+   "be": 0.5219,
+   "shrunk": 0.4746,
    "status": "learning"
   },
   "NFL dog 10-20": {
@@ -723,12 +723,19 @@
    "from": "learning",
    "to": "proven loser",
    "text": "NBA dog under 10: 26-27 (49%, -3.5 units). Counted as 49.5% after the pull toward 50/50; break-even 52.7%. Now proven loser - cash picks of this kind drop to $10."
+  },
+  {
+   "date": "2026-12-16",
+   "what": "NBA conf 5.5-5.9",
+   "from": "learning",
+   "to": "proven loser",
+   "text": "NBA conf 5.5-5.9: 19-21 (48%, -3.7 units). Counted as 48.9% after the pull toward 50/50; break-even 52.4%. Now proven loser - cash picks of this kind drop to $10."
   }
  ],
  "learned": {
   "w": 25,
-  "l": 22,
-  "units": 1.15
+  "l": 23,
+  "units": 0.15
  },
  "paused_until": null,
  "props": {
@@ -1781,5 +1788,5 @@
    "strong": false
   }
  },
- "updated": "12/16 06:05 PM"
+ "updated": "12/16 09:28 PM"
 }
