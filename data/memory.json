@@ -41,27 +41,27 @@
    "status": "proven winner"
   },
   "CBB dog 20+": {
-   "w": 78,
+   "w": 79,
    "l": 55,
-   "units": 15.62,
-   "be": 0.5247,
-   "shrunk": 0.5628,
+   "units": 16.5,
+   "be": 0.5248,
+   "shrunk": 0.5652,
    "status": "proven winner"
   },
   "CBB dog 10-20": {
-   "w": 99,
+   "w": 100,
    "l": 95,
-   "units": -6.21,
-   "be": 0.5271,
-   "shrunk": 0.5082,
+   "units": -5.36,
+   "be": 0.5272,
+   "shrunk": 0.5102,
    "status": "learning"
   },
   "CBB conf 5.5-5.9": {
-   "w": 101,
+   "w": 103,
    "l": 85,
-   "units": 6.35,
-   "be": 0.5255,
-   "shrunk": 0.5339,
+   "units": 8.09,
+   "be": 0.5256,
+   "shrunk": 0.5378,
    "status": "learning"
   },
   "NHL ML fav": {
@@ -145,12 +145,12 @@
    "status": "learning"
   },
   "NBA dog under 10": {
-   "w": 27,
+   "w": 29,
    "l": 28,
-   "units": -3.69,
-   "be": 0.5272,
-   "shrunk": 0.4952,
-   "status": "proven loser"
+   "units": -1.97,
+   "be": 0.5276,
+   "shrunk": 0.5047,
+   "status": "learning"
   },
   "CFB conf 7-7.9": {
    "w": 6,
@@ -233,12 +233,12 @@
    "status": "learning"
   },
   "NBA conf 5.5-5.9": {
-   "w": 19,
+   "w": 21,
    "l": 21,
-   "units": -3.73,
-   "be": 0.5238,
-   "shrunk": 0.4889,
-   "status": "proven loser"
+   "units": -2.01,
+   "be": 0.5245,
+   "shrunk": 0.5,
+   "status": "learning"
   },
   "CFB conf 8+": {
    "w": 0,
@@ -730,6 +730,20 @@
    "from": "learning",
    "to": "proven loser",
    "text": "NBA conf 5.5-5.9: 19-21 (48%, -3.7 units). Counted as 48.9% after the pull toward 50/50; break-even 52.4%. Now proven loser - cash picks of this kind drop to $10."
+  },
+  {
+   "date": "2026-12-16",
+   "what": "NBA dog under 10",
+   "from": "proven loser",
+   "to": "learning",
+   "text": "NBA dog under 10: 29-28 (51%, -2.0 units). Counted as 50.5% after the pull toward 50/50; break-even 52.8%. Now learning - back to watching."
+  },
+  {
+   "date": "2026-12-16",
+   "what": "NBA conf 5.5-5.9",
+   "from": "proven loser",
+   "to": "learning",
+   "text": "NBA conf 5.5-5.9: 21-21 (50%, -2.0 units). Counted as 50.0% after the pull toward 50/50; break-even 52.4%. Now learning - back to watching."
   }
  ],
  "learned": {
@@ -788,34 +802,34 @@
    "strong": false
   },
   "CBB points higher": {
-   "n": 1128,
-   "hit": 0.4291,
-   "said": 0.4923,
-   "gap": -0.058,
+   "n": 1130,
+   "hit": 0.4292,
+   "said": 0.4922,
+   "gap": -0.0579,
    "status": "learning",
    "strong": false
   },
   "CBB points lower": {
-   "n": 1128,
-   "hit": 0.5709,
-   "said": 0.5077,
-   "gap": 0.058,
+   "n": 1130,
+   "hit": 0.5708,
+   "said": 0.5078,
+   "gap": 0.0579,
    "status": "proven winner",
    "strong": true
   },
   "CBB three_points_made higher": {
-   "n": 431,
-   "hit": 0.3921,
-   "said": 0.4703,
-   "gap": -0.0634,
+   "n": 432,
+   "hit": 0.3935,
+   "said": 0.4704,
+   "gap": -0.0624,
    "status": "learning",
    "strong": false
   },
   "CBB three_points_made lower": {
-   "n": 431,
-   "hit": 0.6079,
-   "said": 0.5297,
-   "gap": 0.0634,
+   "n": 432,
+   "hit": 0.6065,
+   "said": 0.5296,
+   "gap": 0.0624,
    "status": "proven winner",
    "strong": false
   },
@@ -1684,10 +1698,10 @@
    "strong": false
   },
   "CBB conf under 5.5 leaned side": {
-   "n": 1863,
-   "hit": 0.4192,
+   "n": 1865,
+   "hit": 0.4193,
    "said": 0.4848,
-   "gap": -0.0623,
+   "gap": -0.0622,
    "status": "learning",
    "strong": false
   },
@@ -1700,10 +1714,10 @@
    "strong": false
   },
   "CBB conf 5.5-5.9 leaned side": {
-   "n": 193,
-   "hit": 0.5233,
-   "said": 0.5042,
-   "gap": 0.0126,
+   "n": 194,
+   "hit": 0.5206,
+   "said": 0.5043,
+   "gap": 0.0108,
    "status": "learning",
    "strong": false
   },
@@ -1788,5 +1802,5 @@
    "strong": false
   }
  },
- "updated": "12/16 09:54 PM"
+ "updated": "12/16 10:19 PM"
 }
