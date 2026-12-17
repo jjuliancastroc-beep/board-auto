@@ -20,8 +20,8 @@
     ],
     "total": 50.5,
     "total_open": 47.5,
-    "home_ml": 422,
-    "away_ml": -560,
+    "home_ml": 420,
+    "away_ml": -558,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -10.0,
@@ -1443,8 +1443,8 @@
     "home_line": -43.5,
     "home_line_open": -41.5,
     "spread_odds": [
-     -116,
-     -104
+     -111,
+     -109
     ],
     "total": 164.5,
     "total_open": 161.5,
@@ -1514,7 +1514,7 @@
     "gap_b": -21.6,
     "gap_min": 10.6,
     "pick": "Holy Cross Crusaders +43.5",
-    "price": -116,
+    "price": -111,
     "side": "away",
     "fair_line": 27.4,
     "playable_to": 37.4,
@@ -1549,6 +1549,119 @@
     },
     "total_gap": -9.6,
     "total_lean": "Under 164.5 (season scoring says 154.9) - WATCH only, totals have no past-games test yet"
+   },
+   {
+    "id": "401928809",
+    "sport": "CBB",
+    "game": "Green Bay Phoenix @ North Dakota Fighting Hawks",
+    "home": "North Dakota Fighting Hawks",
+    "away": "Green Bay Phoenix",
+    "time": "Thu 7:00 PM CT",
+    "start": "2026-12-18T01:00Z",
+    "book": "DraftKings",
+    "line": "GB -1.5",
+    "home_line": 1.5,
+    "home_line_open": -1.5,
+    "spread_odds": [
+     -101,
+     -120
+    ],
+    "total": 149.5,
+    "total_open": 148.5,
+    "home_ml": -105,
+    "away_ml": -115,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 0.5,
+    "model_b": 2.1,
+    "games_played": [
+     12,
+     13
+    ],
+    "neutral": false,
+    "records": [
+     "6-6",
+     "7-6"
+    ],
+    "venue": "Betty Engelstad Sioux Center",
+    "tv": "Summit League Network, Midco Sports Plus",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Ahmere Carson",
+      "Orlando Lovejoy"
+     ],
+     [
+      "Luke Winkel",
+      "Samuel Hincapie"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     9,
+     5
+    ],
+    "form5": [
+     2.4,
+     4.4
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Phoenix 9 day(s), Hawks 5 day(s)",
+     "Line moved 3 pts toward Green Bay Phoenix since open (-1.5 to +1.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 149.7,
+    "gap_a": 2.0,
+    "gap_b": 3.6,
+    "gap_min": 3.6,
+    "pick": "North Dakota Fighting Hawks +1.5",
+    "price": -120,
+    "side": "home",
+    "fair_line": -1.3,
+    "playable_to": null,
+    "sim_cover": 0.601,
+    "history": {
+     "adj": 0.12,
+     "key": "CBB spread dog",
+     "w": 342,
+     "l": 266,
+     "text": "Our record on CBB spread dog: 342-266 (last 60 days, recent counts more) -> +0.12 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 5.5,
+    "components": {
+     "efficiency": 0.4,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 1.0,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.12
+    },
+    "total_gap": 0.2
    },
    {
     "id": "401919026",
@@ -1662,117 +1775,6 @@
      "our history": 0.12
     },
     "total_gap": 3.8
-   },
-   {
-    "id": "401928809",
-    "sport": "CBB",
-    "game": "Green Bay Phoenix @ North Dakota Fighting Hawks",
-    "home": "North Dakota Fighting Hawks",
-    "away": "Green Bay Phoenix",
-    "time": "Thu 7:00 PM CT",
-    "start": "2026-12-18T01:00Z",
-    "book": "DraftKings",
-    "line": "UND -1.5",
-    "home_line": -1.5,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -120,
-     -101
-    ],
-    "total": 149.5,
-    "total_open": 148.5,
-    "home_ml": -119,
-    "away_ml": -101,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 0.5,
-    "model_b": 2.1,
-    "games_played": [
-     12,
-     13
-    ],
-    "neutral": false,
-    "records": [
-     "6-6",
-     "7-6"
-    ],
-    "venue": "Betty Engelstad Sioux Center",
-    "tv": "Summit League Network, Midco Sports Plus",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Ahmere Carson",
-      "Orlando Lovejoy"
-     ],
-     [
-      "Luke Winkel",
-      "Samuel Hincapie"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     9,
-     5
-    ],
-    "form5": [
-     2.4,
-     4.4
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Phoenix 9 day(s), Hawks 5 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 149.7,
-    "gap_a": -1.0,
-    "gap_b": 0.6,
-    "gap_min": 1.0,
-    "pick": "Green Bay Phoenix +1.5",
-    "price": -120,
-    "side": "away",
-    "fair_line": 1.3,
-    "playable_to": null,
-    "sim_cover": 0.506,
-    "history": {
-     "adj": 0.12,
-     "key": "CBB spread dog",
-     "w": 342,
-     "l": 266,
-     "text": "Our record on CBB spread dog: 342-266 (last 60 days, recent counts more) -> +0.12 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.11,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.12
-    },
-    "total_gap": 0.2
    },
    {
     "id": "401911528",
@@ -3505,13 +3507,7 @@
     "venue": "TD Garden",
     "tv": "ESPN+, Blues App, BN+, ABC32, NESN",
     "indoor": true,
-    "inj_home": [
-     {
-      "player": "Hampus Lindholm",
-      "pos": "D",
-      "status": "Out"
-     }
-    ],
+    "inj_home": [],
     "inj_away": [
      {
       "player": "Robert Thomas",
@@ -3526,7 +3522,7 @@
      ],
      [
       "Casey Mittelstadt",
-      "Morgan Geekie"
+      "David Pastrnak"
      ]
     ],
     "goalies": [
