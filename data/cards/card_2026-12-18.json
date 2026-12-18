@@ -77,7 +77,7 @@
     "factors": [
      "Rest: Hoosiers 13 day(s), Cougars 20 day(s)",
      "Line moved 4 pts toward BYU Cougars since open (+2.5 to -1.5 home)",
-     "Kickoff forecast: wind 2 mph (gusts 2), 38F, rain chance 0%",
+     "Kickoff forecast: wind 0 mph (gusts 1), 39F, rain chance 0%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -87,10 +87,10 @@
     "tier": "P4vP4",
     "day": "Midweek",
     "wind": {
-     "wind": 1.8,
-     "gust": 2.0,
+     "wind": 0.5,
+     "gust": 1.1,
      "rain": 0,
-     "temp": 37.8,
+     "temp": 38.6,
      "src": "Open-Meteo"
     },
     "weather": {
@@ -310,7 +310,7 @@
      -108,
      -112
     ],
-    "total": 223.5,
+    "total": 224.5,
     "total_open": 225.5,
     "home_ml": -599,
     "away_ml": 444,
@@ -435,7 +435,7 @@
      "situational": 0.5,
      "our history": 0.0
     },
-    "total_gap": 4.4
+    "total_gap": 3.4
    },
    {
     "id": "401910133",
@@ -1197,10 +1197,10 @@
     "home_line": 2.5,
     "home_line_open": -1.5,
     "spread_odds": [
-     -117,
-     -103
+     -114,
+     -106
     ],
-    "total": 225.5,
+    "total": 226.5,
     "total_open": 222.5,
     "home_ml": 124,
     "away_ml": -147,
@@ -1222,14 +1222,9 @@
     "indoor": true,
     "inj_home": [
      {
-      "player": "Collin Murray-Boyles",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
       "player": "Jamison Battle",
       "pos": "F",
-      "status": "Day-To-Day"
+      "status": "Out"
      },
      {
       "player": "Scottie Barnes",
@@ -1254,14 +1249,14 @@
     ],
     "inj_away": [
      {
-      "player": "Draymond Green",
-      "pos": "F",
+      "player": "De'Anthony Melton",
+      "pos": "G",
       "status": "Out"
      },
      {
-      "player": "De'Anthony Melton",
-      "pos": "G",
-      "status": "Day-To-Day"
+      "player": "Draymond Green",
+      "pos": "F",
+      "status": "Out"
      },
      {
       "player": "Stephen Curry",
@@ -1333,7 +1328,7 @@
     "gap_b": 5.0,
     "gap_min": 4.8,
     "pick": "Toronto Raptors +2.5",
-    "price": -103,
+    "price": -106,
     "side": "home",
     "fair_line": -2.4,
     "playable_to": 2.2,
@@ -1366,7 +1361,7 @@
      "situational": 0.5,
      "our history": 0.0
     },
-    "total_gap": -0.3
+    "total_gap": -1.3
    },
    {
     "id": "401910141",
@@ -1688,6 +1683,159 @@
     "total_gap": 2.0
    },
    {
+    "id": "401910134",
+    "sport": "NBA",
+    "game": "LA Clippers @ Miami Heat",
+    "home": "Miami Heat",
+    "away": "LA Clippers",
+    "time": "Fri 7:00 PM CT",
+    "start": "2026-12-19T01:00Z",
+    "book": "DraftKings",
+    "line": "MIA -10.5",
+    "home_line": -10.5,
+    "home_line_open": -11.5,
+    "spread_odds": [
+     -117,
+     -104
+    ],
+    "total": 230.5,
+    "total_open": 228.5,
+    "home_ml": -420,
+    "away_ml": 329,
+    "model_a_name": "Ratings",
+    "model_b_name": "Last 10",
+    "model_a": 7.5,
+    "model_b": 10.9,
+    "games_played": [
+     25,
+     26
+    ],
+    "neutral": false,
+    "records": [
+     "5-20",
+     "17-9"
+    ],
+    "venue": "Kaseya Center",
+    "tv": "NBA League Pass, ClipperVision",
+    "indoor": true,
+    "inj_home": [
+     {
+      "player": "Andrew Wiggins",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Davion Mitchell",
+      "pos": "G",
+      "status": "Day-To-Day"
+     }
+    ],
+    "inj_away": [
+     {
+      "player": "Zeke Nnaji",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Aaron Gordon",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Bradley Beal",
+      "pos": "G",
+      "status": "Out"
+     },
+     {
+      "player": "Jordan Miller",
+      "pos": "G",
+      "status": "Out"
+     }
+    ],
+    "stars": [
+     [
+      "Brook Lopez",
+      "Darius Garland"
+     ],
+     [
+      "Bam Adebayo",
+      "Davion Mitchell",
+      "Giannis Antetokounmpo"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     2
+    ],
+    "form5": [
+     -9.0,
+     1.2
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Star Davion Mitchell (Miami Heat) Day-To-Day",
+    "flags": [
+     "Star Davion Mitchell (Miami Heat) Day-To-Day"
+    ],
+    "factors": [
+     "Rest: Clippers 2 day(s), Heat 2 day(s)",
+     "Line moved 1 pts toward LA Clippers since open (-11.5 to -10.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Last 5 games point the other way (our side -9.0 a game, theirs +1.2)"
+    ],
+    "invalidation": [
+     "A star on either team changes status (questionable to out or back in)"
+    ],
+    "total_model": 229.1,
+    "veto_sides": [
+     "game"
+    ],
+    "gap_a": -3.0,
+    "gap_b": 0.4,
+    "gap_min": 3.0,
+    "pick": "LA Clippers +10.5",
+    "price": -117,
+    "side": "away",
+    "fair_line": 9.2,
+    "playable_to": null,
+    "sim_cover": 0.541,
+    "history": {
+     "adj": 0.0,
+     "key": "NBA spread dog",
+     "w": 36,
+     "l": 31,
+     "text": "Our record on NBA spread dog: 36-31 (last 60 days, recent counts more) -> +0.00 to confidence"
+    },
+    "test_record": {
+     "w": 57,
+     "l": 68,
+     "n": 125,
+     "win": 0.456
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": true,
+    "conf": 2.4,
+    "components": {
+     "efficiency": 0.33,
+     "veto": 0.0,
+     "models": 0.0,
+     "starters": 0.75,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.0
+    },
+    "total_gap": -1.4
+   },
+   {
     "id": "401910137",
     "sport": "NBA",
     "game": "Orlando Magic @ Brooklyn Nets",
@@ -1850,159 +1998,6 @@
     },
     "total_gap": 8.9,
     "total_lean": "Over 214.5 (season scoring says 223.4) - WATCH only, totals have no past-games test yet"
-   },
-   {
-    "id": "401910134",
-    "sport": "NBA",
-    "game": "LA Clippers @ Miami Heat",
-    "home": "Miami Heat",
-    "away": "LA Clippers",
-    "time": "Fri 7:00 PM CT",
-    "start": "2026-12-19T01:00Z",
-    "book": "DraftKings",
-    "line": "MIA -9.5",
-    "home_line": -9.5,
-    "home_line_open": -11.5,
-    "spread_odds": [
-     -104,
-     -117
-    ],
-    "total": 230.5,
-    "total_open": 228.5,
-    "home_ml": -420,
-    "away_ml": 329,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 7.5,
-    "model_b": 10.9,
-    "games_played": [
-     25,
-     26
-    ],
-    "neutral": false,
-    "records": [
-     "5-20",
-     "17-9"
-    ],
-    "venue": "Kaseya Center",
-    "tv": "NBA League Pass, ClipperVision",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Andrew Wiggins",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Davion Mitchell",
-      "pos": "G",
-      "status": "Day-To-Day"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Zeke Nnaji",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Aaron Gordon",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Bradley Beal",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Jordan Miller",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Brook Lopez",
-      "Darius Garland"
-     ],
-     [
-      "Bam Adebayo",
-      "Davion Mitchell",
-      "Giannis Antetokounmpo"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -9.0,
-     1.2
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Star Davion Mitchell (Miami Heat) Day-To-Day",
-    "flags": [
-     "Star Davion Mitchell (Miami Heat) Day-To-Day"
-    ],
-    "factors": [
-     "Rest: Clippers 2 day(s), Heat 2 day(s)",
-     "Line moved 2 pts toward LA Clippers since open (-11.5 to -9.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -9.0 a game, theirs +1.2)"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 229.1,
-    "veto_sides": [
-     "game"
-    ],
-    "gap_a": -2.0,
-    "gap_b": 1.4,
-    "gap_min": 2.0,
-    "pick": "LA Clippers +9.5",
-    "price": -104,
-    "side": "away",
-    "fair_line": 9.2,
-    "playable_to": null,
-    "sim_cover": 0.509,
-    "history": {
-     "adj": 0.0,
-     "key": "NBA spread dog",
-     "w": 36,
-     "l": 31,
-     "text": "Our record on NBA spread dog: 36-31 (last 60 days, recent counts more) -> +0.00 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": true,
-    "conf": 2.3,
-    "components": {
-     "efficiency": 0.22,
-     "veto": 0.0,
-     "models": 0.0,
-     "starters": 0.75,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.0
-    },
-    "total_gap": -1.4
    }
   ],
   "n_past": 399,
@@ -2957,7 +2952,7 @@
      -113,
      -107
     ],
-    "total": 164.5,
+    "total": 163.5,
     "total_open": 163.5,
     "home_ml": -800,
     "away_ml": 586,
@@ -3052,7 +3047,7 @@
      "situational": 0.5,
      "our history": 0.11
     },
-    "total_gap": -5.7
+    "total_gap": -4.7
    },
    {
     "id": "401911477",
@@ -3070,7 +3065,7 @@
      -110,
      -110
     ],
-    "total": 143.5,
+    "total": 142.5,
     "total_open": 142.5,
     "home_ml": -720,
     "away_ml": 530,
@@ -3164,7 +3159,7 @@
      "situational": 0.5,
      "our history": 0.11
     },
-    "total_gap": 4.8
+    "total_gap": 5.8
    },
    {
     "id": "401918984",
@@ -3619,121 +3614,6 @@
     "total_gap": 1.6
    },
    {
-    "id": "401916294",
-    "sport": "CBB",
-    "game": "Missouri Tigers @ Indiana Hoosiers",
-    "home": "Indiana Hoosiers",
-    "away": "Missouri Tigers",
-    "time": "Fri 4:30 PM CT",
-    "start": "2026-12-18T22:30Z",
-    "book": "DraftKings",
-    "line": "IU -9.5",
-    "home_line": -9.5,
-    "home_line_open": -9.5,
-    "spread_odds": [
-     -116,
-     -104
-    ],
-    "total": 149.5,
-    "total_open": 147.5,
-    "home_ml": -439,
-    "away_ml": 343,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 6.8,
-    "model_b": 10.9,
-    "games_played": [
-     11,
-     12
-    ],
-    "neutral": false,
-    "records": [
-     "7-4",
-     "12-0"
-    ],
-    "venue": "Simon Skjodt Assembly Hall",
-    "tv": "FS1",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Bryson Tiller",
-      "Jason Crowe Jr.",
-      "Mark Mitchell Jr."
-     ],
-     [
-      "Aiden Sherrell",
-      "Bryce Lindsay",
-      "Markus Burton"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     6,
-     6
-    ],
-    "form5": [
-     -2.0,
-     19.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Tigers 6 day(s), Hoosiers 6 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -2.0 a game, theirs +19.6)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 153.5,
-    "gap_a": -2.7,
-    "gap_b": 1.4,
-    "gap_min": 2.7,
-    "pick": "Missouri Tigers +9.5",
-    "price": -116,
-    "side": "away",
-    "fair_line": 8.8,
-    "playable_to": null,
-    "sim_cover": 0.524,
-    "history": {
-     "adj": 0.11,
-     "key": "CBB spread dog",
-     "w": 344,
-     "l": 270,
-     "text": "Our record on CBB spread dog: 344-270 (last 60 days, recent counts more) -> +0.11 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.1,
-    "components": {
-     "efficiency": 0.3,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.11
-    },
-    "total_gap": 4.0
-   },
-   {
     "id": "401911284",
     "sport": "CBB",
     "game": "Binghamton Bearcats @ Niagara Purple Eagles",
@@ -3979,8 +3859,8 @@
     ],
     "total": 154.5,
     "total_open": 154.5,
-    "home_ml": -335,
-    "away_ml": 268,
+    "home_ml": -319,
+    "away_ml": 256,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 4.3,
@@ -4535,122 +4415,6 @@
     "total_gap": 1.2
    },
    {
-    "id": "401922035",
-    "sport": "CBB",
-    "game": "Pepperdine Waves @ Montana Grizzlies",
-    "home": "Montana Grizzlies",
-    "away": "Pepperdine Waves",
-    "time": "Fri 8:00 PM CT",
-    "start": "2026-12-19T02:00Z",
-    "book": "DraftKings",
-    "line": "PEPP -3.5",
-    "home_line": 3.5,
-    "home_line_open": 3.5,
-    "spread_odds": [
-     -106,
-     -114
-    ],
-    "total": 139.5,
-    "total_open": 137.5,
-    "home_ml": 132,
-    "away_ml": -159,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": -1.3,
-    "model_b": -1.0,
-    "games_played": [
-     13,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "9-4",
-     "5-6"
-    ],
-    "venue": "Dahlberg Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Anthony Robinson",
-      "Petar Majstorovic",
-      "Will McClendon"
-     ],
-     [
-      "Clayton Mpiana",
-      "Jordan Clark",
-      "LoLo Rudolph"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     5,
-     6
-    ],
-    "form5": [
-     5.0,
-     -6.6
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Waves 5 day(s), Grizzlies 6 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -6.6 a game, theirs +5.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 146.7,
-    "gap_a": 2.2,
-    "gap_b": 2.5,
-    "gap_min": 2.5,
-    "pick": "Montana Grizzlies +3.5",
-    "price": -114,
-    "side": "home",
-    "fair_line": 1.1,
-    "playable_to": null,
-    "sim_cover": 0.585,
-    "history": {
-     "adj": 0.11,
-     "key": "CBB spread dog",
-     "w": 344,
-     "l": 270,
-     "text": "Our record on CBB spread dog: 344-270 (last 60 days, recent counts more) -> +0.11 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.0,
-    "components": {
-     "efficiency": 0.28,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.11
-    },
-    "total_gap": 7.2,
-    "total_lean": "Over 139.5 (season scoring says 146.7) - WATCH only, totals have no past-games test yet"
-   },
-   {
     "id": "401925777",
     "sport": "CBB",
     "game": "Drake Bulldogs @ Davidson Wildcats",
@@ -5107,6 +4871,124 @@
      "our history": -0.23
     },
     "total_gap": 3.2
+   },
+   {
+    "id": "401922035",
+    "sport": "CBB",
+    "game": "Pepperdine Waves @ Montana Grizzlies",
+    "home": "Montana Grizzlies",
+    "away": "Pepperdine Waves",
+    "time": "Fri 8:00 PM CT",
+    "start": "2026-12-19T02:00Z",
+    "book": "DraftKings",
+    "line": "PEPP -2.5",
+    "home_line": 2.5,
+    "home_line_open": 3.5,
+    "spread_odds": [
+     -116,
+     -105
+    ],
+    "total": 140.5,
+    "total_open": 137.5,
+    "home_ml": 132,
+    "away_ml": -159,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": -1.3,
+    "model_b": -1.0,
+    "games_played": [
+     13,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "9-4",
+     "5-6"
+    ],
+    "venue": "Dahlberg Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Anthony Robinson",
+      "Petar Majstorovic",
+      "Will McClendon"
+     ],
+     [
+      "Clayton Mpiana",
+      "Jordan Clark",
+      "LoLo Rudolph"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     5,
+     6
+    ],
+    "form5": [
+     5.0,
+     -6.6
+    ],
+    "decision": "PASS",
+    "reason": "Neither model clears the bar.",
+    "flags": [],
+    "factors": [
+     "Rest: Waves 5 day(s), Grizzlies 6 day(s)",
+     "Line moved 1 pts toward Montana Grizzlies since open (+3.5 to +2.5 home)",
+     "Indoors - weather does not matter"
+    ],
+    "against": [
+     "Market moved away from this side since open",
+     "Last 5 games point the other way (our side -6.6 a game, theirs +5.0)"
+    ],
+    "invalidation": [
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 146.7,
+    "gap_a": 1.2,
+    "gap_b": 1.5,
+    "gap_min": 1.5,
+    "pick": "Montana Grizzlies +2.5",
+    "price": -105,
+    "side": "home",
+    "fair_line": 1.1,
+    "playable_to": null,
+    "sim_cover": 0.549,
+    "history": {
+     "adj": 0.11,
+     "key": "CBB spread dog",
+     "w": 344,
+     "l": 270,
+     "text": "Our record on CBB spread dog: 344-270 (last 60 days, recent counts more) -> +0.11 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": false,
+    "one_model": false,
+    "veto": false,
+    "conf": 4.6,
+    "components": {
+     "efficiency": 0.17,
+     "veto": 1.5,
+     "models": 0.0,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.11
+    },
+    "total_gap": 6.2,
+    "total_lean": "Over 140.5 (season scoring says 146.7) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401909780",
