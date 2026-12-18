@@ -23,7 +23,7 @@
      -110,
      -110
     ],
-    "total": 55.5,
+    "total": 56.5,
     "total_open": 54.5,
     "home_ml": -575,
     "away_ml": 425,
@@ -97,8 +97,8 @@
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Mostly cloudy",
-     "temp": 69
+     "text": "7",
+     "temp": 67
     },
     "total_model": 57.4,
     "gap_a": 7.2,
@@ -138,7 +138,7 @@
      "situational": 0.5,
      "our history": -0.17
     },
-    "total_gap": 1.9
+    "total_gap": 0.9
    },
    {
     "id": "401874295",
@@ -156,7 +156,7 @@
      -102,
      -118
     ],
-    "total": 44.5,
+    "total": 43.5,
     "total_open": 43.5,
     "home_ml": -102,
     "away_ml": -118,
@@ -269,7 +269,7 @@
      "situational": 0.5,
      "our history": -0.12
     },
-    "total_gap": 3.8
+    "total_gap": 4.8
    }
   ],
   "n_past": 904,
@@ -437,12 +437,12 @@
     "time": "Fri 7:00 PM CT",
     "start": "2026-12-19T01:00Z",
     "book": "DraftKings",
-    "line": "SA -13.5",
-    "home_line": -13.5,
+    "line": "SA -12.5",
+    "home_line": -12.5,
     "home_line_open": -13.5,
     "spread_odds": [
-     -117,
-     -103
+     -108,
+     -112
     ],
     "total": 223.5,
     "total_open": 225.5,
@@ -522,22 +522,25 @@
     "flags": [],
     "factors": [
      "Rest: Bulls 2 day(s), Spurs 2 day(s)",
+     "Line moved 1 pts toward Chicago Bulls since open (-13.5 to -12.5 home)",
      "Indoors - weather does not matter"
     ],
-    "against": [],
+    "against": [
+     "Market moved away from this side since open"
+    ],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 227.9,
-    "gap_a": -0.6,
-    "gap_b": -6.7,
-    "gap_min": 6.7,
-    "pick": "Chicago Bulls +13.5",
-    "price": -117,
+    "gap_a": 0.4,
+    "gap_b": -5.7,
+    "gap_min": 5.7,
+    "pick": "Chicago Bulls +12.5",
+    "price": -108,
     "side": "away",
     "fair_line": 9.8,
     "playable_to": null,
-    "sim_cover": 0.616,
+    "sim_cover": 0.585,
     "history": {
      "adj": 0.0,
      "key": "NBA spread dog",
@@ -554,14 +557,14 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 6.2,
+    "conf": 5.8,
     "components": {
-     "efficiency": 0.74,
+     "efficiency": 0.63,
      "veto": 1.5,
      "models": 0.5,
      "starters": 1.5,
      "coaching": 0.5,
-     "against": 1.0,
+     "against": 0.65,
      "price": 0.0,
      "situational": 0.5,
      "our history": 0.0
@@ -577,12 +580,12 @@
     "time": "Fri 6:00 PM CT",
     "start": "2026-12-19T00:00Z",
     "book": "DraftKings",
-    "line": "OKC -3.5",
-    "home_line": 3.5,
+    "line": "OKC -4.5",
+    "home_line": 4.5,
     "home_line_open": 3.5,
     "spread_odds": [
-     -113,
-     -107
+     -103,
+     -117
     ],
     "total": 212.5,
     "total_open": 213.5,
@@ -675,22 +678,24 @@
     ],
     "factors": [
      "Rest: Thunder 2 day(s), Hornets 2 day(s)",
-     "Indoors - weather does not matter"
+     "Line moved 1 pts toward Oklahoma City Thunder since open (+3.5 to +4.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
     "invalidation": [
      "A star on either team changes status (questionable to out or back in)"
     ],
     "total_model": 217.5,
-    "gap_a": 0.2,
-    "gap_b": 7.7,
-    "gap_min": 7.7,
-    "pick": "Charlotte Hornets +3.5",
-    "price": -107,
+    "gap_a": 1.2,
+    "gap_b": 8.7,
+    "gap_min": 8.7,
+    "pick": "Charlotte Hornets +4.5",
+    "price": -117,
     "side": "home",
     "fair_line": -0.4,
     "playable_to": null,
-    "sim_cover": 0.624,
+    "sim_cover": 0.654,
     "history": {
      "adj": 0.0,
      "key": "NBA spread dog",
@@ -707,9 +712,9 @@
     "models_agree": false,
     "one_model": true,
     "veto": false,
-    "conf": 5.1,
+    "conf": 5.2,
     "components": {
-     "efficiency": 0.86,
+     "efficiency": 0.97,
      "veto": 1.0,
      "models": 0.5,
      "starters": 0.75,
@@ -1536,6 +1541,16 @@
     "indoor": true,
     "inj_home": [
      {
+      "player": "Nate Ament",
+      "pos": "F",
+      "status": "Out"
+     },
+     {
+      "player": "Caris LeVert",
+      "pos": "G",
+      "status": "Day-To-Day"
+     },
+     {
       "player": "Tyler Herro",
       "pos": "G",
       "status": "Day-To-Day"
@@ -1544,11 +1559,6 @@
       "player": "Jaime Jaquez Jr.",
       "pos": "F",
       "status": "Out"
-     },
-     {
-      "player": "Nate Ament",
-      "pos": "F",
-      "status": "Day-To-Day"
      },
      {
       "player": "Myles Turner",
@@ -2610,10 +2620,10 @@
     "home_line": -11.5,
     "home_line_open": -10.5,
     "spread_odds": [
-     -108,
-     -112
+     -105,
+     -116
     ],
-    "total": 150.5,
+    "total": 148.5,
     "total_open": 150.5,
     "home_ml": -710,
     "away_ml": 524,
@@ -2681,7 +2691,7 @@
     "gap_b": -8.1,
     "gap_min": 8.1,
     "pick": "Grand Canyon Lopes +11.5",
-    "price": -108,
+    "price": -105,
     "side": "away",
     "fair_line": 6.1,
     "playable_to": null,
@@ -2714,7 +2724,7 @@
      "situational": 0.5,
      "our history": 0.11
     },
-    "total_gap": 3.7
+    "total_gap": 5.7
    },
    {
     "id": "401919037",
@@ -3650,7 +3660,7 @@
      -112,
      -108
     ],
-    "total": 163.5,
+    "total": 164.5,
     "total_open": 162.5,
     "home_ml": -275,
     "away_ml": 223,
@@ -3743,7 +3753,7 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": -4.0
+    "total_gap": -5.0
    },
    {
     "id": "401925946",
@@ -3986,8 +3996,8 @@
     "home_line": -7.5,
     "home_line_open": -9.5,
     "spread_odds": [
-     -108,
-     -112
+     -113,
+     -107
     ],
     "total": 154.5,
     "total_open": 154.5,
@@ -4053,7 +4063,7 @@
     "gap_b": -2.8,
     "gap_min": 3.2,
     "pick": "High Point Panthers +7.5",
-    "price": -108,
+    "price": -113,
     "side": "away",
     "fair_line": 4.5,
     "playable_to": null,
@@ -4909,7 +4919,7 @@
      -101,
      -120
     ],
-    "total": 140.5,
+    "total": 141.5,
     "total_open": 138.5,
     "home_ml": -102,
     "away_ml": -118,
@@ -5007,7 +5017,7 @@
      "situational": 0.5,
      "our history": -0.23
     },
-    "total_gap": 2.8
+    "total_gap": 1.8
    },
    {
     "id": "401922514",
