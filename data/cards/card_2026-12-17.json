@@ -20,8 +20,8 @@
     ],
     "total": 50.5,
     "total_open": 47.5,
-    "home_ml": 387,
-    "away_ml": -505,
+    "home_ml": 388,
+    "away_ml": -507,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
     "model_a": -10.0,
@@ -39,6 +39,11 @@
     "tv": "Prime Video",
     "indoor": false,
     "inj_home": [
+     {
+      "player": "Jake Browning",
+      "pos": "QB",
+      "status": "Out"
+     },
      {
       "player": "Tre' Harris",
       "pos": "WR",
@@ -65,17 +70,17 @@
       "status": "Out"
      },
      {
-      "player": "Jake Browning",
-      "pos": "QB",
-      "status": "Out"
-     },
-     {
       "player": "Daiyan Henley",
       "pos": "LB",
       "status": "Out"
      }
     ],
     "inj_away": [
+     {
+      "player": "Jacob Cowing",
+      "pos": "WR",
+      "status": "Out"
+     },
      {
       "player": "Brandin Cooks",
       "pos": "WR",
@@ -89,11 +94,6 @@
      {
       "player": "Khalid Kareem",
       "pos": "DE",
-      "status": "Out"
-     },
-     {
-      "player": "Jacob Cowing",
-      "pos": "WR",
       "status": "Out"
      },
      {
@@ -140,7 +140,7 @@
     "factors": [
      "Rest: 49ers 4 day(s), Chargers 4 day(s)",
      "Line moved 12 pts toward San Francisco 49ers since open (-2.5 to +9.5 home)",
-     "Kickoff forecast: wind 4 mph (gusts 7), 64F, rain chance 0%",
+     "Kickoff forecast: wind 5 mph (gusts 8), 64F, rain chance 0%",
      "Last 5 games agree (our side +11.8 a game, theirs -2.0)"
     ],
     "against": [
@@ -150,14 +150,14 @@
      "Either starting QB is ruled out or downgraded"
     ],
     "wind": {
-     "wind": 4.5,
-     "gust": 6.7,
+     "wind": 4.8,
+     "gust": 7.6,
      "rain": 0,
      "temp": 64.3,
      "src": "Open-Meteo"
     },
     "weather": {
-     "text": "Mostly clear",
+     "text": "Clear",
      "temp": 69
     },
     "total_model": 47.1,
@@ -521,7 +521,7 @@
      -111,
      -109
     ],
-    "total": 157.5,
+    "total": 156.5,
     "total_open": 156.5,
     "home_ml": -4500,
     "away_ml": 2000,
@@ -621,7 +621,7 @@
      "situational": 0.5,
      "our history": 0.12
     },
-    "total_gap": 0.1
+    "total_gap": 1.1
    },
    {
     "id": "401920730",
@@ -866,119 +866,6 @@
     "total_gap": 2.1
    },
    {
-    "id": "401919026",
-    "sport": "CBB",
-    "game": "Middle Tennessee Blue Raiders @ UAB Blazers",
-    "home": "UAB Blazers",
-    "away": "Middle Tennessee Blue Raiders",
-    "time": "Thu 6:30 PM CT",
-    "start": "2026-12-18T00:30Z",
-    "book": "DraftKings",
-    "line": "UAB -5.5",
-    "home_line": -5.5,
-    "home_line_open": -5.5,
-    "spread_odds": [
-     -113,
-     -107
-    ],
-    "total": 149.5,
-    "total_open": 149.5,
-    "home_ml": -221,
-    "away_ml": 181,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 4.3,
-    "model_b": 2.7,
-    "games_played": [
-     12,
-     12
-    ],
-    "neutral": false,
-    "records": [
-     "7-5",
-     "6-6"
-    ],
-    "venue": "Bartow Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Jahvin Carter",
-      "Ofri Naveh",
-      "Quintero Barnett"
-     ],
-     [
-      "Deuce Jones",
-      "Jeremy Elyzee",
-      "Justyn Fernandez"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     5
-    ],
-    "form5": [
-     -1.2,
-     2.0
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Raiders 2 day(s), Blazers 5 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 153.3,
-    "gap_a": -1.2,
-    "gap_b": -2.8,
-    "gap_min": 2.8,
-    "pick": "Middle Tennessee Blue Raiders +5.5",
-    "price": -113,
-    "side": "away",
-    "fair_line": 3.5,
-    "playable_to": null,
-    "sim_cover": 0.572,
-    "history": {
-     "adj": 0.12,
-     "key": "CBB spread dog",
-     "w": 342,
-     "l": 266,
-     "text": "Our record on CBB spread dog: 342-266 (last 60 days, recent counts more) -> +0.12 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.4,
-    "components": {
-     "efficiency": 0.31,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.12
-    },
-    "total_gap": 3.8
-   },
-   {
     "id": "401928809",
     "sport": "CBB",
     "game": "Green Bay Phoenix @ North Dakota Fighting Hawks",
@@ -996,8 +883,8 @@
     ],
     "total": 151.5,
     "total_open": 148.5,
-    "home_ml": -109,
-    "away_ml": -111,
+    "home_ml": -117,
+    "away_ml": -103,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": 0.5,
@@ -1214,8 +1101,8 @@
     "home_line": -35.5,
     "home_line_open": -34.5,
     "spread_odds": [
-     -112,
-     -108
+     -107,
+     -113
     ],
     "total": 147.5,
     "total_open": 147.5,
@@ -1285,7 +1172,7 @@
     "gap_b": -18.7,
     "gap_min": 18.7,
     "pick": "Grambling Tigers +35.5",
-    "price": -112,
+    "price": -107,
     "side": "away",
     "fair_line": 24.5,
     "playable_to": null,
@@ -1649,129 +1536,6 @@
   "sport": "NHL",
   "games": [
    {
-    "id": "401892948",
-    "sport": "NHL",
-    "game": "Toronto Maple Leafs @ New Jersey Devils",
-    "home": "New Jersey Devils",
-    "away": "Toronto Maple Leafs",
-    "time": "Thu 6:30 PM CT",
-    "start": "2026-12-18T00:30Z",
-    "book": "DraftKings",
-    "line": "NJ -205",
-    "home_line": -205.0,
-    "home_line_open": -1.5,
-    "spread_odds": [
-     -135,
-     114
-    ],
-    "total": 6.5,
-    "total_open": 6.5,
-    "home_ml": -205,
-    "away_ml": 170,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 1.6,
-    "model_b": 3.0,
-    "games_played": [
-     32,
-     32
-    ],
-    "neutral": false,
-    "records": [
-     "12-17-6",
-     "25-9-0"
-    ],
-    "venue": "Prudential Center",
-    "tv": "Disney+, ESPN+, Hulu",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Auston Matthews"
-     ],
-     [
-      "Jack Hughes",
-      "Nico Hischier"
-     ]
-    ],
-    "goalies": [
-     "Anthony Stolarz",
-     "Connor Hellebuyck"
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -1.0,
-     2.8
-    ],
-    "decision": "PAPER",
-    "reason": "Both models agree, but NHL is a paper sport until you graduate it ('approve NHL'); confidence 6.9 is under 7.0. Past-games test for this kind of pick: 47.3% over 332.",
-    "flags": [
-     "A model is 12+ win-chance points from the market - re-check warning, not a reason to bet"
-    ],
-    "factors": [
-     "Rest: Leafs 2 day(s), Devils 2 day(s)",
-     "Line moved 203.5 pts toward New Jersey Devils since open (-1.5 to -205 home)",
-     "Indoors - weather does not matter",
-     "Probable goalies: Anthony Stolarz (Leafs), Connor Hellebuyck (Devils)"
-    ],
-    "against": [],
-    "invalidation": [
-     "A different goalie starts for either team",
-     "Price moves past -487 (our fair price)"
-    ],
-    "total_model": 6.8,
-    "gap_a": 11.4,
-    "gap_b": 25.5,
-    "win_prob": [
-     0.17,
-     0.83
-    ],
-    "market_prob": [
-     0.355,
-     0.645
-    ],
-    "pick": "New Jersey Devils ML (-205)",
-    "price": -205,
-    "side": "home",
-    "gap_min": 11.4,
-    "fair_line": -487,
-    "models_agree": true,
-    "one_model": false,
-    "veto": false,
-    "test_record": {
-     "w": 157,
-     "l": 175,
-     "n": 332,
-     "win": 0.473,
-     "units": -9.79,
-     "roi": -0.029
-    },
-    "history": {
-     "adj": -0.09,
-     "key": "NHL ml",
-     "w": 114,
-     "l": 112,
-     "text": "Our record on NHL ml: 114-112 (last 60 days, recent counts more) -> -0.09 to confidence"
-    },
-    "conf": 6.9,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 1.0,
-     "models": 1.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 1.0,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": -0.09
-    },
-    "stake": 0
-   },
-   {
     "id": "401892953",
     "sport": "NHL",
     "game": "Carolina Hurricanes @ Utah Mammoth",
@@ -1907,8 +1671,8 @@
     "home_line": 115.0,
     "home_line_open": -1.5,
     "spread_odds": [
-     230,
-     -285
+     225,
+     -278
     ],
     "total": 5.5,
     "total_open": 6.5,
