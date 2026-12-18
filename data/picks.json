@@ -100525,5 +100525,84 @@
   "clv": null,
   "review": "HOLD",
   "review_log": []
+ },
+ {
+  "learned": null,
+  "learned_caution": null,
+  "id": "401910139",
+  "sport": "NBA",
+  "game": "Golden State Warriors @ Toronto Raptors",
+  "home": "Toronto Raptors",
+  "away": "Golden State Warriors",
+  "start": "2026-12-19T00:00Z",
+  "pick": "Toronto Raptors +3.5",
+  "decision": "PAPER",
+  "stake": 0,
+  "conf": 6.4,
+  "components": {
+   "efficiency": 0.65,
+   "veto": 1.5,
+   "models": 1.5,
+   "starters": 0.75,
+   "coaching": 0.5,
+   "against": 1.0,
+   "price": 0.0,
+   "situational": 0.5,
+   "our history": 0.0
+  },
+  "gap_a": 5.8,
+  "gap_b": 6.0,
+  "gap_min": 5.8,
+  "price": -117,
+  "fair_line": -2.4,
+  "playable_to": 2.2,
+  "side": "home",
+  "home_line": 3.5,
+  "home_ml": 124,
+  "away_ml": -147,
+  "flags": [
+   "Star Scottie Barnes (Toronto Raptors) Out"
+  ],
+  "against": [],
+  "invalidation": [
+   "Line moves past +2.2",
+   "A star on either team changes status (questionable to out or back in)"
+  ],
+  "reason": "Both models agree, but confidence 6.4 is under 7.0. Past-games test for this kind of pick: 45.6% over 125.",
+  "model_a": 2.3,
+  "model_b": 2.5,
+  "model_a_name": "Ratings",
+  "model_b_name": "Last 10",
+  "test_record": {
+   "w": 57,
+   "l": 68,
+   "n": 125,
+   "win": 0.456
+  },
+  "tier": null,
+  "day": null,
+  "book": "DraftKings",
+  "goalies": [
+   null,
+   null
+  ],
+  "history": {
+   "adj": 0.0,
+   "key": "NBA spread dog",
+   "w": 36,
+   "l": 31,
+   "text": "Our record on NBA spread dog: 36-31 (last 60 days, recent counts more) -> +0.00 to confidence"
+  },
+  "date": "2026-12-18",
+  "line_at_pick": "GS -3.5",
+  "logged_at": "17:57",
+  "result": null,
+  "final": null,
+  "close": null,
+  "clv": null,
+  "review": "HOLD",
+  "review_log": [
+   "12/18 05:57 PM: checked line and injuries - no change"
+  ]
  }
 ]
