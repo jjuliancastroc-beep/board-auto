@@ -18,9 +18,9 @@
      -108,
      -111
     ],
-    "total": 39.5,
+    "total": 38.5,
     "total_open": 43.5,
-    "home_ml": 518,
+    "home_ml": 516,
     "away_ml": -720,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
@@ -190,8 +190,8 @@
      "situational": 0.5,
      "our history": -0.01
     },
-    "total_gap": 4.1,
-    "total_lean": "Over 39.5 (season scoring says 43.6) - WATCH only, totals have no past-games test yet"
+    "total_gap": 5.1,
+    "total_lean": "Over 38.5 (season scoring says 43.6) - WATCH only, totals have no past-games test yet"
    },
    {
     "id": "401873126",
@@ -211,7 +211,7 @@
     ],
     "total": 56.5,
     "total_open": 51.5,
-    "home_ml": -173,
+    "home_ml": -172,
     "away_ml": 145,
     "model_a_name": "FPI",
     "model_b_name": "Ratings",
@@ -298,7 +298,7 @@
     "factors": [
      "Rest: Bears 6 day(s), Bills 6 day(s)",
      "Line moved 0.5 pts toward Chicago Bears since open (-3.5 to -3 home)",
-     "Kickoff forecast: wind 7 mph (gusts 22), 28F, rain chance 10%",
+     "Kickoff forecast: wind 7 mph (gusts 22), 28F, rain chance 5%",
      "Market moved toward this side since open (we get a worse number than early bettors)"
     ],
     "against": [],
@@ -308,7 +308,7 @@
     "wind": {
      "wind": 6.6,
      "gust": 22.4,
-     "rain": 10,
+     "rain": 5,
      "temp": 28.2,
      "src": "Open-Meteo"
     },
@@ -1256,7 +1256,7 @@
      -112,
      -108
     ],
-    "total": 218.5,
+    "total": 217.5,
     "total_open": 219.5,
     "home_ml": -179,
     "away_ml": 150,
@@ -1426,7 +1426,7 @@
      "situational": 0.2,
      "our history": 0.08
     },
-    "total_gap": 4.0
+    "total_gap": 5.0
    }
   ],
   "n_past": 411,
@@ -7304,6 +7304,127 @@
     "total_gap": 0.1
    },
    {
+    "id": "401919053",
+    "sport": "CBB",
+    "game": "Holy Cross Crusaders @ TCU Horned Frogs",
+    "home": "TCU Horned Frogs",
+    "away": "Holy Cross Crusaders",
+    "time": "Sat 4:00 PM CT",
+    "start": "2026-12-19T22:00Z",
+    "book": "DraftKings",
+    "line": "TCU -36.5",
+    "home_line": -36.5,
+    "home_line_open": -35.5,
+    "spread_odds": [
+     -109,
+     -111
+    ],
+    "total": 150.5,
+    "total_open": 151.5,
+    "home_ml": null,
+    "away_ml": null,
+    "model_a_name": "BPI",
+    "model_b_name": "Ratings",
+    "model_a": 31.0,
+    "model_b": 20.2,
+    "games_played": [
+     13,
+     11
+    ],
+    "neutral": false,
+    "records": [
+     "3-10",
+     "9-2"
+    ],
+    "venue": "Schollmaier Arena",
+    "tv": "ESPN+",
+    "indoor": true,
+    "inj_home": [],
+    "inj_away": [],
+    "stars": [
+     [
+      "Arius Alijosius",
+      "Tristen Wilson"
+     ],
+     [
+      "Brock Harding",
+      "Micah Robinson",
+      "Xavier Edmonds"
+     ]
+    ],
+    "goalies": [
+     null,
+     null
+    ],
+    "rest": [
+     2,
+     7
+    ],
+    "form5": [
+     0.8,
+     12.0
+    ],
+    "decision": "PASS",
+    "reason": "Veto: Models 10+ points apart - automatic pass",
+    "flags": [
+     "A model is 7+ points from the market - re-check warning, not a reason to bet",
+     "Models 10+ points apart - automatic pass"
+    ],
+    "factors": [
+     "Rest: Crusaders 2 day(s), Frogs 7 day(s)",
+     "Line moved 1 pts toward TCU Horned Frogs since open (-35.5 to -36.5 home)",
+     "Indoors - weather does not matter",
+     "Market moved toward this side since open (we get a worse number than early bettors)"
+    ],
+    "against": [
+     "One model is only barely past the bar",
+     "Last 5 games point the other way (our side +0.8 a game, theirs +12.0)"
+    ],
+    "invalidation": [
+     "Line moves past +35.5",
+     "Key starter news (CBB injury reports are thin - check before tip)"
+    ],
+    "total_model": 150.8,
+    "gap_a": -5.5,
+    "gap_b": -16.3,
+    "gap_min": 5.5,
+    "pick": "Holy Cross Crusaders +36.5",
+    "price": -109,
+    "side": "away",
+    "fair_line": 25.6,
+    "playable_to": 35.5,
+    "sim_cover": 0.839,
+    "history": {
+     "adj": 0.15,
+     "key": "CBB spread dog",
+     "w": 352,
+     "l": 271,
+     "text": "Our record on CBB spread dog: 352-271 (last 60 days, recent counts more) -> +0.15 to confidence"
+    },
+    "test_record": {
+     "w": 239,
+     "l": 225,
+     "n": 464,
+     "win": 0.515
+    },
+    "models_agree": true,
+    "one_model": false,
+    "veto": true,
+    "conf": 5.1,
+    "components": {
+     "efficiency": 0.61,
+     "veto": 0.0,
+     "models": 1.5,
+     "starters": 1.5,
+     "coaching": 0.5,
+     "against": 0.3,
+     "price": 0.0,
+     "situational": 0.5,
+     "our history": 0.15
+    },
+    "total_gap": 0.3
+   },
+   {
     "id": "401911829",
     "sport": "CBB",
     "game": "Wofford Terriers @ Samford Bulldogs",
@@ -9824,123 +9945,6 @@
      "our history": 0.15
     },
     "total_gap": -5.2
-   },
-   {
-    "id": "401919053",
-    "sport": "CBB",
-    "game": "Holy Cross Crusaders @ TCU Horned Frogs",
-    "home": "TCU Horned Frogs",
-    "away": "Holy Cross Crusaders",
-    "time": "Sat 4:00 PM CT",
-    "start": "2026-12-19T22:00Z",
-    "book": "DraftKings",
-    "line": "TCU -35.5",
-    "home_line": -35.5,
-    "home_line_open": -35.5,
-    "spread_odds": [
-     -109,
-     -110
-    ],
-    "total": 150.5,
-    "total_open": 151.5,
-    "home_ml": null,
-    "away_ml": null,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 31.0,
-    "model_b": 20.2,
-    "games_played": [
-     13,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "3-10",
-     "9-2"
-    ],
-    "venue": "Schollmaier Arena",
-    "tv": "ESPN+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Arius Alijosius",
-      "Tristen Wilson"
-     ],
-     [
-      "Brock Harding",
-      "Micah Robinson",
-      "Xavier Edmonds"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     7
-    ],
-    "form5": [
-     0.8,
-     12.0
-    ],
-    "decision": "PASS",
-    "reason": "Veto: Models 10+ points apart - automatic pass",
-    "flags": [
-     "A model is 7+ points from the market - re-check warning, not a reason to bet",
-     "Models 10+ points apart - automatic pass"
-    ],
-    "factors": [
-     "Rest: Crusaders 2 day(s), Frogs 7 day(s)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side +0.8 a game, theirs +12.0)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 150.8,
-    "gap_a": -4.5,
-    "gap_b": -15.3,
-    "gap_min": 15.3,
-    "pick": "Holy Cross Crusaders +35.5",
-    "price": -109,
-    "side": "away",
-    "fair_line": 25.6,
-    "playable_to": null,
-    "sim_cover": 0.816,
-    "history": {
-     "adj": 0.15,
-     "key": "CBB spread dog",
-     "w": 352,
-     "l": 271,
-     "text": "Our record on CBB spread dog: 352-271 (last 60 days, recent counts more) -> +0.15 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": true,
-    "veto": true,
-    "conf": 4.8,
-    "components": {
-     "efficiency": 1.0,
-     "veto": 0.0,
-     "models": 0.5,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.15
-    },
-    "total_gap": 0.3
    },
    {
     "id": "401918081",
