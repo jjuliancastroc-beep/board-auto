@@ -11,157 +11,8 @@
  },
  {
   "sport": "NBA",
-  "games": [
-   {
-    "id": "401910134",
-    "sport": "NBA",
-    "game": "LA Clippers @ Miami Heat",
-    "home": "Miami Heat",
-    "away": "LA Clippers",
-    "time": "Fri 7:00 PM CT",
-    "start": "2026-12-19T01:00Z",
-    "book": "Draft Kings",
-    "line": "MIA -9.5",
-    "home_line": -9.5,
-    "home_line_open": -11.5,
-    "spread_odds": [
-     -107,
-     -113
-    ],
-    "total": 232.5,
-    "total_open": 228.5,
-    "home_ml": -382,
-    "away_ml": 303,
-    "model_a_name": "Ratings",
-    "model_b_name": "Last 10",
-    "model_a": 7.5,
-    "model_b": 10.9,
-    "games_played": [
-     25,
-     26
-    ],
-    "neutral": false,
-    "records": [
-     "5-20",
-     "17-9"
-    ],
-    "venue": "Kaseya Center",
-    "tv": "NBA League Pass, ClipperVision",
-    "indoor": true,
-    "inj_home": [
-     {
-      "player": "Davion Mitchell",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Andrew Wiggins",
-      "pos": "F",
-      "status": "Out"
-     }
-    ],
-    "inj_away": [
-     {
-      "player": "Aaron Gordon",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Zeke Nnaji",
-      "pos": "F",
-      "status": "Out"
-     },
-     {
-      "player": "Bradley Beal",
-      "pos": "G",
-      "status": "Out"
-     },
-     {
-      "player": "Jordan Miller",
-      "pos": "G",
-      "status": "Out"
-     }
-    ],
-    "stars": [
-     [
-      "Brook Lopez",
-      "Darius Garland"
-     ],
-     [
-      "Bam Adebayo",
-      "Giannis Antetokounmpo"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     2
-    ],
-    "form5": [
-     -9.0,
-     1.2
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Clippers 2 day(s), Heat 2 day(s)",
-     "Line moved 2 pts toward LA Clippers since open (-11.5 to -9.5 home)",
-     "Indoors - weather does not matter"
-    ],
-    "against": [
-     "Market moved away from this side since open",
-     "Last 5 games point the other way (our side -9.0 a game, theirs +1.2)"
-    ],
-    "invalidation": [
-     "A star on either team changes status (questionable to out or back in)"
-    ],
-    "total_model": 229.1,
-    "gap_a": -2.0,
-    "gap_b": 1.4,
-    "gap_min": 2.0,
-    "pick": "LA Clippers +9.5",
-    "price": -107,
-    "side": "away",
-    "fair_line": 9.2,
-    "playable_to": null,
-    "sim_cover": 0.509,
-    "history": {
-     "adj": 0.0,
-     "key": "NBA spread dog",
-     "w": 36,
-     "l": 31,
-     "text": "Our record on NBA spread dog: 36-31 (last 60 days, recent counts more) -> +0.00 to confidence"
-    },
-    "test_record": {
-     "w": 57,
-     "l": 68,
-     "n": 125,
-     "win": 0.456
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 4.5,
-    "components": {
-     "efficiency": 0.22,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.3,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.0
-    },
-    "total_gap": -3.4
-   }
-  ],
-  "n_past": 399,
-  "model_note": "Opponent-adjusted ratings model and last-10-games form. Checks star players (team leaders) on the injury report, back-to-backs and rest, line movement."
+  "games": [],
+  "note": "No games today."
  },
  {
   "sport": "CBB",
@@ -174,18 +25,18 @@
     "away": "New Mexico Lobos",
     "time": "Fri 9:00 PM CT",
     "start": "2026-12-19T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "UNM -4.5",
     "home_line": 4.5,
     "home_line_open": 4.5,
     "spread_odds": [
-     -110,
-     -110
+     -117,
+     -104
     ],
     "total": 149.5,
     "total_open": 151.5,
-    "home_ml": 162,
-    "away_ml": -198,
+    "home_ml": 172,
+    "away_ml": -210,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -2.1,
@@ -244,7 +95,7 @@
     "gap_b": 5.3,
     "gap_min": 5.3,
     "pick": "UC Irvine Anteaters +4.5",
-    "price": -110,
+    "price": -104,
     "side": "home",
     "fair_line": 0.6,
     "playable_to": null,
@@ -287,7 +138,7 @@
     "away": "Iona Gaels",
     "time": "Fri 9:00 PM CT",
     "start": "2026-12-19T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "SMC -21.5",
     "home_line": -21.5,
     "home_line_open": -22.5,
@@ -403,7 +254,7 @@
     "away": "San Jos\u00e9 State Spartans",
     "time": "Fri 9:00 PM CT",
     "start": "2026-12-19T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "STAN -11.5",
     "home_line": -11.5,
     "home_line_open": -11.5,
@@ -508,121 +359,6 @@
     "total_gap": 5.8
    },
    {
-    "id": "401911342",
-    "sport": "CBB",
-    "game": "Alabama State Hornets @ Air Force Falcons",
-    "home": "Air Force Falcons",
-    "away": "Alabama State Hornets",
-    "time": "Fri 7:30 PM CT",
-    "start": "2026-12-19T01:30Z",
-    "book": "Draft Kings",
-    "line": "AF -11.5",
-    "home_line": -11.5,
-    "home_line_open": -8.5,
-    "spread_odds": [
-     -112,
-     -108
-    ],
-    "total": 157.5,
-    "total_open": 152.5,
-    "home_ml": -524,
-    "away_ml": 403,
-    "model_a_name": "BPI",
-    "model_b_name": "Ratings",
-    "model_a": 10.2,
-    "model_b": 7.6,
-    "games_played": [
-     12,
-     11
-    ],
-    "neutral": false,
-    "records": [
-     "4-8",
-     "6-5"
-    ],
-    "venue": "Clune Arena",
-    "tv": "MW+",
-    "indoor": true,
-    "inj_home": [],
-    "inj_away": [],
-    "stars": [
-     [
-      "Damarion Bonds",
-      "Paul McMillan IV"
-     ],
-     [
-      "Caleb Walker",
-      "Kam Sanders"
-     ]
-    ],
-    "goalies": [
-     null,
-     null
-    ],
-    "rest": [
-     2,
-     8
-    ],
-    "form5": [
-     -15.4,
-     2.8
-    ],
-    "decision": "PASS",
-    "reason": "Neither model clears the bar.",
-    "flags": [],
-    "factors": [
-     "Rest: Hornets 2 day(s), Falcons 8 day(s)",
-     "Line moved 3 pts toward Air Force Falcons since open (-8.5 to -11.5 home)",
-     "Indoors - weather does not matter",
-     "Market moved toward this side since open (we get a worse number than early bettors)"
-    ],
-    "against": [
-     "Last 5 games point the other way (our side -15.4 a game, theirs +2.8)"
-    ],
-    "invalidation": [
-     "Key starter news (CBB injury reports are thin - check before tip)"
-    ],
-    "total_model": 152.8,
-    "gap_a": -1.3,
-    "gap_b": -3.9,
-    "gap_min": 3.9,
-    "pick": "Alabama State Hornets +11.5",
-    "price": -112,
-    "side": "away",
-    "fair_line": 8.9,
-    "playable_to": null,
-    "sim_cover": 0.593,
-    "history": {
-     "adj": 0.11,
-     "key": "CBB spread dog",
-     "w": 344,
-     "l": 270,
-     "text": "Our record on CBB spread dog: 344-270 (last 60 days, recent counts more) -> +0.11 to confidence"
-    },
-    "test_record": {
-     "w": 239,
-     "l": 225,
-     "n": 464,
-     "win": 0.515
-    },
-    "models_agree": false,
-    "one_model": false,
-    "veto": false,
-    "conf": 5.2,
-    "components": {
-     "efficiency": 0.43,
-     "veto": 1.5,
-     "models": 0.0,
-     "starters": 1.5,
-     "coaching": 0.5,
-     "against": 0.65,
-     "price": 0.0,
-     "situational": 0.5,
-     "our history": 0.11
-    },
-    "total_gap": -4.7
-   },
-   {
     "id": "401925952",
     "sport": "CBB",
     "game": "Weber State Wildcats @ UC Santa Barbara Gauchos",
@@ -630,7 +366,7 @@
     "away": "Weber State Wildcats",
     "time": "Fri 8:00 PM CT",
     "start": "2026-12-19T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "UCSB -19.5",
     "home_line": -19.5,
     "home_line_open": -20.5,
@@ -745,7 +481,7 @@
     "away": "Pepperdine Waves",
     "time": "Fri 8:00 PM CT",
     "start": "2026-12-19T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "PEPP -2.5",
     "home_line": 2.5,
     "home_line_open": 3.5,
@@ -755,8 +491,8 @@
     ],
     "total": 140.5,
     "total_open": 137.5,
-    "home_ml": 132,
-    "away_ml": -159,
+    "home_ml": 126,
+    "away_ml": -152,
     "model_a_name": "BPI",
     "model_b_name": "Ratings",
     "model_a": -1.3,
@@ -863,7 +599,7 @@
     "away": "Southern Jaguars",
     "time": "Fri 10:00 PM CT",
     "start": "2026-12-19T04:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "PAC -13.5",
     "home_line": -13.5,
     "home_line_open": -14.5,
@@ -980,7 +716,7 @@
     "away": "Iowa State Cyclones",
     "time": "Fri 8:30 PM CT",
     "start": "2026-12-19T02:30Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "ISU -30.5",
     "home_line": 30.5,
     "home_line_open": 31.5,
@@ -1178,7 +914,7 @@
     "away": "Carolina Hurricanes",
     "time": "Fri 8:00 PM CT",
     "start": "2026-12-19T02:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "CAR -125",
     "home_line": 125.0,
     "home_line_open": 1.5,
@@ -1318,7 +1054,7 @@
     "away": "New York Islanders",
     "time": "Fri 9:00 PM CT",
     "start": "2026-12-19T03:00Z",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "line": "VGK -175",
     "home_line": -175.0,
     "home_line_open": -1.5,
